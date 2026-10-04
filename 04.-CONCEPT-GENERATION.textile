@@ -25,14 +25,5 @@ CONCEPT GENERATION
 
 ### 4.3 MORPHOLOGICAL CHART
  								
+<img width="554" height="452" alt="image" src="https://github.com/user-attachments/assets/14883081-4560-4696-af3a-3a16828c324b" />
 								
-								
-	                                    Activity - 3 : Morphological Chart							
-	Serial No.	Subfunctions	Means 1	Means 2	Means 3	Means 4		
-	1	 Printing Material	PLA	ABS	PETG	TPU		
-	2	Control the 3D printer	Arduino	Raspberry Pi	STM32	ESP32		
-	3	Heat and Melt filament 	Single nozzle	Dual nozzle	High temp nozzle	Multi material nozzle		
-	4	Control temperature	Thermistor	Thermocouple	RTD sensor	Temperature sensor		
-	5	Build plate (Base)	Aluminium bed	Glass bed	Flexible bed	Magnetic bed		
-	6	Control the printer	LCD display	Touch screen	Mobile/USB control			
-	7	Motor	Stepper motor	Silent motors	DC motor	Servo motor		
