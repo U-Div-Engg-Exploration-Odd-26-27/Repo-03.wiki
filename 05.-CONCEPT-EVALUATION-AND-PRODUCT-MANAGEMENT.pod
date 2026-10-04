@@ -546,5 +546,16 @@
 
 
 
+ <h2>5.2 SELECTED DESIGN</h2>
 
+<p>
+    Based on the Pugh chart evaluation, <strong>Design 5</strong> was
+    selected as the final concept. It provides the best overall balance
+    of functionality, usability, safety, reliability, and cost compared
+    with the other concepts.
+</p>
+
+<div class="selected-design">
+    <img src="design-5.png" alt="Selected Design - Design 5">
+</div>
 
