@@ -106,8 +106,8 @@ and overall printer construction.
 
 <ol>
     <li><a href="https://youtu.be/MJ1cpBWJJIw?si=eEkUoKK0LonHfiYS" target="_blank">Link 1</a></li>
-    <li><a href="PASTE-LINK-2-HERE" target="_blank">Link 2</a></li>
-    <li><a href="PASTE-LINK-3-HERE" target="_blank">Link 3</a></li>
+    <li><a href="https://youtu.be/r1TJJ1bi3Ec?si=X9S4ahNILgf6zt9J" target="_blank">Link 2</a></li>
+    <li><a href="https://github.com/CNCTinker/TinkerBot?utm" target="_blank">Link 3</a></li>
     <li><a href="PASTE-LINK-4-HERE" target="_blank">Link 4</a></li>
     <li><a href="PASTE-LINK-5-HERE" target="_blank">Link 5</a></li>
     <li><a href="PASTE-LINK-6-HERE" target="_blank">Link 6</a></li>
