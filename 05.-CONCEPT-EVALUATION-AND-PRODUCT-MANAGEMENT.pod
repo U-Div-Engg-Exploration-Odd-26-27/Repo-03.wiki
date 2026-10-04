@@ -285,10 +285,12 @@
 
 
 
+
+
 <!DOCTYPE html>
 <html>
 <head>
-    <h2>Task 3 - Justification</h2>
+    <title>Task 3 - Justification</title>
 
     <style>
         body {
@@ -304,7 +306,7 @@
         }
 
         th, td {
-            border: 1px solid #555;
+            border: 1px solid black;
             padding: 8px;
             text-align: left;
             vertical-align: middle;
@@ -343,12 +345,14 @@
 
 <table>
 
+    <!-- TITLE -->
     <tr>
         <th colspan="4" class="title">
             Task 3 : Justification for the scores given.
         </th>
     </tr>
 
+    <!-- HEADINGS -->
     <tr>
         <th>Design No.</th>
         <th>Objective</th>
@@ -356,37 +360,145 @@
         <th>Justification for the Score given.</th>
     </tr>
 
-    <!-- DESIGN 1 -->
+
+    <!-- ================= DESIGN 1 ================= -->
+
     <tr>
         <td rowspan="5" class="design">1</td>
         <td class="objective">Safety</td>
         <td class="score">-9</td>
         <td>Open structure exposes moving parts and hot printing area.</td>
     </tr>
+
     <tr>
         <td class="objective">Ease of use</td>
         <td class="score">0</td>
         <td>Basic controls and a simple structure offer usability comparable to the datum.</td>
     </tr>
+
     <tr>
         <td class="objective">Portability</td>
         <td class="score">-5</td>
         <td>The wide base and exposed frame make it less convenient to move.</td>
     </tr>
+
     <tr>
         <td class="objective">Use of standard</td>
         <td class="score">6</td>
         <td>Uses less common components such as stepper motors, rods and a standard printing mechanism.</td>
     </tr>
+
     <tr>
         <td class="objective">Cost</td>
         <td class="score">6</td>
         <td>Simple construction and fewer complex parts.</td>
     </tr>
 
-    <!-- DESIGN 2 -->
-    <tr>
-        <td rowspan="5" class="design">
 
+    <!-- ================= DESIGN 2 ================= -->
+
+    <tr>
+        <td rowspan="5" class="design">2</td>
+        <td class="objective">Safety</td>
+        <td class="score">0</td>
+        <td>The sturdy frame provides support, certainly equal to the datum.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Ease of use</td>
+        <td class="score">14</td>
+        <td>Accessible controls, a clear printing mechanism and manual bed-leveling knobs make operation and monitoring easier.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Portability</td>
+        <td class="score">0</td>
+        <td>Its compact frame is convenient, but its wooden structure does not provide a clear advantage over datum.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Use of standard</td>
+        <td class="score">6</td>
+        <td>Uses standard components such as stepper motors, guide rods, threaded rods and filament spool.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Cost</td>
+        <td class="score">12</td>
+        <td>A relatively simple frame and readily available mechanical components can lower construction costs.</td>
+    </tr>
+
+
+    <!-- ================= DESIGN 3 ================= -->
+
+    <tr>
+        <td rowspan="5" class="design">3</td>
+        <td class="objective">Safety</td>
+        <td class="score">0</td>
+        <td>Tall frame supports the printing mechanism, but the open structure still exposes moving and heated components.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Ease of use</td>
+        <td class="score">7</td>
+        <td>The control panel in front and accessible printing bed make operation and monitoring easier.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Portability</td>
+        <td class="score">0</td>
+        <td>The compact rectangular frame offers reasonable handling, similar to the datum.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Use of standard</td>
+        <td class="score">0</td>
+        <td>The components used are broadly comparable to those of the datum.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Cost</td>
+        <td class="score">6</td>
+        <td>Its straightforward frame and mechanism can help to keep the costs low.</td>
+    </tr>
+
+
+    <!-- ================= DESIGN 4 ================= -->
+
+    <tr>
+        <td rowspan="5" class="design">4</td>
+        <td class="objective">Safety</td>
+        <td class="score">-9</td>
+        <td>Its open design leaves the printing mechanism and heated components exposed.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Ease of use</td>
+        <td class="score">7</td>
+        <td>The front-facing control panel and accessible printing area make operation convenient.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Portability</td>
+        <td class="score">-5</td>
+        <td>Its broad base and exposed frame make transportation less convenient.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Use of standard</td>
+        <td class="score">0</td>
+        <td>It uses conventional 3D printer components without a significant advantage over the datum.</td>
+    </tr>
+
+    <tr>
+        <td class="objective">Cost</td>
+        <td class="score">6</td>
+        <td>Its relatively simple construction and standard mechanical parts can reduce costs.</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
 
 
