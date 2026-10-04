@@ -3,9 +3,7 @@
 <h2>1. What is a 3D Printer?</h2>
 <p>A <b>3D printer</b> is a machine that makes a three-dimensional object from a digital design. It creates the object by adding material <b>layer by layer</b>.</p>
 
-<h2>2. Creality Ender-3 V3 SE</h2>
-<img src="https://github.com/user-attachments/assets/a648f67d-0a23-4b79-9621-f9e6dcf435c2" width="474" height="474" alt="Creality Ender-3 V3 SE">
-<h3>Basic Information</h3>
+<h3>2. Basic Information</h3>
 <ul>
   <li><b>Type:</b> FDM/FFF 3D printer</li>
   <li><b>Automatic bed leveling:</b> Yes</li>
@@ -19,6 +17,8 @@
 <h2>3. Existing Solutions for 3D Printing</h2>
 
 <h3>3.1 Creality Ender-3 V3 SE</h3>
+<img src="https://github.com/user-attachments/assets/a648f67d-0a23-4b79-9621-f9e6dcf435c2" width="474" height="474" alt="Creality Ender-3 V3 SE">
+
 <ul>
   <li>FDM/FFF 3D printer</li>
   <li>Automatic bed leveling</li>
