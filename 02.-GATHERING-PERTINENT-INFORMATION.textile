@@ -81,6 +81,28 @@
   <li><b>Smart Features:</b> Hands-free auto bed leveling and smart sensor assistance</li>
 </ul>
 
+<h3>3.7 Elego Neptune 4 </h3>
+<img width="469" height="479" alt="image" src="https://github.com/user-attachments/assets/75555606-e820-4961-acfe-e7a130b4ef85" />
+
+<ul>
+        <li>It is an FDM (Fused Deposition Modeling) 3D printer.</li>
+        <li>It creates objects layer by layer using thermoplastic filament.</li>
+        <li>It has a Cartesian X, Y and Z axis movement system.</li>
+        <li>The heated print bed helps improve the adhesion of the printed object.</li>
+        <li>It is suitable for prototyping, models and functional parts.</li>
+        <li>The printer can produce accurate and customized 3D objects.</li>
+    </ul>
+
+<h3>3.8 anycubic photon mono 4</h3>
+<img width="353" height="491" alt="image" src="https://github.com/user-attachments/assets/5cea69c4-4299-49d2-8d4a-ec1bd833fd2d" />
+<ul>
+  <li><b>Type:</b> Resin / MSLA 3D printer.</li>
+  <li><b>High Precision:</b> High-resolution monochrome LCD for ultra-sharp details.</li>
+  <li><b>Fast Curing:</b> Quick layer exposure speeds for efficient printing.</li>
+  <li><b>Smooth Finish:</b> Delivers flawless, high-detail surface quality.</li>
+  <li><b>Applications:</b> Perfect for miniatures, dental models, and intricate jewelry.</li>
+</ul>
+
   <li>Compact FDM/FFF 3D printer</li>
   <li>Build volume of 180 × 180 × 180 mm</li>
   <li>Automatic mesh bed leveling with SuperPINDA probe</li>
