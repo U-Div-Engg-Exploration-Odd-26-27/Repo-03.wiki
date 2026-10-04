@@ -137,175 +137,150 @@ are required. These components are selected to achieve accurate movement,
 controlled filament deposition, temperature control, stable printing, minimum
 material wastage and safe operation.
 </p>
-<tr>
-    <td colspan="6">
-        <b>4. What all components and sub-components do you feel are needed for your project?</b>
-    </td>
-</tr>
+<table border="1" cellpadding="8" cellspacing="0" style="width:100%; border-collapse:collapse;">
 
-<tr>
-    <td colspan="6">
-        Based on the identified functions, objectives, constraints and
-        requirements of the proposed miniature 3D printer, the following
-        components and sub-components are required. These components are
-        selected to achieve accurate movement, controlled filament deposition,
-        temperature control, stable printing, minimum material wastage and
-        safe operation.
-    </td>
-</tr>
+    <tr>
+        <th>Subsystem</th>
+        <th>Component</th>
+        <th>Sub-component</th>
+        <th>Working Principle / Function</th>
+        <th>Construction / Details</th>
+        <th>Interaction</th>
+    </tr>
 
-<tr>
-    <th>Subsystem</th>
-    <th>Component</th>
-    <th>Sub-component</th>
-    <th>Working Principle / Function</th>
-    <th>Construction / Details</th>
-    <th>Interaction</th>
-</tr>
+    <tr>
+        <td>Input</td>
+        <td>Filament Supply</td>
+        <td>Filament spool, spool holder</td>
+        <td>Stores and supplies PLA filament continuously to the extrusion system.</td>
+        <td>A spool is mounted on a holder so that the filament can rotate freely.</td>
+        <td>Supplies filament to the extruder for material processing.</td>
+    </tr>
 
-<tr>
-    <td>Input</td>
-    <td>Filament Supply</td>
-    <td>Filament spool, spool holder</td>
-    <td>Stores and supplies PLA filament continuously to the extrusion system.</td>
-    <td>A spool is mounted on a holder so that the filament can rotate freely.</td>
-    <td>Supplies filament to the extruder for material processing.</td>
-</tr>
+    <tr>
+        <td>Input</td>
+        <td>Filament Sensor</td>
+        <td>Filament detection sensor</td>
+        <td>Detects filament depletion or interruption during printing.</td>
+        <td>A sensor is placed along the filament path.</td>
+        <td>Sends information to the control system to detect filament-related errors.</td>
+    </tr>
 
-<tr>
-    <td>Input</td>
-    <td>Filament Sensor</td>
-    <td>Filament detection sensor</td>
-    <td>Detects filament depletion or interruption during printing.</td>
-    <td>A sensor is placed along the filament path.</td>
-    <td>Sends information to the control system to detect filament-related errors.</td>
-</tr>
+    <tr>
+        <td>Material Processing</td>
+        <td>Extruder</td>
+        <td>Stepper motor, drive gear, idler</td>
+        <td>Pushes the filament towards the heated nozzle at a controlled rate.</td>
+        <td>A stepper motor rotates a drive gear that grips and moves the filament.</td>
+        <td>Receives filament from the spool and supplies it to the hot end.</td>
+    </tr>
 
-<tr>
-    <td>Material Processing</td>
-    <td>Extruder</td>
-    <td>Stepper motor, drive gear, idler</td>
-    <td>Pushes the filament towards the heated nozzle at a controlled rate.</td>
-    <td>A stepper motor rotates a drive gear that grips and moves the filament.</td>
-    <td>Receives filament from the spool and supplies it to the hot end.</td>
-</tr>
+    <tr>
+        <td>Material Processing</td>
+        <td>Hot End</td>
+        <td>Heater, heat block, nozzle, heat sink</td>
+        <td>Heats the PLA filament and deposits the softened material through the nozzle.</td>
+        <td>Consists of a heating element, heat block, nozzle and heat dissipation section.</td>
+        <td>Receives filament from the extruder and deposits it onto the build platform.</td>
+    </tr>
 
-<tr>
-    <td>Material Processing</td>
-    <td>Hot End</td>
-    <td>Heater, heat block, nozzle, heat sink</td>
-    <td>Heats the PLA filament and deposits the softened material through the nozzle.</td>
-    <td>Consists of a heating element, heat block, nozzle and heat dissipation section.</td>
-    <td>Receives filament from the extruder and deposits it onto the build platform.</td>
-</tr>
+    <tr>
+        <td>Material Processing</td>
+        <td>Temperature Control</td>
+        <td>Thermistor, heater cartridge</td>
+        <td>Measures and regulates the temperature required to melt the PLA filament.</td>
+        <td>The thermistor senses temperature while the heater raises the hot-end temperature.</td>
+        <td>Provides temperature feedback to the control system.</td>
+    </tr>
 
-<tr>
-    <td>Material Processing</td>
-    <td>Temperature Control</td>
-    <td>Thermistor, heater cartridge</td>
-    <td>Measures and regulates the temperature required to melt the PLA filament.</td>
-    <td>The thermistor senses temperature while the heater raises the hot-end temperature.</td>
-    <td>Provides temperature feedback to the control system.</td>
-</tr>
+    <tr>
+        <td>Control</td>
+        <td>Control Board</td>
+        <td>Microcontroller, motor drivers</td>
+        <td>Processes printing instructions and controls motors, heaters and sensors.</td>
+        <td>An electronic control board connected to the printer components.</td>
+        <td>Coordinates movement, extrusion, temperature and safety functions.</td>
+    </tr>
 
-<tr>
-    <td>Control</td>
-    <td>Control Board</td>
-    <td>Microcontroller, motor drivers</td>
-    <td>Processes printing instructions and controls motors, heaters and sensors.</td>
-    <td>An electronic control board connected to the printer components.</td>
-    <td>Coordinates movement, extrusion, temperature and safety functions.</td>
-</tr>
+    <tr>
+        <td>Control</td>
+        <td>Stepper Motors</td>
+        <td>X-axis, Y-axis, Z-axis and extruder motors</td>
+        <td>Converts electrical pulses into precise rotational movement.</td>
+        <td>Motors are connected to the respective motion and extrusion mechanisms.</td>
+        <td>Controls the movement of the print head, build platform and filament.</td>
+    </tr>
 
-<tr>
-    <td>Control</td>
-    <td>Stepper Motors</td>
-    <td>X-axis, Y-axis, Z-axis and extruder motors</td>
-    <td>Converts electrical pulses into precise rotational movement.</td>
-    <td>Motors are connected to the respective motion and extrusion mechanisms.</td>
-    <td>Controls the movement of the print head, build platform and filament.</td>
-</tr>
+    <tr>
+        <td>Control</td>
+        <td>User Interface</td>
+        <td>LCD display, buttons/knob</td>
+        <td>Allows the user to monitor and control printing parameters.</td>
+        <td>A display and input controls are connected to the control board.</td>
+        <td>Provides communication between the user and the printer.</td>
+    </tr>
 
-<tr>
-    <td>Control</td>
-    <td>User Interface</td>
-    <td>LCD display, buttons/knob</td>
-    <td>Allows the user to monitor and control printing parameters.</td>
-    <td>A display and input controls are connected to the control board.</td>
-    <td>Provides communication between the user and the printer.</td>
-</tr>
+    <tr>
+        <td>Guidance &amp; Safety</td>
+        <td>X-Y-Z Motion System</td>
+        <td>Guide rods/rails, belts, pulleys, threaded Z-axis rods</td>
+        <td>Provides accurate three-dimensional movement.</td>
+        <td>Linear guides and transmission mechanisms are arranged along the three axes.</td>
+        <td>Works with stepper motors and the controller to position the nozzle accurately.</td>
+    </tr>
 
-<tr>
-    <td>Guidance &amp; Safety</td>
-    <td>X-Y-Z Motion System</td>
-    <td>Guide rods/rails, belts, pulleys, threaded Z-axis rods</td>
-    <td>Provides accurate three-dimensional movement.</td>
-    <td>Linear guides and transmission mechanisms are arranged along the three axes.</td>
-    <td>Works with stepper motors and the controller to position the nozzle accurately.</td>
-</tr>
+    <tr>
+        <td>Guidance &amp; Safety</td>
+        <td>Printer Frame</td>
+        <td>Rigid frame, brackets, fasteners</td>
+        <td>Supports the components and reduces vibration during printing.</td>
+        <td>A rigid structure holds the motion system, build platform and electronics.</td>
+        <td>Maintains alignment between the nozzle, motion system and build platform.</td>
+    </tr>
 
-<tr>
-    <td>Guidance &amp; Safety</td>
-    <td>Printer Frame</td>
-    <td>Rigid frame, brackets, fasteners</td>
-    <td>Supports the components and reduces vibration during printing.</td>
-    <td>A rigid structure holds the motion system, build platform and electronics.</td>
-    <td>Maintains alignment between the nozzle, motion system and build platform.</td>
-</tr>
+    <tr>
+        <td>Guidance &amp; Safety</td>
+        <td>Build Platform</td>
+        <td>Glass bed, supports, levelling knobs</td>
+        <td>Provides a stable surface for the printed object.</td>
+        <td>A glass build plate is mounted with a manual levelling mechanism.</td>
+        <td>Receives the material deposited by the nozzle.</td>
+    </tr>
 
-<tr>
-    <td>Guidance &amp; Safety</td>
-    <td>Build Platform</td>
-    <td>Glass bed, supports, levelling knobs</td>
-    <td>Provides a stable surface for the printed object.</td>
-    <td>A glass build plate is mounted with a manual levelling mechanism.</td>
-    <td>Receives the material deposited by the nozzle.</td>
-</tr>
+    <tr>
+        <td>Guidance &amp; Safety</td>
+        <td>Safety System</td>
+        <td>Limit switches, emergency stop switch</td>
+        <td>Helps prevent excessive movement and allows the printer to be stopped during an emergency.</td>
+        <td>Sensors and an emergency switch are integrated into the printer.</td>
+        <td>Provides safety feedback and allows immediate interruption of operation.</td>
+    </tr>
 
-<tr>
-    <td>Guidance &amp; Safety</td>
-    <td>Safety System</td>
-    <td>Limit switches, emergency stop switch</td>
-    <td>Helps prevent excessive movement and allows the printer to be stopped during an emergency.</td>
-    <td>Sensors and an emergency switch are integrated into the printer.</td>
-    <td>Provides safety feedback and allows immediate interruption of operation.</td>
-</tr>
+    <tr>
+        <td>Guidance &amp; Safety</td>
+        <td>Cooling System</td>
+        <td>Cooling fan, fan duct</td>
+        <td>Removes excess heat and helps cool the deposited material.</td>
+        <td>A fan is mounted near the hot end with a suitable airflow path.</td>
+        <td>Works with the hot end and temperature control system.</td>
+    </tr>
 
-<tr>
-    <td>Guidance &amp; Safety</td>
-    <td>Cooling System</td>
-    <td>Cooling fan, fan duct</td>
-    <td>Removes excess heat and helps cool the deposited material.</td>
-    <td>A fan is mounted near the hot end with a suitable airflow path.</td>
-    <td>Works with the hot end and temperature control system.</td>
-</tr>
+    <tr>
+        <td>Output</td>
+        <td>Nozzle</td>
+        <td>Printing nozzle</td>
+        <td>Deposits melted filament in controlled paths to form successive layers.</td>
+        <td>A small nozzle is fitted at the end of the hot-end assembly.</td>
+        <td>Works with the extruder and motion system to create the required object.</td>
+    </tr>
 
-<tr>
-    <td>Output</td>
-    <td>Nozzle</td>
-    <td>Printing nozzle</td>
-    <td>Deposits melted filament in controlled paths to form successive layers.</td>
-    <td>A small nozzle is fitted at the end of the hot-end assembly.</td>
-    <td>Works with the extruder and motion system to create the required object.</td>
-</tr>
+    <tr>
+        <td>Power</td>
+        <td>Power Supply</td>
+        <td>DC power supply, wires, connectors</td>
+        <td>Provides electrical power to the printer.</td>
+        <td>Power supply is connected to the control system and electrical components.</td>
+        <td>Supplies power to motors, heaters, sensors and other components.</td>
+    </tr>
 
-<tr>
-    <td>Power</td>
-    <td>Power Supply</td>
-    <td>DC power supply, wires, connectors</td>
-    <td>Provides electrical power to the printer.</td>
-    <td>Power supply is connected to the control system and electrical components.</td>
-    <td>Supplies power to motors, heaters, sensors and other components.</td>
-</tr>
-
-<tr>
-    <td colspan="6">
-        <b>Overall Interaction:</b>
-        The digital model is processed into printing instructions. The control
-        system coordinates the stepper motors, extruder, heater and sensors.
-        PLA filament moves from the spool through the extruder to the heated
-        nozzle, where it is deposited layer by layer onto the glass build
-        platform. The X, Y and Z motion system provides accurate positioning,
-        while the sensors and safety components monitor the printing process.
-    </td>
-</tr>
+</table>
