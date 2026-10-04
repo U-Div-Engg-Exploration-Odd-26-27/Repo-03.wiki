@@ -415,7 +415,7 @@
 
         th, td {
             border: 1px solid #000;
-            padding: 14px 18px;
+            padding: 12px 15px;
             text-align: left;
         }
 
@@ -434,7 +434,7 @@
 
 <body>
 
-    <h1>3.3 Identifying Clients – Objective</h1>
+    <h1>Identifying Clients – Objective</h1>
 
     <table>
         <tr>
@@ -444,23 +444,100 @@
 
         <tr>
             <td class="number">1</td>
-            <td>Low manufacturing and operating costs</td>
+            <td>Print the 3D model accurately</td>
         </tr>
 
         <tr>
             <td class="number">2</td>
-            <td>High print quality and accuracy</td>
+            <td>Print the model in different colour</td>
         </tr>
 
         <tr>
             <td class="number">3</td>
-            <td>Ability to print with different materials</td>
+            <td>Melt the filament safely and consistently</td>
         </tr>
 
         <tr>
             <td class="number">4</td>
-            <td>Simple and easy operation and maintenance</td>
+            <td>Keep the machine temperature moderate</td>
         </tr>
 
         <tr>
+            <td class="number">5</td>
+            <td>Have a monitor to access the machine</td>
+        </tr>
 
+        <tr>
+            <td class="number">6</td>
+            <td>Allow to print with different filament material</td>
+        </tr>
+
+        <tr>
+            <td class="number">7</td>
+            <td>Reduce the waste of filament</td>
+        </tr>
+
+        <tr>
+            <td class="number">8</td>
+            <td>Resume printing after a power failure</td>
+        </tr>
+
+        <tr>
+            <td class="number">9</td>
+            <td>It should have user friendly interface</td>
+        </tr>
+
+        <tr>
+            <td class="number">10</td>
+            <td>It should be easily repairable</td>
+        </tr>
+
+        <tr>
+            <td class="number">11</td>
+            <td>It should consume less energy</td>
+        </tr>
+
+        <tr>
+            <td class="number">12</td>
+            <td>Reduce the noise</td>
+        </tr>
+
+        <tr>
+            <td class="number">13</td>
+            <td>Easy removal of the finished product from the surface</td>
+        </tr>
+
+        <tr>
+            <td class="number">14</td>
+            <td>Stable movement during printing</td>
+        </tr>
+
+        <tr>
+            <td class="number">15</td>
+            <td>Detect printing error during printing</td>
+        </tr>
+
+        <tr>
+            <td class="number">16</td>
+            <td>Create complex model with ease</td>
+        </tr>
+
+        <tr>
+            <td class="number">17</td>
+            <td>Adjust printing speed easily</td>
+        </tr>
+
+        <tr>
+            <td class="number">18</td>
+            <td>Operate with minimal maintenance</td>
+        </tr>
+
+        <tr>
+            <td class="number">19</td>
+            <td>Protect user from hot components</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
