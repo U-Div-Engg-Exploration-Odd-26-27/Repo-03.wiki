@@ -1,0 +1,46 @@
+NEED STATEMENT
+
+3.1 Question and Answer
+
+1. What is the main purpose of the product?
+Ans: To convert a digital 3D model into a physical object.
+2. How does a 3D printer create an object?
+Ans: It builds the object by depositing material layer by layer.
+3. What material should be used to 3D print the objects?
+Ans: PLA filament.
+4. How should the filament be supplied?
+Ans: The extruder should push the filament to the nozzle.
+5. How should the filament be deposited?
+Ans: Through the heated nozzle.
+6. How is the filament converted into useful liquid material?
+Ans: The nozzle converts the filament into printable material.
+7. Which type of motor are we using?
+Ans: Stepper motor.
+8. How should the temperature of the nozzle be controlled?
+Ans: Using a heater and temperature sensor.
+9. How should the printer frame be designed?
+Ans: It should be rigid enough to reduce vibration during printing.
+10. How does the printer control nozzle position?
+Ans: Stepper motors move the nozzle along the required axes.
+11. What is the purpose of using different types of filaments?
+Ans: To allow the printer to create objects using different materials.
+12. How accurate should the printer be?
+Ans: Should produce objects with reasonable dimensional accuracy.
+13. How can we reduce the cost of printing?
+Ans: By minimising material usage and printing time.
+14. How should the printer minimise material wastage?
+Ans: By controlling extrusion and infill.
+15. What should be the range of layer height?
+Ans: The layer height should be 0.1mm to 0.4mm.
+16. What is the objective of using a filament sensor?
+Ans: To detect filament depletion or breakage and prevent failed prints.
+17. What is the function of X, Y and Z axes in a 3D printer?
+Ans: To control the 3-dimensional movement of the print head and bed. (Base)
+18. What is the objective of using an emergency stop switch?
+Ans: To stop the printer immediately during an emergency.
+19. What does a temperature sensor do?
+Ans: To maintain an accurate printing temperature.
+20. What should be the max build volume of the 3D printer?
+Ans: It should be sufficient enough to print the required component size. (Ex: 200mm x 200mm x 200mm)
+
+
