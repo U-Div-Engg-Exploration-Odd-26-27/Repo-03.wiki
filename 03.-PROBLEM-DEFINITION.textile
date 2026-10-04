@@ -282,3 +282,133 @@ C<<!DOCTYPE html>
 </div>
 </body>
 </html>>
+<pre><code>```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Basic Survey and Requirements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: white;
+            color: black;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 18px;
+            vertical-align: middle;
+            font-size: 20px;
+        }
+
+        th {
+            background-color: #e6e6e6;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .number {
+            width: 8%;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .question {
+            width: 42%;
+            font-weight: bold;
+        }
+
+        .requirement {
+            width: 50%;
+        }
+
+        @media print {
+            body {
+                margin: 20px;
+            }
+
+            table {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>3.2 BASIC SURVEY AND REQUIREMENTS</h1>
+
+    <table>
+
+        <tr>
+            <th class="number">Sl. No.</th>
+            <th class="question">Survey Question</th>
+            <th class="requirement">Requirement</th>
+        </tr>
+
+        <tr>
+            <td class="number">1.</td>
+            <td class="question">
+                Is the printer affordable?
+            </td>
+            <td class="requirement">
+                The printer should have low manufacturing and operating costs.
+            </td>
+        </tr>
+
+        <tr>
+            <td class="number">2.</td>
+            <td class="question">
+                Does it provide good print quality?
+            </td>
+            <td class="requirement">
+                The printer should produce accurate and smooth objects.
+            </td>
+        </tr>
+
+        <tr>
+            <td class="number">3.</td>
+            <td class="question">
+                Is maintenance easy?
+            </td>
+            <td class="requirement">
+                Components should be easily accessible for cleaning and replacement.
+            </td>
+        </tr>
+
+        <tr>
+            <td class="number">4.</td>
+            <td class="question">
+                Is it easy to operate?
+            </td>
+            <td class="requirement">
+                The printer should have a simple and user-friendly operation.
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
+```
+</code></pre>
