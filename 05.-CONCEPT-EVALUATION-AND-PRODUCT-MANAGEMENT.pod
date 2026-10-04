@@ -1,5 +1,105 @@
 PUGH CAHRT
 <!DOCTYPE html>
+<html>
+<head>
+    <title>Pugh Chart - Task 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0d1117;
+            color: white;
+            padding: 40px;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-style: italic;
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            max-width: 900px;
+        }
+
+        th, td {
+            border: 2px solid #3b424b;
+            padding: 22px 30px;
+            font-size: 22px;
+            text-align: left;
+        }
+
+        th {
+            text-align: center;
+            font-size: 24px;
+        }
+
+        td:last-child {
+            text-align: center;
+            width: 25%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>PUGH CHART</h1>
+
+    <h2>Task 1: Assign Weights to the Objectives</h2>
+
+    <table>
+        <tr>
+            <th>Objectives</th>
+            <th>Weights</th>
+        </tr>
+
+        <tr>
+            <td>Safety</td>
+            <td>9</td>
+        </tr>
+
+        <tr>
+            <td>Ease of use</td>
+            <td>7</td>
+        </tr>
+
+        <tr>
+            <td>Portability</td>
+            <td>5</td>
+        </tr>
+
+        <tr>
+            <td>Use of standard components</td>
+            <td>6</td>
+        </tr>
+
+        <tr>
+            <td>Cost</td>
+            <td>6</td>
+        </tr>
+    </table>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
