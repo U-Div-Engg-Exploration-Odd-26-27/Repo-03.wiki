@@ -103,14 +103,6 @@
   <li><b>Applications:</b> Perfect for miniatures, dental models, and intricate jewelry.</li>
 </ul>
 
-  <li>Compact FDM/FFF 3D printer</li>
-  <li>Build volume of 180 × 180 × 180 mm</li>
-  <li>Automatic mesh bed leveling with SuperPINDA probe</li>
-  <li>Bowden extruder setup with 3:1 gearing</li>
-  <li>Features network connectivity and a full-color LCD screen</li>
-  <li>Magnetic heatbed with removable spring steel sheets</li>
-</ul>
-
 <h2>4. Webpages Related to 3D Printers</h2>
 <ul>
   <li><a href="https://store.creality.com/" target="_blank"><b>Creality</b></a>: 3D printers, specifications and support</li>
