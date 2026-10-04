@@ -123,3 +123,95 @@ These references will be used to study existing DIY designs and identify
 useful features, mechanisms, components, and possible improvements for the
 proposed miniature 3D printer.
 </p>
+
+
+
+
+
+<table width="100%" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; border-color: #444; font-family: Arial, sans-serif; font-size: 14px;">
+  <thead>
+    <tr style="background-color: #2d2d2d; color: #ffffff; text-align: left;">
+      <th style="padding: 12px;">Sl. No.</th>
+      <th style="padding: 12px;">Component</th>
+      <th style="padding: 12px;">Sub-Components</th>
+      <th style="padding: 12px;">Working Principle</th>
+      <th style="padding: 12px;">Construction Details</th>
+      <th style="padding: 12px;">Interaction Aspects</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1</strong></td>
+      <td><strong>Frame & Structural System</strong></td>
+      <td>
+        <ul>
+          <li>Stylized wooden/metal frame[span_4](start_span)[span_4](end_span)</li>
+          <li>Corner brackets[span_5](start_span)[span_5](end_span)</li>
+          <li>Guide rods & linear shafts[span_6](start_span)[span_6](end_span)</li>
+        </ul>
+      </td>
+      <td>Provides a rigid mechanical skeleton to withstand dynamic forces and minimize vibration during high-speed printing[span_7](start_span)[span_7](end_span).</td>
+      <td>Constructed using sturdy wooden panels or aluminum extrusions, secured with polymer/metal corner brackets[span_8](start_span)[span_8](end_span) and bolted joints.</td>
+      <td>Houses and aligns the motion system, electronics, and gantry components securely.</td>
+    </tr>
+    <tr style="background-color: #1e1e1e; color: #f0f0f0;">
+      <td><strong>2</strong></td>
+      <td><strong>Motion System (Axes)</strong></td>
+      <td>
+        <ul>
+          <li>X-axis carriage[span_9](start_span)[span_9](end_span)</li>
+          <li>Y-axis build platform[span_10](start_span)[span_10](end_span)</li>
+          <li>Z-axis threaded leadscrew[span_11](start_span)[span_11](end_span)</li>
+          <li>Stepper motors (X, Y, Z)[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span)</li>
+        </ul>
+      </td>
+      <td>Converts electrical step pulses from the controller into precise linear mechanical motion across Cartesian coordinates.</td>
+      <td>Utilizes NEMA 17 stepper motors[span_14](start_span)[span_14](end_span), GT2 timing belts, pulleys, smooth steel guide rods, and brass threaded nuts.</td>
+      <td>Receives driver signals from the main control board to position the print head and bed accurately.</td>
+    </tr>
+    <tr>
+      <td><strong>3</strong></td>
+      <td><strong>Extrusion & Hotend System</strong></td>
+      <td>
+        <ul>
+          <li>Filament spool holder[span_15](start_span)[span_15](end_span)</li>
+          <li>Extruder drive gear & motor[span_16](start_span)[span_16](end_span)</li>
+          <li>Heater block & nozzle[span_17](start_span)[span_17](end_span)</li>
+          <li>Heat sink & cooling fan[span_18](start_span)[span_18](end_span)</li>
+        </ul>
+      </td>
+      <td>Pulls solid PLA filament[span_19](start_span)[span_19](end_span), melts it precisely at ~200°C in the heater block, and extrudes it through the nozzle.</td>
+      <td>Assembled with a geared extruder feeder, an aluminum heater block, a brass nozzle, a stainless steel throat tube, and cooling fans[span_20](start_span)[span_20](end_span).</td>
+      <td>Interacts with the control board for heating loops and the X-axis carriage for deposition positioning.</td>
+    </tr>
+    <tr style="background-color: #1e1e1e; color: #f0f0f0;">
+      <td><strong>4</strong></td>
+      <td><strong>Print Bed System</strong></td>
+      <td>
+        <ul>
+          <li>Glass/Aluminum print bed[span_21](start_span)[span_21](end_span)</li>
+          <li>Heated bed PCB</li>
+          <li>Manual leveling knobs & springs[span_22](start_span)[span_22](end_span)</li>
+        </ul>
+      </td>
+      <td>Provides a flat, temperature-controlled staging surface that ensures initial layer adhesion and prevents thermal warping.</td>
+      <td>Borosilicate glass plate[span_23](start_span)[span_23](end_span) mounted over a silicone/PCB heated bed, supported by leveling thumbscrews and tension springs.</td>
+      <td>Interacts with the Z-axis limit/probe for gap calibration and receives molten filament from the hotend.</td>
+    </tr>
+    <tr>
+      <td><strong>5</strong></td>
+      <td><strong>Electronics & Control System</strong></td>
+      <td>
+        <ul>
+          <li>Microcontroller / Mainboard</li>
+          <li>Power Supply Unit (PSU)[span_24](start_span)[span_24](end_span)</li>
+          <li>LCD/OLED Display UI</li>
+          <li>Thermistor sensors & Filament detector[span_25](start_span)[span_25](end_span)</li>
+        </ul>
+      </td>
+      <td>Interprets G-code instructions, orchestrates motor movements, regulates thermal feedback loops, and manages user input.</td>
+      <td>Features a 32-bit microcontroller board, switching power supply unit, interface screen, and wired safety sensors.</td>
+      <td>Directly interfaces with all electromechanical sub-assemblies (motors, heaters, fans, and sensors).</td>
+    </tr>
+  </tbody>
+</table>
