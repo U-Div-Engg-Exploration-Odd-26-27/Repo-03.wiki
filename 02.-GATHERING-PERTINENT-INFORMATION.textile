@@ -1,3 +1,276 @@
-PERTINENT INFORMATION
-<
-<h1>3D PRINTER – EXISTING PRODUCT STUDY</h1> <h2>1. What is a 3D Printer?</h2> <p>A <b>3D printer</b> is a machine that makes a three-dimensional object from a digital design. It creates the object by adding material <b>layer by layer</b>.</p> <h2>2. Creality Ender-3 V3 SE</h2> <img src="https://github.com/user-attachments/assets/a648f67d-0a23-4b79-9621-f9e6dcf435c2" width="474" height="474" alt="Creality Ender-3 V3 SE"> <h3>Basic Information</h3> <ul> <li><b>Type:</b> FDM/FFF 3D printer</li> <li><b>Automatic bed leveling:</b> Yes</li> <li><b>Extruder:</b> Direct-drive</li> <li><b>Build volume:</b> 220 × 220 × 250 mm</li> <li><b>Maximum print speed:</b> Up to 250 mm/s</li> <li><b>Materials:</b> PLA, PETG and TPU</li> <li><b>Applications:</b> Prototypes, education and hobby projects</li> </ul> <h2>3. Existing Solutions for 3D Printing</h2> <h3>3.1 Creality Ender-3 V3 SE</h3> <ul> <li>FDM/FFF 3D printer</li> <li>Automatic bed leveling</li> <li>Direct-drive extruder</li> <li>Suitable for prototypes and education</li> <li>Uses materials such as PLA and PETG</li> </ul> <h3>3.2 Anycubic Kobra 2 Neo</h3> <img src="https://github.com/user-attachments/assets/82c42538-11b2-45c5-8f6b-763b26025011" width="500" alt="Anycubic Kobra 2 Neo"> <ul> <li>FDM/FFF 3D printer</li> <li>Automatic leveling</li> <li>Direct-drive extrusion</li> <li>Print speed up to 250 mm/s</li> <li>Build volume: 220 × 220 × 250 mm</li> <li>Suitable for prototypes, models and education</li> </ul> <h3>3.3 Bambu Lab A1</h3> <ul> <li>High-speed FDM printer</li> <li>Automatic calibration</li> <li>Easy to operate</li> <li>Multi-colour printing is possible with AMS Lite</li> <li>Suitable for rapid prototyping and small-scale production</li> </ul> <h3>3.4 Resin 3D Printer</h3> <ul> <li>Uses liquid photopolymer resin</li> <li>Produces very detailed objects</li> <li>Provides smooth surface finish</li> <li>Used for miniatures, jewelry and dental models</li> <li>Requires washing and curing after printing</li> </ul> <h2>4. Webpages Related to 3D Printers</h2> <ul> <li><b>Creality:</b> 3D printers, specifications and support</li> <li><b>Prusa Research:</b> 3D printers, materials and software</li> <li><b>UltiMaker:</b> Professional and industrial 3D printing</li> <li><b>MakerBot:</b> Educational and professional 3D printing</li> <li><b>3Ding India:</b> 3D printers, scanners and printing services</li> <li><b>3Idea Technology:</b> 3D printers, scanners and accessories</li> <li><b>WOL3D:</b> 3D printers, filament, resin and spare parts</li> </ul> <h2>5. Components and Sub-components of Creality Ender-3 V3 SE</h2> <table border="1" cellpadding="8" cellspacing="0"> <tr> <th>Main Component</th> <th>Sub-components</th> <th>Function</th> </tr> <tr> <td>Frame</td> <td>Aluminum profiles, base, brackets and screws</td> <td>Supports the printer</td> </tr> <tr> <td>X-axis</td> <td>Motor, belt, pulley and carriage</td> <td>Moves the printhead left and right</td> </tr> <tr> <td>Y-axis</td> <td>Motor, belt, pulley and bed carriage</td> <td>Moves the bed forward and backward</td> </tr> <tr> <td>Z-axis</td> <td>Z motors, lead screws and timing system</td> <td>Moves the printhead up and down</td> </tr> <tr> <td>Extruder</td> <td>Drive gears, idler and filament path</td> <td>Pushes filament to the hotend</td> </tr> <tr> <td>Hotend</td> <td>Heater, heat block, heat sink, nozzle and thermistor</td> <td>Melts the filament</td> </tr> <tr> <td>Build Platform</td> <td>Heated bed and build plate</td> <td>Supports the printed object</td> </tr> <tr> <td>Leveling System</td> <td>Leveling sensor and strain sensor</td> <td>Measures bed position</td> </tr> <tr> <td>Cooling System</td> <td>Hotend fan and part-cooling fan</td> <td>Cools the hotend and printed material</td> </tr> <tr> <td>Electronics</td> <td>Mainboard, motor drivers, sensors and wiring</td> <td>Controls the printer</td> </tr> <tr> <td>User Interface</td> <td>Color screen and control knob</td> <td>Allows the user to operate the printer</td> </tr> <tr> <td>Power System</td> <td>Power supply, switch and cables</td> <td>Provides electrical power</td> </tr> <tr> <td>Filament System</td> <td>Spool holder and filament path</td> <td>Stores and supplies filament</td> </tr> </table> <h2>6. Working Principle</h2> <p>The Creality Ender-3 V3 SE works using <b>Fused Filament Fabrication (FFF)</b>.</p> <p><b>3D Model → Slicing Software → G-code → Mainboard → Motors and Heater → Extruder → Hotend → Nozzle → Layer-by-Layer Printing → Final Object</b></p> <h3>Simple Working Process</h3> <ol> <li>Create or download a 3D model.</li> <li>Convert the model into layers using slicing software.</li> <li>The software generates G-code.</li> <li>The extruder pushes filament into the hotend.</li> <li>The heater melts the filament.</li> <li>The nozzle deposits the melted filament.</li> <li>The motors move the printhead and bed.</li> <li>The material cools and becomes solid.</li> <li>The process continues until the object is complete.</li> </ol> <h2>7. Interaction Aspect / Function</h2> <table border="1" cellpadding="8" cellspacing="0"> <tr> <th>Interaction</th> <th>Components</th> <th>Function</th> </tr> <tr> <td>Material</td> <td>Filament → Extruder → Hotend → Nozzle</td> <td>Feeds and melts material</td> </tr> <tr> <td>Mechanical</td> <td>Motors → Belts → Axes</td> <td>Controls movement</td> </tr> <tr> <td>Thermal</td> <td>Heater → Hotend → Filament</td> <td>Melts filament</td> </tr> <tr> <td>Sensing</td> <td>Leveling sensor → Mainboard</td> <td>Measures bed position</td> </tr> <tr> <td>Control</td> <td>Display → Mainboard</td> <td>Allows user control</td> </tr> <tr> <td>Cooling</td> <td>Fans → Hotend/Printed part</td> <td>Controls temperature</td> </tr> <tr> <td>Electrical</td> <td>Power supply → Mainboard</td> <td>Supplies electrical power</td> </tr> </table> <h2>8. Market and Local Observations</h2> <h3>8.1 Automatic Bed Levelling – Creality CR Touch</h3> <img src="https://github.com/user-attachments/assets/eb35afc3-f643-4ffe-9666-6fead9e863de" width="500" alt="Creality CR Touch"> <p><b>Pertinent information:</b> Automatic bed leveling measures the position of the print bed and helps improve first-layer printing.</p> <p><b>Design idea:</b> Use automatic bed leveling to make the printer easier to set up.</p> <h3>8.2 Enclosed 3D Printer – Creality K1</h3> <img src="https://github.com/user-attachments/assets/accf6525-b010-4a4a-81b4-3b5abef76b60" width="500" alt="Creality K1"> <p><b>Pertinent information:</b> An enclosure protects the printing area and can improve safety.</p> <p><b>Design idea:</b> Add a protective enclosure for use in classrooms and laboratories.</p> <h3>8.3 Filament Storage and Drying – SUNLU</h3> <img src="https://github.com/user-attachments/assets/58900a48-8aec-48ec-8031-e3a52dbbca5c" width="500" alt="SUNLU Filament Dryer"> <p><b>Pertinent information:</b> Filament can absorb moisture. A filament dryer helps maintain suitable moisture conditions.</p> <p><b>Design idea:</b> Add compact filament storage and drying near the printer.</p> <h3>8.4 Camera and Remote Monitoring</h3> <img src="https://github.com/user-attachments/assets/239d66b7-8d8f-4074-80c3-1a26b65ff41c" width="500" alt="3D Printer Camera Monitoring"> <p><b>Pertinent information:</b> A camera and Wi-Fi connection can allow users to monitor printing remotely using a phone or computer.</p> <p><b>Design idea:</b> Add a camera and Wi-Fi system for remote monitoring.</p> <h3>8.5 Multi-colour Printing</h3> <p><b>Pertinent information:</b> Some modern 3D printers can automatically change filament to print using different colours.</p> <p><b>Design idea:</b> Add an automatic filament-changing system to improve printer versatility.</p> <h2>9. Cost Estimation</h2> <table border="1" cellpadding="8" cellspacing="0"> <tr> <th>Item</th> <th>Estimated Cost (₹)</th> </tr> <tr> <td>Creality Ender-3 V3 SE printer</td> <td>18,500</td> </tr> <tr> <td>PLA filament – 1 kg</td> <td>1,000–1,500</td> </tr> <tr> <td>Spare nozzles</td> <td>200–500</td> </tr> <tr> <td>Basic tools and maintenance accessories</td> <td>500–1,000</td> </tr> <tr> <th>Total Estimated Initial Cost</th> <th>₹20,200–₹21,500</th> </tr> </table> <h2>10. Final Design Ideas</h2> <p>Based on the study of existing 3D printers, the proposed printer can include:</p> <ul> <li>Automatic bed leveling</li> <li>Protective enclosure</li> <li>Filament storage and drying</li> <li>Camera and remote monitoring</li> <li>Wi-Fi connectivity</li> <li>Simple user interface</li> <li>Low-cost construction</li> <li>Easy-to-replace components</li> <li>Optional multi-colour printing</li> </ul>
+<h1>3D PRINTER – EXISTING PRODUCT STUDY</h1>
+
+<h2>1. What is a 3D Printer?</h2>
+<p>A <b>3D printer</b> is a machine that makes a three-dimensional object from a digital design. It creates the object by adding material <b>layer by layer</b>.</p>
+
+<h2>2. Creality Ender-3 V3 SE</h2>
+<img src="https://github.com/user-attachments/assets/a648f67d-0a23-4b79-9621-f9e6dcf435c2" width="474" height="474" alt="Creality Ender-3 V3 SE">
+<h3>Basic Information</h3>
+<ul>
+  <li><b>Type:</b> FDM/FFF 3D printer</li>
+  <li><b>Automatic bed leveling:</b> Yes</li>
+  <li><b>Extruder:</b> Direct-drive</li>
+  <li><b>Build volume:</b> 220 × 220 × 250 mm</li>
+  <li><b>Maximum print speed:</b> Up to 250 mm/s</li>
+  <li><b>Materials:</b> PLA, PETG and TPU</li>
+  <li><b>Applications:</b> Prototypes, education and hobby projects</li>
+</ul>
+
+<h2>3. Existing Solutions for 3D Printing</h2>
+
+<h3>3.1 Creality Ender-3 V3 SE</h3>
+<ul>
+  <li>FDM/FFF 3D printer</li>
+  <li>Automatic bed leveling</li>
+  <li>Direct-drive extruder</li>
+  <li>Suitable for prototypes and education</li>
+  <li>Uses materials such as PLA and PETG</li>
+</ul>
+
+<h3>3.2 Anycubic Kobra 2 Neo</h3>
+<img src="https://github.com/user-attachments/assets/82c42538-11b2-45c5-8f6b-763b26025011" width="500" alt="Anycubic Kobra 2 Neo">
+<ul>
+  <li>FDM/FFF 3D printer</li>
+  <li>Automatic leveling</li>
+  <li>Direct-drive extrusion</li>
+  <li>Print speed up to 250 mm/s</li>
+  <li>Build volume: 220 × 220 × 250 mm</li>
+  <li>Suitable for prototypes, models and education</li>
+</ul>
+
+<h3>3.3 Bambu Lab A1</h3>
+<img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQuO3Ecu5O9r1YSGyH7bpIcfu1N7gwdvg91Um-i-FBMc8-CFxBbtRCYXFpDZxax0_08ieFi3grPqUoMdg8" width="500" alt="Bambu Lab A1">
+<ul>
+  <li>High-speed FDM printer</li>
+  <li>Automatic calibration</li>
+  <li>Easy to operate</li>
+  <li>Multi-colour printing is possible with AMS Lite</li>
+  <li>Suitable for rapid prototyping and small-scale production</li>
+</ul>
+
+<h3>3.4 Resin 3D Printer</h3>
+<img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRyN4eKm9PWGEZgcuGapjlbipHyWyUBkh6BpnBQCVnSO10ck-5No42WSSQF62465DpUcTtt70wEMOmouHE" width="500" alt="Resin 3D Printer">
+<ul>
+  <li>Uses liquid photopolymer resin</li>
+  <li>Produces very detailed objects</li>
+  <li>Provides smooth surface finish</li>
+  <li>Used for miniatures, jewelry and dental models</li>
+  <li>Requires washing and curing after printing</li>
+</ul>
+
+<h2>4. Webpages Related to 3D Printers</h2>
+<ul>
+  <li><a href="https://store.creality.com/" target="_blank"><b>Creality</b></a>: 3D printers, specifications and support</li>
+  <li><a href="https://www.prusa3d.com/" target="_blank"><b>Prusa Research</b></a>: 3D printers, materials and software</li>
+  <li><a href="https://ultimaker.com/" target="_blank"><b>UltiMaker</b></a>: Professional and industrial 3D printing</li>
+  <li><a href="https://www.makerbot.com/" target="_blank"><b>MakerBot</b></a>: Educational and professional 3D printing</li>
+  <li><a href="https://www.3ding.in/" target="_blank"><b>3Ding India</b></a>: 3D printers, scanners and printing services</li>
+  <li><a href="https://www.3idea.in/" target="_blank"><b>3Idea Technology</b></a>: 3D printers, scanners and accessories</li>
+  <li><a href="https://wol3d.com/" target="_blank"><b>WOL3D</b></a>: 3D printers, filament, resin and spare parts</li>
+  <li><a href="https://bambulab.com/" target="_blank"><b>Bambu Lab</b></a>: High-speed, multi-color 3D printing technology</li>
+  <li><a href="https://www.elegoo.com/" target="_blank"><b>Elegoo</b></a>: Popular and affordable Resin and FDM 3D printers</li>
+  <li><a href="https://www.anycubic.com/" target="_blank"><b>Anycubic</b></a>: Versatile FDM and Resin 3D printers for all users</li>
+</ul>
+
+<h2>5. Components and Sub-components of Creality Ender-3 V3 SE</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <th>Main Component</th>
+    <th>Sub-components</th>
+    <th>Function</th>
+  </tr>
+  <tr>
+    <td>Frame</td>
+    <td>Aluminum profiles, base, brackets and screws</td>
+    <td>Supports the printer</td>
+  </tr>
+  <tr>
+    <td>X-axis</td>
+    <td>Motor, belt, pulley and carriage</td>
+    <td>Moves the printhead left and right</td>
+  </tr>
+  <tr>
+    <td>Y-axis</td>
+    <td>Motor, belt, pulley and bed carriage</td>
+    <td>Moves the bed forward and backward</td>
+  </tr>
+  <tr>
+    <td>Z-axis</td>
+    <td>Z motors, lead screws and timing system</td>
+    <td>Moves the printhead up and down</td>
+  </tr>
+  <tr>
+    <td>Extruder</td>
+    <td>Drive gears, idler and filament path</td>
+    <td>Pushes filament to the hotend</td>
+  </tr>
+  <tr>
+    <td>Hotend</td>
+    <td>Heater, heat block, heat sink, nozzle and thermistor</td>
+    <td>Melts the filament</td>
+  </tr>
+  <tr>
+    <td>Build Platform</td>
+    <td>Heated bed and build plate</td>
+    <td>Supports the printed object</td>
+  </tr>
+  <tr>
+    <td>Leveling System</td>
+    <td>Leveling sensor and strain sensor</td>
+    <td>Measures bed position</td>
+  </tr>
+  <tr>
+    <td>Cooling System</td>
+    <td>Hotend fan and part-cooling fan</td>
+    <td>Cools the hotend and printed material</td>
+  </tr>
+  <tr>
+    <td>Electronics</td>
+    <td>Mainboard, motor drivers, sensors and wiring</td>
+    <td>Controls the printer</td>
+  </tr>
+  <tr>
+    <td>User Interface</td>
+    <td>Color screen and control knob</td>
+    <td>Allows the user to operate the printer</td>
+  </tr>
+  <tr>
+    <td>Power System</td>
+    <td>Power supply, switch and cables</td>
+    <td>Provides electrical power</td>
+  </tr>
+  <tr>
+    <td>Filament System</td>
+    <td>Spool holder and filament path</td>
+    <td>Stores and supplies filament</td>
+  </tr>
+</table>
+
+<h2>6. Working Principle</h2>
+<p>The Creality Ender-3 V3 SE works using <b>Fused Filament Fabrication (FFF)</b>.</p>
+<p><b>3D Model → Slicing Software → G-code → Mainboard → Motors and Heater → Extruder → Hotend → Nozzle → Layer-by-Layer Printing → Final Object</b></p>
+
+<h3>Simple Working Process</h3>
+<ol>
+  <li>Create or download a 3D model.</li>
+  <li>Convert the model into layers using slicing software.</li>
+  <li>The software generates G-code.</li>
+  <li>The extruder pushes filament into the hotend.</li>
+  <li>The heater melts the filament.</li>
+  <li>The nozzle deposits the melted filament.</li>
+  <li>The motors move the printhead and bed.</li>
+  <li>The material cools and becomes solid.</li>
+  <li>The process continues until the object is complete.</li>
+</ol>
+
+<h2>7. Interaction Aspect / Function</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <th>Interaction</th>
+    <th>Components</th>
+    <th>Function</th>
+  </tr>
+  <tr>
+    <td>Material</td>
+    <td>Filament → Extruder → Hotend → Nozzle</td>
+    <td>Feeds and melts material</td>
+  </tr>
+  <tr>
+    <td>Mechanical</td>
+    <td>Motors → Belts → Axes</td>
+    <td>Controls movement</td>
+  </tr>
+  <tr>
+    <td>Thermal</td>
+    <td>Heater → Hotend → Filament</td>
+    <td>Melts filament</td>
+  </tr>
+  <tr>
+    <td>Sensing</td>
+    <td>Leveling sensor → Mainboard</td>
+    <td>Measures bed position</td>
+  </tr>
+  <tr>
+    <td>Control</td>
+    <td>Display → Mainboard</td>
+    <td>Allows user control</td>
+  </tr>
+  <tr>
+    <td>Cooling</td>
+    <td>Fans → Hotend/Printed part</td>
+    <td>Controls temperature</td>
+  </tr>
+  <tr>
+    <td>Electrical</td>
+    <td>Power supply → Mainboard</td>
+    <td>Supplies electrical power</td>
+  </tr>
+</table>
+
+<h2>8. Market and Local Observations</h2>
+
+<h3>8.1 Automatic Bed Levelling – Creality CR Touch</h3>
+<img src="https://github.com/user-attachments/assets/eb35afc3-f643-4ffe-9666-6fead9e863de" width="500" alt="Creality CR Touch">
+<p><b>Pertinent information:</b> Automatic bed leveling measures the position of the print bed and helps improve first-layer printing.</p>
+<p><b>Design idea:</b> Use automatic bed leveling to make the printer easier to set up.</p>
+
+<h3>8.2 Enclosed 3D Printer – Creality K1</h3>
+<img src="https://github.com/user-attachments/assets/accf6525-b010-4a4a-81b4-3b5abef76b60" width="500" alt="Creality K1">
+<p><b>Pertinent information:</b> An enclosure protects the printing area and can improve safety.</p>
+<p><b>Design idea:</b> Add a protective enclosure for use in classrooms and laboratories.</p>
+
+<h3>8.3 Filament Storage and Drying – SUNLU</h3>
+<img src="https://github.com/user-attachments/assets/58900a48-8aec-48ec-8031-e3a52dbbca5c" width="500" alt="SUNLU Filament Dryer">
+<p><b>Pertinent information:</b> Filament can absorb moisture. A filament dryer helps maintain suitable moisture conditions.</p>
+<p><b>Design idea:</b> Add compact filament storage and drying near the printer.</p>
+
+<h3>8.4 Camera and Remote Monitoring</h3>
+<img src="https://github.com/user-attachments/assets/239d66b7-8d8f-4074-80c3-1a26b65ff41c" width="500" alt="3D Printer Camera Monitoring">
+<p><b>Pertinent information:</b> A camera and Wi-Fi connection can allow users to monitor printing remotely using a phone or computer.</p>
+<p><b>Design idea:</b> Add a camera and Wi-Fi system for remote monitoring.</p>
+
+<h3>8.5 Multi-colour Printing</h3>
+<p><b>Pertinent information:</b> Some modern 3D printers can automatically change filament to print using different colours.</p>
+<p><b>Design idea:</b> Add an automatic filament-changing system to improve printer versatility.</p>
+
+<h2>9. Cost Estimation</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <th>Item</th>
+    <th>Estimated Cost (₹)</th>
+  </tr>
+  <tr>
+    <td>Creality Ender-3 V3 SE printer</td>
+    <td>18,500</td>
+  </tr>
+  <tr>
+    <td>PLA filament – 1 kg</td>
+    <td>1,000–1,500</td>
+  </tr>
+  <tr>
+    <td>Spare nozzles</td>
+    <td>200–500</td>
+  </tr>
+  <tr>
+    <td>Basic tools and maintenance accessories</td>
+    <td>500–1,000</td>
+  </tr>
+  <tr>
+    <th>Total Estimated Initial Cost</th>
+    <th>₹20,200–₹21,500</th>
+  </tr>
+</table>
+
+<h2>10. Final Design Ideas</h2>
+<p>Based on the study of existing 3D printers, the proposed printer can include:</p>
+<ul>
+  <li>Automatic bed leveling</li>
+  <li>Protective enclosure</li>
+  <li>Filament storage and drying</li>
+  <li>Camera and remote monitoring</li>
+  <li>Wi-Fi connectivity</li>
+  <li>Simple user interface</li>
+  <li>Low-cost construction</li>
+  <li>Easy-to-replace components</li>
+  <li>Optional multi-colour printing</li>
+</ul>
