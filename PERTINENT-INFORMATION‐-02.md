@@ -124,3 +124,136 @@ useful features, mechanisms, components, and possible improvements for the
 proposed miniature 3D printer.
 </p>
 
+
+
+
+
+
+<h2>4. What all components and sub-components do you feel are needed for your project?</h2>
+
+<p>
+The proposed miniature 3D printer requires mechanical, electrical and control
+components to perform accurate movement, material extrusion, temperature
+control and layer-by-layer printing. The major components and their
+sub-components are listed below.
+</p>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+
+    <tr>
+        <th>Component</th>
+        <th>Sub-component</th>
+        <th>Working Principle</th>
+        <th>Construction / Details</th>
+        <th>Interaction</th>
+    </tr>
+
+    <tr>
+        <td><b>Frame</b></td>
+        <td>Aluminium profiles / rigid frame</td>
+        <td>Provides a fixed structure and maintains alignment of the moving parts.</td>
+        <td>Lightweight but rigid structural members joined to form the printer body.</td>
+        <td>Supports the X, Y and Z motion systems, build plate and electronic components.</td>
+    </tr>
+
+    <tr>
+        <td><b>X-Y-Z Motion System</b></td>
+        <td>Stepper motors, belts, pulleys, lead screws and linear rods/rails</td>
+        <td>Converts rotary motion of motors into controlled linear movement of the print head and/or build platform.</td>
+        <td>Motors are connected to belts, pulleys or lead screws that guide movement along the three axes.</td>
+        <td>Works with the control board to position the print head accurately in X, Y and Z directions.</td>
+    </tr>
+
+    <tr>
+        <td><b>Stepper Motors</b></td>
+        <td>NEMA stepper motors</td>
+        <td>Rotate in controlled steps according to electrical pulses from the controller.</td>
+        <td>Electric motors connected to the motion mechanism.</td>
+        <td>Drive the X, Y and Z axes and the filament feeding mechanism.</td>
+    </tr>
+
+    <tr>
+        <td><b>Extruder System</b></td>
+        <td>Extruder motor, drive gear, idler and filament path</td>
+        <td>Feeds the filament at a controlled rate toward the hot end.</td>
+        <td>A motor-driven gear grips and pushes the filament through the filament path.</td>
+        <td>Works with the hot end to provide a continuous supply of filament for printing.</td>
+    </tr>
+
+    <tr>
+        <td><b>Hot End</b></td>
+        <td>Heater, nozzle, heat block, heat sink and thermistor</td>
+        <td>Heats the thermoplastic filament until it becomes suitable for extrusion and deposits it through the nozzle.</td>
+        <td>Consists of a heated block, nozzle and thermal sensing components.</td>
+        <td>Receives filament from the extruder and deposits molten material onto the build plate.</td>
+    </tr>
+
+    <tr>
+        <td><b>Build Platform</b></td>
+        <td>Build plate, support structure and levelling mechanism</td>
+        <td>Provides a stable surface on which the printed object is formed layer by layer.</td>
+        <td>A flat platform mounted firmly to the printer structure.</td>
+        <td>Interacts with the print head and receives the deposited material.</td>
+    </tr>
+
+    <tr>
+        <td><b>Control System</b></td>
+        <td>Microcontroller board and motor drivers</td>
+        <td>Processes instructions from the 3D-printing software and generates signals to control motors and heaters.</td>
+        <td>Electronic control board connected to motor drivers, sensors and actuators.</td>
+        <td>Coordinates movement, extrusion and temperature control during printing.</td>
+    </tr>
+
+    <tr>
+        <td><b>Temperature Control</b></td>
+        <td>Thermistor, heater cartridge and MOSFET/driver</td>
+        <td>Measures and regulates the temperature of the hot end.</td>
+        <td>A temperature sensor measures heat while the heater raises the hot-end temperature.</td>
+        <td>Provides temperature feedback to the controller for stable material extrusion.</td>
+    </tr>
+
+    <tr>
+        <td><b>Power Supply</b></td>
+        <td>DC power supply, wiring and connectors</td>
+        <td>Converts electrical input into suitable power for the printer's electronic and heating components.</td>
+        <td>Electrical power unit connected to the control board, motors and heaters.</td>
+        <td>Supplies power to all electrical components during operation.</td>
+    </tr>
+
+    <tr>
+        <td><b>Filament</b></td>
+        <td>PLA / suitable thermoplastic filament</td>
+        <td>Acts as the printing material and is melted and deposited layer by layer.</td>
+        <td>Supplied as a continuous plastic filament wound on a spool.</td>
+        <td>Passes through the extruder and hot end to form the final object.</td>
+    </tr>
+
+    <tr>
+        <td><b>Software and Control Interface</b></td>
+        <td>Slicing software, G-code and computer/SD interface</td>
+        <td>Converts a 3D model into instructions that the printer can understand.</td>
+        <td>Software prepares the model into layers and generates G-code.</td>
+        <td>Sends movement, extrusion and temperature instructions to the printer controller.</td>
+    </tr>
+
+    <tr>
+        <td><b>Safety System</b></td>
+        <td>Limit switches, wiring insulation and thermal protection</td>
+        <td>Detects end positions and helps prevent unsafe movement or overheating.</td>
+        <td>Sensors and protective electrical arrangements integrated into the printer.</td>
+        <td>Provides feedback to the controller and helps protect the printer during operation.</td>
+    </tr>
+
+</table>
+
+<h3>Overall Interaction of Components</h3>
+
+<p>
+The 3D model is first processed by slicing software to generate G-code.
+The control system interprets these instructions and controls the stepper
+motors, extruder and heating system. The motion system moves the print head
+along the X, Y and Z axes, while the extruder feeds filament into the hot end.
+The hot end melts the filament and deposits it layer by layer onto the build
+platform. Sensors provide feedback for temperature and position control,
+resulting in the final three-dimensional object.
+</p>
