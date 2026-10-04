@@ -561,3 +561,16 @@
 
 </div>
 
+<h2>5.4 FUNCTION CLUSTERING</h2>
+
+<p>
+    The functions of the 3D printer are grouped into five functional
+    clusters: Input, Material Processing, Control, Support and Safety,
+    and Output. This grouping organizes related functions and shows how
+    they work together to achieve the final 3D-printed object.
+</p>
+
+<div class="function-clustering">
+    <img src="functional-clustering.png"
+         alt="Functional Clustering of the 3D Printer">
+</div>
