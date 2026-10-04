@@ -61,8 +61,20 @@
 </ul>
 
 <h3>3.5 Original Prusa MINI+</h3>
-<img src="image_7c5097.png" width="500" alt="Original Prusa MINI+">
+<img width="303" height="310" alt="image" src="https://github.com/user-attachments/assets/92557000-9d32-41ea-866f-5d0208748251" />
 <ul>
+
+<h3>3.6 Creality K1</h3>
+<img width="466" height="464" alt="image" src="https://github.com/user-attachments/assets/f42bf84e-1030-4d52-84d1-2ad8fc152df8" />
+
+<ul>
+  <li><b>Type:</b> High-speed enclosed CoreXY FDM 3D printer</li>
+  <li><b>Printing Speed:</b> Blazing-fast printing speeds up to 600 mm/s</li>
+  <li><b>Enclosure Design:</b> Fully enclosed chamber ideal for printing high-temperature engineering filaments like ABS and ASA</li>
+  <li><b>Motion & Extrusion:</b> Agile CoreXY structure combined with a robust direct-drive extruder</li>
+  <li><b>Smart Features:</b> Hands-free auto bed leveling and smart sensor assistance</li>
+</ul>
+
   <li>Compact FDM/FFF 3D printer</li>
   <li>Build volume of 180 × 180 × 180 mm</li>
   <li>Automatic mesh bed leveling with SuperPINDA probe</li>
