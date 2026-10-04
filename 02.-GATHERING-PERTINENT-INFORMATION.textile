@@ -145,7 +145,62 @@ Main advantages: Fast printing, automatic leveling, direct-drive extrusion and r
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/82c42538-11b2-45c5-8f6b-763b26025011" />
 
 
-Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant new products and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant new products and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.?
 
 
+
+1,Automatic Bed Levelling – Creality CR Touch
+
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/eb35afc3-f643-4ffe-9666-6fead9e863de" />
+
+
+
+Pertinent information:
+Some 3D printers use automatic bed levelling to measure the print bed and improve first-layer printing. Creality’s CR Touch is an example of this system.
+
+Design idea:
+Use an automatic bed-levelling system to make our printer easy to set up and use.
+
+2 Enclosed 3D Printer – Creality K1
+<img width="1024" height="683" alt="image" src="https://github.com/user-attachments/assets/accf6525-b010-4a4a-81b4-3b5abef76b60" />
+
+
+
+
+
+Pertinent information:
+Enclosed 3D printers protect the printing area and can make the machine safer and more suitable for classrooms and laboratories. The Creality K1 is an example of an enclosed printer.
+
+Design idea:
+Add a protective enclosure to improve safety.
+
+3. Filament Storage & Drying – SUNLU
+
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/58900a48-8aec-48ec-8031-e3a52dbbca5c" />
+
+
+
+Pertinent information:
+Filament can be affected by moisture. Dedicated filament storage/dryer boxes keep filament organized and help maintain suitable moisture conditions.
+
+Design idea:
+Provide compact filament storage near the printer to keep the material clean and organized.
+
+6. Camera & Remote Monitoring
+
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/239d66b7-8d8f-4074-80c3-1a26b65ff41c" />
+
+
+Pertinent information:
+Some 3D-printer systems use a camera and Wi-Fi connection so users can monitor printing remotely from a phone.
+
+Item	Estimated cost (₹)
+Creality Ender-3 V3 SE printer	18,500
+PLA filament, 1 kg	1,000–1,500
+Spare nozzles	200–500
+Basic tools/maintenance accessories	500–1,000
+Estimated initial cost	₹20,200–₹21,500
 
