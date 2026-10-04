@@ -63,6 +63,12 @@
 <h3>3.5 Original Prusa MINI+</h3>
 <img width="303" height="310" alt="image" src="https://github.com/user-attachments/assets/92557000-9d32-41ea-866f-5d0208748251" />
 <ul>
+  <li><b>Open-Source:</b> Fully open hardware and software design.</li>
+  <li><b>High Reliability:</b> Built for durable, continuous operation.</li>
+  <li><b>Auto Bed Leveling:</b> Precise mesh bed leveling using advanced sensors.</li>
+  <li><b>Flexible Sheets:</b> Removable magnetic spring steel sheets for easy part removal.</li>
+  <li><b>Great Support:</b> Backed by a strong global community and excellent documentation.</li>
+</ul>
 
 <h3>3.6 Creality K1</h3>
 <img width="466" height="464" alt="image" src="https://github.com/user-attachments/assets/f42bf84e-1030-4d52-84d1-2ad8fc152df8" />
