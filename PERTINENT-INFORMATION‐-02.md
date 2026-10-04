@@ -137,8 +137,12 @@ are required. These components are selected to achieve accurate movement,
 controlled filament deposition, temperature control, stable printing, minimum
 material wastage and safe operation.
 </p>
+<tr>
+    <td colspan="6">
+        <b>4. What all components and sub-components do you feel are needed for your project?</b>
+    </td>
 </tr>
-<td>
+
 <tr>
     <td colspan="6">
         Based on the identified functions, objectives, constraints and
