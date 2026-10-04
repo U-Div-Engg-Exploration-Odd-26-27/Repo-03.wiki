@@ -1,113 +1,284 @@
-(({<!DOCTYPE html>
+C<<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Need Statement - 3D Printer</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            background: #f5f7fa;
-            color: #222;
-        }
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-        }
-        h1, h2 {
-            text-align: center;
-        }
-        h1 {
-            margin-bottom: 8px;
-        }
-        h2 {
-            margin-top: 0;
-            color: #444;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 25px;
-        }
-        th, td {
-            border: 1px solid #999;
-            padding: 12px;
-            vertical-align: top;
-            line-height: 1.5;
-        }
-        th {
-            background: #e9eef5;
-            text-align: center;
-        }
-        .number {
-            width: 60px;
-            text-align: center;
-            font-weight: bold;
-        }
-        .question {
-            width: 38%;
-            font-weight: bold;
-        }
-        .answer {
-            width: 55%;
-        }
-        @media print {
-            body {
-                background: white;
-                margin: 15mm;
-            }
-            .container {
-                box-shadow: none;
-                padding: 0;
-            }
-            table {
-                font-size: 11pt;
-            }
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <h1>NEED STATEMENT</h1>
-        <h2>3.1 Question and Answer</h2>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Need Statement - 3D Printer</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 30px;
+        background: #f5f7fa;
+        color: #222;
+    }
 
-        <table>
-            <thead>
-                <tr>
-                    <th class="number">No.</th>
-                    <th class="question">Question</th>
-                    <th class="answer">Answer</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td class="number">1</td><td class="question">What is the main purpose of the product?</td><td>To convert a digital 3D model into a physical object.</td></tr>
-                <tr><td class="number">2</td><td class="question">How does a 3D printer create an object?</td><td>It builds the object by depositing material layer by layer.</td></tr>
-                <tr><td class="number">3</td><td class="question">What material should be used to 3D print the objects?</td><td>PLA filament.</td></tr>
-                <tr><td class="number">4</td><td class="question">How should the filament be supplied?</td><td>The extruder should push the filament to the nozzle.</td></tr>
-                <tr><td class="number">5</td><td class="question">How should the filament be deposited?</td><td>Through the heated nozzle.</td></tr>
-                <tr><td class="number">6</td><td class="question">How is the filament converted into useful liquid material?</td><td>The nozzle converts the filament into printable material.</td></tr>
-                <tr><td class="number">7</td><td class="question">Which type of motor are we using?</td><td>Stepper motor.</td></tr>
-                <tr><td class="number">8</td><td class="question">How should the temperature of the nozzle be controlled?</td><td>Using a heater and temperature sensor.</td></tr>
-                <tr><td class="number">9</td><td class="question">How should the printer frame be designed?</td><td>It should be rigid enough to reduce vibration during printing.</td></tr>
-                <tr><td class="number">10</td><td class="question">How does the printer control nozzle position?</td><td>Stepper motors move the nozzle along the required axes.</td></tr>
-                <tr><td class="number">11</td><td class="question">What is the purpose of using different types of filaments?</td><td>To allow the printer to create objects using different materials.</td></tr>
-                <tr><td class="number">12</td><td class="question">How accurate should the printer be?</td><td>Should produce objects with reasonable dimensional accuracy.</td></tr>
-                <tr><td class="number">13</td><td class="question">How can we reduce the cost of printing?</td><td>By minimising material usage and printing time.</td></tr>
-                <tr><td class="number">14</td><td class="question">How should the printer minimise material wastage?</td><td>By controlling extrusion and infill.</td></tr>
-                <tr><td class="number">15</td><td class="question">What should be the range of layer height?</td><td>The layer height should be 0.1 mm to 0.4 mm.</td></tr>
-                <tr><td class="number">16</td><td class="question">What is the objective of using a filament sensor?</td><td>To detect filament depletion or breakage and prevent failed prints.</td></tr>
-                <tr><td class="number">17</td><td class="question">What is the function of X, Y and Z axes in a 3D printer?</td><td>To control the 3-dimensional movement of the print head and bed (base).</td></tr>
-                <tr><td class="number">18</td><td class="question">What is the objective of using an emergency stop switch?</td><td>To stop the printer immediately during an emergency.</td></tr>
-                <tr><td class="number">19</td><td class="question">What does a temperature sensor do?</td><td>To maintain an accurate printing temperature.</td></tr>
-                <tr><td class="number">20</td><td class="question">What should be the max build volume of the 3D printer?</td><td>It should be sufficient enough to print the required component size (e.g., 200 mm × 200 mm × 200 mm).</td></tr>
-            </tbody>
-        </table>
-    </div>
+    .container {
+        max-width: 1350px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 40px;
+        margin: 5px 0 10px;
+        font-weight: 800;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 26px;
+        margin: 0 0 25px;
+        color: #444;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        font-size: 18px;
+    }
+
+    th, td {
+        border: 1px solid #777;
+        padding: 14px 16px;
+        vertical-align: middle;
+        line-height: 1.5;
+    }
+
+    th {
+        background: #e9eef5;
+        text-align: center;
+        font-size: 19px;
+        font-weight: bold;
+    }
+
+    .number {
+        width: 7%;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .question {
+        width: 37%;
+        font-weight: bold;
+    }
+
+    .answer {
+        width: 38%;
+    }
+
+    .category {
+        width: 18%;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .objective {
+        color: #174ea6;
+    }
+
+    .function {
+        color: #188038;
+    }
+
+    .constraint {
+        color: #b06000;
+    }
+
+    @media print {
+        body {
+            background: white;
+            margin: 10mm;
+        }
+
+        .container {
+            box-shadow: none;
+            padding: 0;
+            max-width: none;
+        }
+
+        h1 {
+            font-size: 30pt;
+        }
+
+        h2 {
+            font-size: 18pt;
+        }
+
+        table {
+            font-size: 12pt;
+        }
+
+        th {
+            font-size: 12pt;
+        }
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>NEED STATEMENT</h1>
+    <h2>3.1 Question and Answer</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th class="number">Sl.No</th>
+                <th class="question">Questions</th>
+                <th class="answer">Answer</th>
+                <th class="category">Objective/Function/Constraint</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td class="number">1.</td>
+                <td class="question">What is the main purpose of the product?</td>
+                <td class="answer">To convert a digital 3D model into a physical object.</td>
+                <td class="category objective">Objective</td>
+            </tr>
+
+            <tr>
+                <td class="number">2.</td>
+                <td class="question">How does a 3D printer create an object?</td>
+                <td class="answer">It builds the object by depositing material layer by layer.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">3.</td>
+                <td class="question">What material should be used to 3D print the objects?</td>
+                <td class="answer">PLA filament.</td>
+                <td class="category constraint">Constraint</td>
+            </tr>
+
+            <tr>
+                <td class="number">4.</td>
+                <td class="question">How should the filament be supplied?</td>
+                <td class="answer">The extruder should push the filament to the nozzle.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">5.</td>
+                <td class="question">How should the filament be deposited?</td>
+                <td class="answer">Through the heated nozzle.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">6.</td>
+                <td class="question">How is the filament converted into useful liquid material?</td>
+                <td class="answer">The heated nozzle melts the filament into printable material.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">7.</td>
+                <td class="question">Which type of motor are we using?</td>
+                <td class="answer">Stepper motor.</td>
+                <td class="category constraint">Constraint</td>
+            </tr>
+
+            <tr>
+                <td class="number">8.</td>
+                <td class="question">How should the temperature of the nozzle be controlled?</td>
+                <td class="answer">Using a heater and temperature sensor.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">9.</td>
+                <td class="question">How should the printer frame be designed?</td>
+                <td class="answer">It should be rigid enough to reduce vibration during printing.</td>
+                <td class="category constraint">Constraint</td>
+            </tr>
+
+            <tr>
+                <td class="number">10.</td>
+                <td class="question">How does the printer control nozzle position?</td>
+                <td class="answer">Stepper motors move the nozzle along the required axes.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">11.</td>
+                <td class="question">What is the purpose of using different types of filaments?</td>
+                <td class="answer">To allow the printer to create objects using different materials.</td>
+                <td class="category objective">Objective</td>
+            </tr>
+
+            <tr>
+                <td class="number">12.</td>
+                <td class="question">How accurate should the printer be?</td>
+                <td class="answer">It should produce objects with reasonable dimensional accuracy.</td>
+                <td class="category constraint">Constraint</td>
+            </tr>
+
+            <tr>
+                <td class="number">13.</td>
+                <td class="question">How can we reduce the cost of printing?</td>
+                <td class="answer">By minimising material usage and printing time.</td>
+                <td class="category objective">Objective</td>
+            </tr>
+
+            <tr>
+                <td class="number">14.</td>
+                <td class="question">How should the printer minimise material wastage?</td>
+                <td class="answer">By controlling extrusion and infill.</td>
+                <td class="category objective">Objective</td>
+            </tr>
+
+            <tr>
+                <td class="number">15.</td>
+                <td class="question">What should be the range of layer height?</td>
+                <td class="answer">The layer height should be 0.1 mm to 0.4 mm.</td>
+                <td class="category constraint">Constraint</td>
+            </tr>
+
+            <tr>
+                <td class="number">16.</td>
+                <td class="question">What is the objective of using a filament sensor?</td>
+                <td class="answer">To detect filament depletion or breakage and prevent failed prints.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">17.</td>
+                <td class="question">What is the function of X, Y and Z axes in a 3D printer?</td>
+                <td class="answer">To control the 3-dimensional movement of the print head and bed.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">18.</td>
+                <td class="question">What is the objective of using an emergency stop switch?</td>
+                <td class="answer">To stop the printer immediately during an emergency.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">19.</td>
+                <td class="question">What does a temperature sensor do?</td>
+                <td class="answer">To measure and help maintain the required printing temperature.</td>
+                <td class="category function">Function</td>
+            </tr>
+
+            <tr>
+                <td class="number">20.</td>
+                <td class="question">What should be the max build volume of the 3D printer?</td>
+                <td class="answer">It should be sufficient to print the required component size, e.g., 200 mm × 200 mm × 200 mm.</td>
+                <td class="category constraint">Constraint</td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
 </body>
-</html>
-}))
+</html>>
