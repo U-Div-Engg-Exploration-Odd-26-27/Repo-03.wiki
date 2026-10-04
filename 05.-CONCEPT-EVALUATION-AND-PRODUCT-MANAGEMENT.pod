@@ -285,5 +285,108 @@
 
 
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 3 - Justification</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: white;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 8px;
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .title {
+            background-color: #d9d9d9;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        th {
+            background-color: #eeeeee;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .design {
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .objective {
+            font-weight: bold;
+        }
+
+        .score {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<table>
+
+    <tr>
+        <th colspan="4" class="title">
+            Task 3 : Justification for the scores given.
+        </th>
+    </tr>
+
+    <tr>
+        <th>Design No.</th>
+        <th>Objective</th>
+        <th>Score Allocated</th>
+        <th>Justification for the Score given.</th>
+    </tr>
+
+    <!-- DESIGN 1 -->
+    <tr>
+        <td rowspan="5" class="design">1</td>
+        <td class="objective">Safety</td>
+        <td class="score">-9</td>
+        <td>Open structure exposes moving parts and hot printing area.</td>
+    </tr>
+    <tr>
+        <td class="objective">Ease of use</td>
+        <td class="score">0</td>
+        <td>Basic controls and a simple structure offer usability comparable to the datum.</td>
+    </tr>
+    <tr>
+        <td class="objective">Portability</td>
+        <td class="score">-5</td>
+        <td>The wide base and exposed frame make it less convenient to move.</td>
+    </tr>
+    <tr>
+        <td class="objective">Use of standard</td>
+        <td class="score">6</td>
+        <td>Uses less common components such as stepper motors, rods and a standard printing mechanism.</td>
+    </tr>
+    <tr>
+        <td class="objective">Cost</td>
+        <td class="score">6</td>
+        <td>Simple construction and fewer complex parts.</td>
+    </tr>
+
+    <!-- DESIGN 2 -->
+    <tr>
+        <td rowspan="5" class="design">
+
 
 
