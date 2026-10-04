@@ -105,21 +105,17 @@ and overall printer construction.
 <h3>DIY / Existing 3D Printer Projects and Resources</h3>
 
 <ol>
-    <li><a href="https://youtu.be/MJ1cpBWJJIw?si=eEkUoKK0LonHfiYS" target="_blank">Link 1</a></li>
-    <li><a href="https://youtu.be/r1TJJ1bi3Ec?si=X9S4ahNILgf6zt9J" target="_blank">Link 2</a></li>
-    <li><a href="https://github.com/CNCTinker/TinkerBot?utm" target="_blank">Link 3</a></li>
-    <li><a href="PASTE-LINK-4-HERE" target="_blank">Link 4</a></li>
-    <li><a href="PASTE-LINK-5-HERE" target="_blank">Link 5</a></li>
-    <li><a href="PASTE-LINK-6-HERE" target="_blank">Link 6</a></li>
-    <li><a href="PASTE-LINK-7-HERE" target="_blank">Link 7</a></li>
-    <li><a href="PASTE-LINK-8-HERE" target="_blank">Link 8</a></li>
-    <li><a href="PASTE-LINK-9-HERE" target="_blank">Link 9</a></li>
-    <li><a href="PASTE-LINK-10-HERE" target="_blank">Link 10</a></li>
-    <li><a href="PASTE-LINK-11-HERE" target="_blank">Link 11</a></li>
-    <li><a href="PASTE-LINK-12-HERE" target="_blank">Link 12</a></li>
-    <li><a href="PASTE-LINK-13-HERE" target="_blank">Link 13</a></li>
-    <li><a href="PASTE-LINK-14-HERE" target="_blank">Link 14</a></li>
-    <li><a href="PASTE-LINK-15-HERE" target="_blank">Link 15</a></li>
+    <li><a href="https://youtu.be/MJ1cpBWJJIw?si=eEkUoKK0LonHfiYS" target="_blank">DIY 3D printer-1</a></li>
+    <li><a href="https://youtu.be/r1TJJ1bi3Ec?si=X9S4ahNILgf6zt9J" target="_blank">DIY 3D printer-2</a></li>
+    <li><a href="https://github.com/CNCTinker/TinkerBot?utm" target="_blank">ThinkerBot github</a></li>
+    <li><a href="https://github.com/AbdelrahmanELsokary/3D_Printer?utm" target="_blank">Open source 3D printer project-github</a></li>
+    <li><a href="https://github.com/skiselev/diy-prusa-i3-mk3-bear?utm" target="_blank">DIY Prusa-github</a></li>
+    <li><a href="https://github.com/jonasfschuh/3DPrinter?utm" target="_blank">Low cost-github</a></li>
+    <li><a href="https://github.com/BaudouinBelpaire/CoreXY_3D_printer?utm" target="_blank">DIY coreXY-github</a></li>
+    <li><a href="https://www.instructables.com/PVC-Pipe-3D-Printer/?utm" target="_blank">PVC pipe-instructables</a></li>
+    <li><a href="https://www.instructables.com/Building-a-300mm-Big-Size-Ultimaker-Style-3D-Print/?utm" target="_blank">300MM SIZE-instructables</a></li>
+    <li><a href="https://www.instructables.com/Lego-EV3-3D-Printer-20/?utm" target="_blank">lego EV3-instructables</a></li>
+    <li><a href="https://github.com/alexyu132/encore?utm" target="_blank">encore-with 3D printed objects-github</a></li>
 </ol>
 
 <p>
