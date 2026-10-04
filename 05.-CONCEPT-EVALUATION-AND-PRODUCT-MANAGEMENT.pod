@@ -1,0 +1,184 @@
+PUGH CAHRT
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pugh Chart</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background: white;
+        }
+
+        h2 {
+            text-align: center;
+            color: #d96b32;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        th, td {
+            border: 1px solid #888;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #d9e2f3;
+            color: #1f4e79;
+            font-weight: bold;
+        }
+
+        td:first-child {
+            font-weight: bold;
+            text-align: left;
+            padding-left: 15px;
+        }
+
+        /* Score (+) row */
+        .score-plus td {
+            background-color: #8fba88;
+        }
+
+        /* Score (-) row */
+        .score-minus td {
+            background-color: #8fba88;
+        }
+
+        /* Total row */
+        .total td {
+            background-color: #d8c4d4;
+            font-weight: bold;
+        }
+
+        .plus {
+            color: #000;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .minus {
+            color: #000;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .zero {
+            font-size: 18px;
+        }
+
+        .datum {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Task 2 : Write Pugh chart for the 4 alternative designs shown in figures</h2>
+
+    <table>
+
+        <tr>
+            <th>Design Objectives</th>
+            <th>Weights</th>
+            <th>Design 1</th>
+            <th>Design 2</th>
+            <th>Design 3</th>
+            <th>Design 4</th>
+            <th>Design 5</th>
+        </tr>
+
+        <tr>
+            <td>Safety</td>
+            <td>9</td>
+            <td class="minus">−</td>
+            <td class="zero">0</td>
+            <td class="zero">0</td>
+            <td class="minus">−</td>
+            <td class="datum">Datum</td>
+        </tr>
+
+        <tr>
+            <td>Ease of use</td>
+            <td>7</td>
+            <td class="zero">0</td>
+            <td class="plus">++</td>
+            <td class="plus">+</td>
+            <td class="plus">+</td>
+            <td class="datum">Datum</td>
+        </tr>
+
+        <tr>
+            <td>Portability</td>
+            <td>5</td>
+            <td class="minus">−</td>
+            <td class="zero">0</td>
+            <td class="zero">0</td>
+            <td class="minus">−</td>
+            <td class="datum">Datum</td>
+        </tr>
+
+        <tr>
+            <td>Use of standard</td>
+            <td>6</td>
+            <td class="plus">+</td>
+            <td class="plus">+</td>
+            <td class="zero">0</td>
+            <td class="zero">0</td>
+            <td class="datum">Datum</td>
+        </tr>
+
+        <tr>
+            <td>Cost</td>
+            <td>6</td>
+            <td class="plus">+</td>
+            <td class="plus">++</td>
+            <td class="plus">+</td>
+            <td class="plus">+</td>
+            <td class="datum">Datum</td>
+        </tr>
+
+        <tr class="score-plus">
+            <td>Score (+)</td>
+            <td></td>
+            <td>12</td>
+            <td>32</td>
+            <td>13</td>
+            <td>13</td>
+            <td></td>
+        </tr>
+
+        <tr class="score-minus">
+            <td>Score (-)</td>
+            <td></td>
+            <td>14</td>
+            <td>0</td>
+            <td>0</td>
+            <td>14</td>
+            <td></td>
+        </tr>
+
+        <tr class="total">
+            <td>Total</td>
+            <td></td>
+            <td>-2</td>
+            <td>32</td>
+            <td>13</td>
+            <td>-1</td>
+            <td></td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
