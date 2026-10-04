@@ -496,6 +496,49 @@
         <td>Its relatively simple construction and standard mechanical parts can reduce costs.</td>
     </tr>
 
+<!-- DATUM / DESIGN 5 -->
+<tr>
+    <td rowspan="5" class="design">5<br>(DATUM)</td>
+    <td class="objective">Safety</td>
+    <td class="score">0</td>
+    <td class="justification">
+        Used as the reference design for comparing the safety of other designs.
+    </td>
+</tr>
+
+<tr>
+    <td class="objective">Ease of use</td>
+    <td class="score">0</td>
+    <td class="justification">
+        Used as the baseline for comparing the ease of use of other designs.
+    </td>
+</tr>
+
+<tr>
+    <td class="objective">Portability</td>
+    <td class="score">0</td>
+    <td class="justification">
+        Used as the reference point for comparing portability with other designs.
+    </td>
+</tr>
+
+<tr>
+    <td class="objective">Use of standard</td>
+    <td class="score">0</td>
+    <td class="justification">
+        Used as the baseline for comparing the use of standard components.
+    </td>
+</tr>
+
+<tr>
+    <td class="objective">Cost</td>
+    <td class="score">0</td>
+    <td class="justification">
+        Used as the reference point for comparing the cost of other designs.
+    </td>
+</tr>
+
+
 </table>
 
 </body>
