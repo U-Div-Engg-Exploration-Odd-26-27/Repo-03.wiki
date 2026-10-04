@@ -87,3 +87,75 @@ although their working principle differs from filament-based printers.
 <p>
 Studying these existing solutions helps in selecting suitable mechanisms for
 the proposed
+
+
+
+
+
+<h2>3. Have you seen any DIY projects related to the problem?</h2>
+
+<p>
+Several DIY and open-source 3D printer projects were studied to understand
+different approaches to the design and construction of 3D printers. These
+projects provide useful information about mechanical structure, X-Y-Z motion,
+material extrusion, temperature control, build-plate design, electronics,
+and overall printer construction.
+</p>
+
+<div class="links">
+    <p><strong>DIY / Existing 3D Printer Projects and Resources:</strong></p>
+
+    <ol>
+        <li>
+            <a href="https://youtu.be/MJ1cpBWJJIw?si=EiKiTdrIGIOEOgSi" target="_blank">Link 1</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 2</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 3</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 4</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 5</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 6</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 7</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 8</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 9</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 10</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 11</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 12</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 13</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 14</a>
+        </li>
+        <li>
+            <a href="PASTE-LINK-HERE" target="_blank">Link 15</a>
+        </li>
+    </ol>
+</div>
+
+<p>
+These references will be used to study existing DIY designs and identify
+useful features, mechanisms, components, and possible improvements for the
+proposed miniature 3D printer.
+</p>
