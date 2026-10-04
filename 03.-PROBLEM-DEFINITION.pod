@@ -434,7 +434,7 @@
 
 <body>
 
-    <h1>Identifying Clients – Objective</h1>
+    <h1>3.3 Identifying Clients – Objective</h1>
 
     <table>
         <tr>
