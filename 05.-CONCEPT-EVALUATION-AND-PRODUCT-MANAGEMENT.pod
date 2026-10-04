@@ -563,73 +563,76 @@
 
 
 
+
 <h2>5.3 PRODUCT ARCHITECTURE</h2>
 
 <p>
-    The product architecture divides the 3D printer into five major
+    The product architecture of the 3D printer is divided into five major
     subsystems: Input, Material Processing, Control, Support and Safety,
-    and Output. These subsystems work together to transform the digital
-    model and filament into the final 3D-printed object.
+    and Output. Each subsystem consists of components that work together
+    to perform the required functions of the product.
 </p>
 
-<div class="architecture">
+<div class="product-architecture">
 
-    <div class="architecture-row">
-        <div class="architecture-box">
+    <div class="system-box">
+        <h3>3D PRINTER</h3>
+        <p>PRODUCT SYSTEM</p>
+    </div>
+
+    <div class="architecture-line"></div>
+
+    <div class="subsystem-grid">
+
+        <div class="subsystem">
             <h3>INPUT</h3>
-            <p>
-                Digital 3D Model<br>
-                Print Instructions<br>
-                Filament
-            </p>
+            <ul>
+                <li>Digital 3D Model</li>
+                <li>SD / USB Interface</li>
+                <li>User Interface</li>
+            </ul>
         </div>
 
-        <div class="arrow">→</div>
-
-        <div class="architecture-box">
+        <div class="subsystem">
             <h3>MATERIAL PROCESSING</h3>
-            <p>
-                Feed Filament<br>
-                Heat & Melt Filament<br>
-                Deposit Material
-            </p>
+            <ul>
+                <li>Filament Feeder</li>
+                <li>Extruder</li>
+                <li>Heater</li>
+                <li>Nozzle</li>
+            </ul>
         </div>
 
-        <div class="arrow">→</div>
-
-        <div class="architecture-box">
-            <h3>OUTPUT</h3>
-            <p>
-                Build Object<br>
-                Accurate 3D Object
-            </p>
-        </div>
-    </div>
-
-    <div class="architecture-support">
-
-        <div class="architecture-box">
+        <div class="subsystem">
             <h3>CONTROL</h3>
-            <p>
-                Temperature Control<br>
-                X-Y Movement<br>
-                Printing Speed
-            </p>
+            <ul>
+                <li>Controller Board</li>
+                <li>Temperature Sensors</li>
+                <li>Stepper Motors</li>
+                <li>Motion Control</li>
+            </ul>
         </div>
 
-        <div class="architecture-box">
-            <h3>SUPPORT & SAFETY</h3>
-            <p>
-                Bed Leveling<br>
-                Cooling<br>
-                Noise Reduction<br>
-                Safe Operation<br>
-                Power Supply
-            </p>
+        <div class="subsystem">
+            <h3>SUPPORT &amp; SAFETY</h3>
+            <ul>
+                <li>Print Bed</li>
+                <li>Cooling System</li>
+                <li>Power Supply</li>
+                <li>Safety Features</li>
+            </ul>
+        </div>
+
+        <div class="subsystem">
+            <h3>OUTPUT</h3>
+            <ul>
+                <li>Printed Object</li>
+                <li>Build Plate</li>
+                <li>Finished 3D Model</li>
+            </ul>
         </div>
 
     </div>
-
 </div>
 <h2>5.4 FUNCTION CLUSTERING</h2>
 
