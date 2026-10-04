@@ -561,16 +561,55 @@
 
 </div>
 
+
 <h2>5.4 FUNCTION CLUSTERING</h2>
 
 <p>
     The functions of the 3D printer are grouped into five functional
-    clusters: Input, Material Processing, Control, Support and Safety,
-    and Output. This grouping organizes related functions and shows how
-    they work together to achieve the final 3D-printed object.
+    clusters based on their roles in the overall system.
 </p>
 
-<div class="function-clustering">
-    <img src="functional-clustering.png"
-         alt="Functional Clustering of the 3D Printer">
-</div>
+<table class="function-table">
+    <tr>
+        <th>INPUT</th>
+        <th>MATERIAL PROCESSING</th>
+        <th>CONTROL</th>
+        <th>SUPPORT AND SAFETY</th>
+        <th>OUTPUT</th>
+    </tr>
+
+    <tr>
+        <td>
+            1. Load digital 3D model<br>
+            2. Load filament<br>
+            3. Receive/process print instructions
+        </td>
+
+        <td>
+            1. Feed filament<br>
+            2. Heat filament<br>
+            3. Melt filament<br>
+            4. Deposit material layer-by-layer
+        </td>
+
+        <td>
+            1. Control temperature<br>
+            2. Control X-Y movement<br>
+            3. Control X movement<br>
+            4. Control printing speed
+        </td>
+
+        <td>
+            1. Level print bed<br>
+            2. Cool printed layers<br>
+            3. Reduce noise<br>
+            4. Ensure safe operation<br>
+            5. Supply electric power
+        </td>
+
+        <td>
+            1. Build object layer-by-layer<br>
+            2. Produce accurate 3D object
+        </td>
+    </tr>
+</table>
