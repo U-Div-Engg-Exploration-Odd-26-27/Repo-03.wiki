@@ -1,0 +1,4 @@
+NEED STATEMENT
+3.1 Question and Answer
+1. What is the main purpose of the product?
+Ans: To convert a digital 3D model into a physical object.
