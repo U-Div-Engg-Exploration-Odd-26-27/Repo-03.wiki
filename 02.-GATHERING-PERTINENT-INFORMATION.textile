@@ -39,7 +39,8 @@
 </ul>
 
 <h3>3.3 Bambu Lab A1</h3>
-<img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQuO3Ecu5O9r1YSGyH7bpIcfu1N7gwdvg91Um-i-FBMc8-CFxBbtRCYXFpDZxax0_08ieFi3grPqUoMdg8" width="500" alt="Bambu Lab A1">
+<img width="710" height="596" alt="image" src="https://github.com/user-attachments/assets/95f8bc59-e5f7-4ba2-8b3a-fbd35cc7464b" />
+
 <ul>
   <li>High-speed FDM printer</li>
   <li>Automatic calibration</li>
@@ -49,7 +50,8 @@
 </ul>
 
 <h3>3.4 Resin 3D Printer</h3>
-<img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRyN4eKm9PWGEZgcuGapjlbipHyWyUBkh6BpnBQCVnSO10ck-5No42WSSQF62465DpUcTtt70wEMOmouHE" width="500" alt="Resin 3D Printer">
+<img width="726" height="537" alt="image" src="https://github.com/user-attachments/assets/5edd7a5c-25fa-4e8f-9ed7-0d758b1e2497" />
+
 <ul>
   <li>Uses liquid photopolymer resin</li>
   <li>Produces very detailed objects</li>
