@@ -288,7 +288,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Task 3 - Justification</title>
+    <h2>Task 3 - Justification</h2>
 
     <style>
         body {
