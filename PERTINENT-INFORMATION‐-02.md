@@ -44,46 +44,46 @@ solutions related to the project.
 
 <p>
 Several existing solutions are available for producing three-dimensional
-objects using additive manufacturing. These solutions were studied to
-understand how existing 3D printers achieve accurate movement, controlled
-material deposition, temperature control, build-plate stability, and
-reliable printing.
+objects using additive manufacturing technology. The commonly available
+solutions relevant to the proposed miniature 3D printer include:
 </p>
 
-<ul>
-    <li>
-        <strong>Desktop FDM 3D Printers:</strong>
-        These printers use thermoplastic filament that is heated and deposited
-        layer by layer through a print head. They commonly use motor-driven
-        movement along the X, Y, and Z axes and are suitable for producing
-        prototypes and small functional parts.
-    </li>
+<h3>1. Desktop FDM 3D Printers</h3>
+<p>
+These printers use thermoplastic filament, which is heated and deposited
+layer by layer through a print head. They are commonly used for prototyping,
+educational purposes, and small functional components.
+</p>
 
-    <li>
-        <strong>Cartesian 3D Printers:</strong>
-        These printers use a Cartesian coordinate system to control the
-        movement of the print head and build plate along the X, Y, and Z axes.
-        This provides a relatively simple mechanism for achieving accurate
-        positioning.
-    </li>
+<h3>2. Cartesian 3D Printers</h3>
+<p>
+These printers use the Cartesian coordinate system to control movement along
+the X, Y, and Z axes. Their relatively simple mechanical arrangement makes
+them suitable for accurate positioning and controlled layer deposition.
+</p>
 
-    <li>
-        <strong>CoreXY 3D Printers:</strong>
-        CoreXY printers use a belt-based motion mechanism to control movement
-        in the horizontal directions. This arrangement can provide accurate
-        and fast movement while keeping the moving components relatively
-        compact.
-    </li>
+<h3>3. CoreXY 3D Printers</h3>
+<p>
+CoreXY printers use a belt-driven mechanism for movement in the horizontal
+directions. This arrangement can provide accurate and relatively fast movement
+while maintaining a compact structure.
+</p>
 
-    <li>
-        <strong>Compact and Miniature 3D Printers:</strong>
-        Compact 3D printers are designed with smaller dimensions while still
-        providing the basic functions required for 3D printing. They are
-        suitable for applications where space and portability are important.
-    </li>
+<h3>4. Compact/Miniature 3D Printers</h3>
+<p>
+These printers are designed with reduced dimensions while retaining the
+essential functions of a conventional 3D printer. They are useful where
+limited space and portability are important.
+</p>
 
-    <li>
-        <strong>Resin-based 3D Printers:</strong>
-        SLA and DLP printers use light to cure liquid resin layer by layer.
-        These systems can provide high accuracy and good surface quality,
-        although they use a
+<h3>5. Resin-based 3D Printers</h3>
+<p>
+SLA and DLP printers produce objects by selectively curing liquid resin layer
+by layer using light. They can provide high accuracy and good surface quality,
+although their working principle differs from filament-based printers.
+</p>
+
+<h3>Relevance to the Proposed Project</h3>
+<p>
+Studying these existing solutions helps in selecting suitable mechanisms for
+the proposed
