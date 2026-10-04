@@ -138,7 +138,7 @@ controlled filament deposition, temperature control, stable printing, minimum
 material wastage and safe operation.
 </p>
 </tr>
-
+<td>
 <tr>
     <td colspan="6">
         Based on the identified functions, objectives, constraints and
