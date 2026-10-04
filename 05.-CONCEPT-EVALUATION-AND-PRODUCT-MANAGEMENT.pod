@@ -545,6 +545,6 @@
 </html>
 
 
-5.2 SELECTED DESIGN
+
 
 
