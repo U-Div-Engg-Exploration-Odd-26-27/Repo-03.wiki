@@ -195,6 +195,266 @@
     <td>Stores and supplies filament</td>
   </tr>
 </table>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 30px;
+        background: white;
+        color: black;
+    }
+
+    h1 {
+        color: red;
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 18px;
+    }
+
+    th, td {
+        border: 2px solid black;
+        padding: 10px;
+        text-align: left;
+        vertical-align: middle;
+    }
+
+    th {
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .sl {
+        width: 6%;
+        text-align: center;
+    }
+
+    .electronics {
+        width: 20%;
+    }
+
+    .mechanical {
+        width: 25%;
+    }
+
+    .mechanism {
+        width: 35%;
+    }
+
+    .links {
+        width: 14%;
+        text-align: center;
+    }
+</style>
+
+</head>
+
+<body>
+
+<h1>Table 1 Information Collected by Various Sources</h1>
+
+<table>
+
+    <tr>
+        <th rowspan="2" class="sl">Sl. No.</th>
+
+        <th colspan="2">
+            Components or Parts used
+        </th>
+
+        <th rowspan="2" class="mechanism">
+            Mechanism / Working Principle Identified
+        </th>
+
+        <th rowspan="2" class="links">
+            Links
+        </th>
+    </tr>
+
+    <tr>
+        <th class="electronics">Electronics</th>
+        <th class="mechanical">Mechanical</th>
+    </tr>
+
+    <tr>
+        <td class="sl">1</td>
+        <td>—</td>
+        <td>
+            Frame – Aluminum profiles, base, brackets and screws
+        </td>
+        <td>
+            Structural support mechanism – Provides a rigid structure and supports all printer components.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">2</td>
+        <td>Motor</td>
+        <td>
+            X-axis – Belt, pulley and carriage
+        </td>
+        <td>
+            Belt and pulley drive mechanism – Converts motor rotation into linear movement of the printhead along the X-axis.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">3</td>
+        <td>Motor</td>
+        <td>
+            Y-axis – Belt, pulley and bed carriage
+        </td>
+        <td>
+            Belt and pulley drive mechanism – Converts motor rotation into forward and backward movement of the print bed.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">4</td>
+        <td>Z motors</td>
+        <td>
+            Z-axis – Lead screws and timing system
+        </td>
+        <td>
+            Lead screw mechanism – Converts rotary motion of the motors into vertical movement of the printhead.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">5</td>
+        <td>—</td>
+        <td>
+            Extruder – Drive gears, idler and filament path
+        </td>
+        <td>
+            Gear-driven feeding mechanism – Grips and pushes the filament toward the hotend using rotating drive gears.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">6</td>
+        <td>
+            Heater and thermistor
+        </td>
+        <td>
+            Hotend – Heat block, heat sink and nozzle
+        </td>
+        <td>
+            Thermal melting mechanism – The heater raises the temperature of the heat block and melts the filament before extrusion through the nozzle.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">7</td>
+        <td>
+            Heater
+        </td>
+        <td>
+            Build Platform – Heated bed and build plate
+        </td>
+        <td>
+            Thermal heating mechanism – The heated bed maintains a suitable temperature and provides a surface for the printed object.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">8</td>
+        <td>
+            Leveling sensor and strain sensor
+        </td>
+        <td>
+            Leveling System
+        </td>
+        <td>
+            Sensor feedback mechanism – Detects the position or height of the bed and provides feedback for accurate bed leveling.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">9</td>
+        <td>
+            Hotend fan and part-cooling fan
+        </td>
+        <td>
+            Cooling System
+        </td>
+        <td>
+            Forced-air cooling mechanism – Fans circulate air to cool the hotend and solidify the printed material.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">10</td>
+        <td>
+            Mainboard, motor drivers, sensors and wiring
+        </td>
+        <td>—</td>
+        <td>
+            Electronic control mechanism – The mainboard processes commands and controls motors, heaters, sensors and other printer functions.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">11</td>
+        <td>
+            Color screen and control knob
+        </td>
+        <td>—</td>
+        <td>
+            Human-machine interface mechanism – Allows the user to enter commands, select settings and operate the printer.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">12</td>
+        <td>
+            Power supply, switch and cables
+        </td>
+        <td>—</td>
+        <td>
+            Electrical power distribution mechanism – Converts and supplies electrical power to the printer's electronic and mechanical systems.
+        </td>
+        <td>—</td>
+    </tr>
+
+    <tr>
+        <td class="sl">13</td>
+        <td>—</td>
+        <td>
+            Filament System – Spool holder and filament path
+        </td>
+        <td>
+            Filament feeding mechanism – Holds the filament spool and guides the filament smoothly toward the extruder.
+        </td>
+        <td>—</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
 
 <h2>6. Working Principle</h2>
 <p>The Creality Ender-3 V3 SE works using <b>Fused Filament Fabrication (FFF)</b>.</p>
