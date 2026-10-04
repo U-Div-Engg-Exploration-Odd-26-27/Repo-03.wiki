@@ -122,7 +122,7 @@
   <li><a href="https://dmccreary.github.io/3d-printing-course/chapters/08-fdm-printer-hardware/" target="_blank"><b>3D Printing Course (GitHub)</b></a>: Detailed study on FDM printer hardware components</li>
 </ul>
 
-<h2>5. Components and Sub-components of Creality Ender-3 V3 SE</h2>
+<h2>5. Components and Sub-components</h2>
 <table border="1" cellpadding="8" cellspacing="0">
   <tr>
     <th>Main Component</th>
