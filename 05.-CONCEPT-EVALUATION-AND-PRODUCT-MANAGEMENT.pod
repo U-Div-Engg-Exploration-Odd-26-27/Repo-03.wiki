@@ -184,7 +184,7 @@
 
 <body>
 
-    <h2>Task 2 : Write Pugh chart for the 4 alternative designs shown in figures</h2>
+    <h2>Task 2 : Write Pugh chart for the 4 alternative designs</h2>
 
     <table>
 
