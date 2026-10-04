@@ -203,276 +203,173 @@ proposed miniature 3D printer.
 
 <body>
 
-    <h2>Question 4: Components and Subcomponents of Mini 3D Printer</h2>
+    
 
-    <p class="question">
-        What all components and sub-components are needed for the project?
-        List each component with details including working principle,
-        construction and interaction aspects.
-    </p>
 
-    <table>
 
-        <tr>
-            <th>Sl. No.</th>
-            <th>Component / Subcomponent</th>
-            <th>Working Principle</th>
-            <th>Construction</th>
-            <th>Interaction Aspect</th>
-        </tr>
 
-        <tr>
-            <td>1</td>
-            <td>Frame / Chassis</td>
-            <td>
-                Provides a rigid structure that supports and aligns all
-                major components of the printer.
-            </td>
-            <td>
-                Made using aluminium extrusion, acrylic sheets, or other
-                lightweight rigid materials. It forms the main structural
-                body of the printer.
-            </td>
-            <td>
-                Supports the motion system, motors, print bed, extruder,
-                electronics and other components.
-            </td>
-        </tr>
+<h3>4. What all components and sub-components do you feel are needed for your project?</h3>
 
-        <tr>
-            <td>2</td>
-            <td>Stepper Motors</td>
-            <td>
-                Convert electrical pulses from the controller into precise
-                rotational movement.
-            </td>
-            <td>
-                Stepper motors are connected to the X, Y and Z axes and
-                control the movement of the printer.
-            </td>
-            <td>
-                Receive signals from the control board and drive belts,
-                lead screws or other motion mechanisms.
-            </td>
-        </tr>
+<p>
+For the proposed miniature 3D printer, the following components and sub-components
+are required. Their working principles, construction and interaction with other
+components are described below.
+</p>
 
-        <tr>
-            <td>3</td>
-            <td>X-Axis Mechanism</td>
-            <td>
-                Moves the print head horizontally along the X-axis.
-            </td>
-            <td>
-                Consists of a guide rail/rod, carriage, belt and stepper
-                motor.
-            </td>
-            <td>
-                Works with the motor and controller to position the
-                extruder accurately.
-            </td>
-        </tr>
+<table>
+  <thead>
+    <tr>
+      <th>Sl. No.</th>
+      <th>Component / Sub-component</th>
+      <th>Working Principle</th>
+      <th>Construction</th>
+      <th>Interaction Aspect</th>
+    </tr>
+  </thead>
 
-        <tr>
-            <td>4</td>
-            <td>Y-Axis Mechanism</td>
-            <td>
-                Moves the print bed or print head along the Y-axis.
-            </td>
-            <td>
-                Uses guide rails/rods, bearings, belt and a stepper motor.
-            </td>
-            <td>
-                Coordinates with the X-axis and Z-axis to create accurate
-                three-dimensional movement.
-            </td>
-        </tr>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Frame / Chassis</td>
+      <td>Provides a rigid structure and supports all major components.</td>
+      <td>Constructed using aluminium profiles, acrylic sheets, or other rigid lightweight materials.</td>
+      <td>Supports the motion system, print bed, extruder and electronic components.</td>
+    </tr>
 
-        <tr>
-            <td>5</td>
-            <td>Z-Axis Mechanism</td>
-            <td>
-                Moves the print head or platform vertically to build the
-                object layer by layer.
-            </td>
-            <td>
-                Usually consists of lead screws, couplers, guide rods and
-                stepper motors.
-            </td>
-            <td>
-                Works with the X and Y axes to control the height of each
-                printed layer.
-            </td>
-        </tr>
+    <tr>
+      <td>2</td>
+      <td>Stepper Motors</td>
+      <td>Convert electrical pulses into precise rotational movement.</td>
+      <td>Motors are connected to the X, Y and Z-axis mechanisms.</td>
+      <td>Receive signals from the control board and drive the movement of the printer axes.</td>
+    </tr>
 
-        <tr>
-            <td>6</td>
-            <td>Belts and Pulleys</td>
-            <td>
-                Transfer rotational motion from the stepper motors to
-                linear movement of the printer carriage.
-            </td>
-            <td>
-                Timing belts are connected between stepper motor pulleys
-                and the moving carriage.
-            </td>
-            <td>
-                Interact with the stepper motors and linear guides to
-                provide controlled X/Y movement.
-            </td>
-        </tr>
+    <tr>
+      <td>3</td>
+      <td>X-Axis Mechanism</td>
+      <td>Moves the print head horizontally along the X-axis.</td>
+      <td>Uses guide rails/rods, bearings, belt and stepper motor.</td>
+      <td>Works with the motor and control system to position the nozzle accurately.</td>
+    </tr>
 
-        <tr>
-            <td>7</td>
-            <td>Lead Screw</td>
-            <td>
-                Converts rotational motion of the motor into precise
-                vertical linear movement.
-            </td>
-            <td>
-                A threaded screw is coupled to the Z-axis stepper motor
-                and connected to a nut on the moving assembly.
-            </td>
-            <td>
-                Interacts with the Z-axis motor and carriage to control
-                vertical positioning.
-            </td>
-        </tr>
+    <tr>
+      <td>4</td>
+      <td>Y-Axis Mechanism</td>
+      <td>Provides movement along the Y-axis.</td>
+      <td>Uses guide rails/rods, bearings, belt and stepper motor.</td>
+      <td>Coordinates with the X and Z axes to create three-dimensional movement.</td>
+    </tr>
 
-        <tr>
-            <td>8</td>
-            <td>Extruder</td>
-            <td>
-                Feeds the filament toward the hot end at a controlled rate.
-            </td>
-            <td>
-                Contains a stepper motor, drive gear and filament guide.
-            </td>
-            <td>
-                Receives filament from the spool and pushes it into the
-                hot end according to instructions from the controller.
-            </td>
-        </tr>
+    <tr>
+      <td>5</td>
+      <td>Z-Axis Mechanism</td>
+      <td>Moves the print head or platform vertically.</td>
+      <td>Uses lead screws, guide rods and stepper motor.</td>
+      <td>Controls the height of each printed layer.</td>
+    </tr>
 
-        <tr>
-            <td>9</td>
-            <td>Hot End / Nozzle</td>
-            <td>
-                Heats the filament until it melts and deposits it through
-                a small nozzle.
-            </td>
-            <td>
-                Consists of a heater, temperature sensor, heat sink,
-                heat break and nozzle.
-            </td>
-            <td>
-                Receives filament from the extruder and deposits molten
-                material onto the print bed.
-            </td>
-        </tr>
+    <tr>
+      <td>6</td>
+      <td>Belts and Pulleys</td>
+      <td>Transfer motor rotation into linear movement.</td>
+      <td>Timing belts and pulleys connect the stepper motors to moving parts.</td>
+      <td>Work with the X/Y motors and guide system for accurate positioning.</td>
+    </tr>
 
-        <tr>
-            <td>10</td>
-            <td>Print Bed</td>
-            <td>
-                Provides a surface on which the melted filament is
-                deposited and builds the object layer by layer.
-            </td>
-            <td>
-                A flat platform made from materials such as glass,
-                aluminium or other suitable surfaces.
-            </td>
-            <td>
-                Interacts with the Y-axis movement system and receives
-                the material from the nozzle.
-            </td>
-        </tr>
+    <tr>
+      <td>7</td>
+      <td>Lead Screw</td>
+      <td>Converts rotational motion into vertical linear motion.</td>
+      <td>A threaded screw is coupled to the Z-axis motor and nut assembly.</td>
+      <td>Controls precise vertical movement of the Z-axis.</td>
+    </tr>
 
-        <tr>
-            <td>11</td>
-            <td>Filament Spool</td>
-            <td>
-                Stores and supplies the printing material continuously
-                to the extruder.
-            </td>
-            <td>
-                A circular spool holds thermoplastic filament such as
-                PLA and allows it to unwind smoothly.
-            </td>
-            <td>
-                Supplies filament to the extruder during the printing
-                process.
-            </td>
-        </tr>
+    <tr>
+      <td>8</td>
+      <td>Extruder</td>
+      <td>Feeds filament towards the hot end at a controlled rate.</td>
+      <td>Contains a stepper motor, drive gear and filament guide.</td>
+      <td>Receives filament from the spool and pushes it into the hot end.</td>
+    </tr>
 
-        <tr>
-            <td>12</td>
-            <td>Control Board</td>
-            <td>
-                Processes printing instructions and sends control signals
-                to motors, heaters and sensors.
-            </td>
-            <td>
-                An electronic circuit board containing a microcontroller,
-                motor drivers and connection ports.
-            </td>
-            <td>
-                Acts as the central control unit connecting the computer,
-                sensors, motors, heaters and other electronics.
-            </td>
-        </tr>
+    <tr>
+      <td>9</td>
+      <td>Hot End and Nozzle</td>
+      <td>Heats and melts the filament and deposits it through the nozzle.</td>
+      <td>Consists of a heater, heat sink, heat break, temperature sensor and nozzle.</td>
+      <td>Receives filament from the extruder and deposits material onto the print bed.</td>
+    </tr>
 
-        <tr>
-            <td>13</td>
-            <td>Temperature Sensor</td>
-            <td>
-                Measures the temperature of the hot end and/or print bed.
-            </td>
-            <td>
-                A temperature-sensing device such as a thermistor is
-                positioned near the heated component.
-            </td>
-            <td>
-                Sends temperature information to the control board for
-                temperature regulation.
-            </td>
-        </tr>
+    <tr>
+      <td>10</td>
+      <td>Print Bed</td>
+      <td>Provides the surface on which the printed object is formed.</td>
+      <td>Uses a flat platform made from glass, aluminium or another suitable material.</td>
+      <td>Receives the melted filament from the nozzle and supports the printed object.</td>
+    </tr>
 
-        <tr>
-            <td>14</td>
-            <td>Heater</td>
-            <td>
-                Converts electrical energy into heat to melt the
-                filament.
-            </td>
-            <td>
-                A heating element is mounted inside or around the hot end.
-            </td>
-            <td>
-                Receives power from the control system and works with
-                the temperature sensor to maintain the required
-                temperature.
-            </td>
-        </tr>
+    <tr>
+      <td>11</td>
+      <td>Filament Spool</td>
+      <td>Stores and supplies the printing material.</td>
+      <td>A circular spool holds thermoplastic filament such as PLA.</td>
+      <td>Supplies filament continuously to the extruder.</td>
+    </tr>
 
-        <tr>
-            <td>15</td>
-            <td>Cooling Fan</td>
-            <td>
-                Removes excess heat from selected parts and cools the
-                deposited material.
-            </td>
-            <td>
-                Small electric fans are mounted near the hot end and/or
-                electronics.
-            </td>
-            <td>
-                Controlled by the electronics and works with the hot end
-                to maintain suitable operating temperatures.
-            </td>
-        </tr>
+    <tr>
+      <td>12</td>
+      <td>Control Board</td>
+      <td>Processes printing instructions and controls the printer.</td>
+      <td>Contains a microcontroller, motor drivers and connection ports.</td>
+      <td>Connects the motors, heaters, sensors and user interface.</td>
+    </tr>
 
-        <tr>
-            <td>16</td>
-            <td>Power Supply</td>
-            <td>
-                Converts el
+    <tr>
+      <td>13</td>
+      <td>Temperature Sensor</td>
+      <td>Measures the temperature of the hot end and print bed.</td>
+      <td>Usually uses a thermistor positioned near the heated component.</td>
+      <td>Sends temperature information to the control board for regulation.</td>
+    </tr>
+
+    <tr>
+      <td>14</td>
+      <td>Heater</td>
+      <td>Converts electrical energy into heat to melt the filament.</td>
+      <td>A heating element is installed in the hot end.</td>
+      <td>Works with the temperature sensor and control board to maintain temperature.</td>
+    </tr>
+
+    <tr>
+      <td>15</td>
+      <td>Cooling Fan</td>
+      <td>Removes excess heat and cools the printed material.</td>
+      <td>Small electric fans are mounted near the hot end and electronics.</td>
+      <td>Works with the hot end and control system to maintain suitable temperatures.</td>
+    </tr>
+
+    <tr>
+      <td>16</td>
+      <td>Power Supply</td>
+      <td>Provides electrical power to the printer.</td>
+      <td>Consists of a suitable DC power supply and electrical connections.</td>
+      <td>Supplies power to the control board, motors, heaters, fans and sensors.</td>
+    </tr>
+
+    <tr>
+      <td>17</td>
+      <td>Endstop / Limit Switches</td>
+      <td>Detect the reference position of each axis.</td>
+      <td>Small switches or sensors are positioned at the ends of the axes.</td>
+      <td>Send signals to the control board for axis homing and positioning.</td>
+    </tr>
+
+    <tr>
+      <td>18</td>
+      <td>Control Interface</td>
+      <td>Allows the user to provide printing instructions and monitor the printer.</td>
+      <td>Can include a computer connection, display, buttons or memory card.</td>
+      <td>Provides interaction between the user and the printer control system.</td>
+    </tr>
+  </tbody>
+</table>
