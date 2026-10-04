@@ -1,7 +1,7 @@
 <h1>3D PRINTER – EXISTING PRODUCT STUDY</h1>
 
 <h2>1. What is a 3D Printer?</h2>
-<p>A <b>3D printer</b> is a machine that makes a three-dimensional object from a digital design. It creates the object by adding material <b>layer by layer</b>.</p>
+<p>A <b>A 3D printer is a machine that creates three-dimensional objects by adding material layer by layer based on a digital design. It is commonly used to make prototypes, models, tools, and customized parts quickly and accurately.</b>.</p>
 
 <h3>2. Basic Information</h3>
 <ul>
@@ -101,6 +101,11 @@
   <li><a href="https://bambulab.com/" target="_blank"><b>Bambu Lab</b></a>: High-speed, multi-color 3D printing technology</li>
   <li><a href="https://www.elegoo.com/" target="_blank"><b>Elegoo</b></a>: Popular and affordable Resin and FDM 3D printers</li>
   <li><a href="https://www.anycubic.com/" target="_blank"><b>Anycubic</b></a>: Versatile FDM and Resin 3D printers for all users</li>
+<li><a href="https://3dpros.com/guides/fdmreference" target="_blank"><b>3D Pros</b></a>: FDM reference guide and comprehensive printer insights</li>
+  <li><a href="https://realvisiononline.com/blog/anatomy-of-a-3d-printer-understanding-the-essential-components-of-fdm-machines" target="_blank"><b>Real Vision Online</b></a>: Anatomy of a 3D printer and essential FDM components</li>
+  <li><a href="https://www.digitalcitizen.life/how-to-build-a-3d-printer/" target="_blank"><b>Digital Citizen</b></a>: Step-by-step guide on how to build a 3D printer</li>
+  <li><a href="https://craftlayerindia.com/blogs/3d-printing-basics/what-is-fdm-3d-printing-beginner-guide" target="_blank"><b>CraftLayer India</b></a>: Beginner's guide to FDM 3D printing basics</li>
+  <li><a href="https://dmccreary.github.io/3d-printing-course/chapters/08-fdm-printer-hardware/" target="_blank"><b>3D Printing Course (GitHub)</b></a>: Detailed study on FDM printer hardware components</li>
 </ul>
 
 <h2>5. Components and Sub-components of Creality Ender-3 V3 SE</h2>
