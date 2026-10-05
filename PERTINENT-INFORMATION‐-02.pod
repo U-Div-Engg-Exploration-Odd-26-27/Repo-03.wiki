@@ -384,7 +384,7 @@ img {
     <td>Aluminium extrusion/wooden frame, corner brackets, T-nuts, bolts, screws, mounting plates</td>
     <td>Provides structural support and maintains alignment and rigidity of the printer.</td>
     <td>
-<img width="631" height="512" alt="frame" src="https://github.com/user-attachments/assets/1aafafd3-7166-4141-bf6c-cf3ce5690fd3" />
+<img width="631" height="150" alt="frame" src="https://github.com/user-attachments/assets/1aafafd3-7166-4141-bf6c-cf3ce5690fd3" />
 </td>
 </tr>
 
@@ -395,7 +395,7 @@ img {
     <td>GT2 belt, GT2 pulley, X-axis carriage, smooth rods/linear rails, linear bearings</td>
     <td>Stepper motor rotation is transferred through the belt and pulley to produce controlled linear movement along the X-axis.</td>
     <td>
-<img width="685" height="499" alt="image" src="https://github.com/user-attachments/assets/0d4faf8c-f19c-4cdc-8a65-5d65c194b925" />
+<img width="685" height="150" alt="image" src="https://github.com/user-attachments/assets/0d4faf8c-f19c-4cdc-8a65-5d65c194b925" />
 </td>
 </tr>
 
@@ -406,7 +406,7 @@ img {
     <td>GT2 belt, GT2 pulley, Y-axis carriage/bed mount, smooth rods/linear rails, linear bearings</td>
     <td>Rotational motion of the stepper motor is converted into precise linear movement of the print bed along the Y-axis.</td>
     <td>
-<img width="685" height="499" alt="image" src="https://github.com/user-attachments/assets/c45f5fb0-6b61-4f20-b676-7e7cc5db183d" />
+<img width="685" height="150" alt="image" src="https://github.com/user-attachments/assets/c45f5fb0-6b61-4f20-b676-7e7cc5db183d" />
 </td>
 </tr>
 
@@ -417,7 +417,7 @@ img {
     <td>Lead/threaded screw, anti-backlash nut, shaft coupler, guide rods, linear bearings</td>
     <td>Rotation of the stepper motor turns the lead screw, converting rotary motion into controlled vertical movement of the print head/bed.</td>
     <td>
-<img width="654" height="469" alt="image" src="https://github.com/user-attachments/assets/fdc721fc-0fa8-4795-85b7-71b518696445" />
+<img width="654" height="150" alt="image" src="https://github.com/user-attachments/assets/fdc721fc-0fa8-4795-85b7-71b518696445" />
 </td>
 </tr>
 
@@ -428,7 +428,7 @@ img {
     <td>Extruder body, drive gear, idler gear, spring tensioner, filament inlet</td>
     <td>Motor rotates the drive gear, which grips and pushes the filament toward the hotend.</td>
     <td>
-<img width="1280" height="860" alt="image" src="https://github.com/user-attachments/assets/a0f91894-ec3b-4113-9eca-1cfb0cb60117" />
+<img width="1280" height="150" alt="image" src="https://github.com/user-attachments/assets/a0f91894-ec3b-4113-9eca-1cfb0cb60117" />
 </td>
 </tr>
 
@@ -450,7 +450,7 @@ img {
     <td>Heatsink, fan duct</td>
     <td>Fans remove excess heat from the hotend and cool deposited material to improve print quality.</td>
     <td>
-<img width="420" height="420" alt="image" src="https://github.com/user-attachments/assets/aa3528f2-7e04-4a18-b040-d9d6bee0c60e" />
+<img width="420" height="150" alt="image" src="https://github.com/user-attachments/assets/aa3528f2-7e04-4a18-b040-d9d6bee0c60e" />
 </td>
 </tr>
 
@@ -461,7 +461,7 @@ img {
     <td>Aluminium/glass build plate, PEI/glass surface, springs, levelling screws</td>
     <td>The heated surface maintains the required temperature and provides adhesion for the first layer.</td>
     <td>
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/f3dbd719-d8b7-41be-a620-3b3fc3ce630b" />
+<img width="1000" height="150" alt="image" src="https://github.com/user-attachments/assets/f3dbd719-d8b7-41be-a620-3b3fc3ce630b" />
 </td>
 </tr>
 
