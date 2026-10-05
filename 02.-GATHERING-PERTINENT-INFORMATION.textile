@@ -14,8 +14,6 @@
   <li><b>Applications:</b> Prototypes, education and hobby projects</li>
 </ul>
 
-<h2>3. Existing Solutions for 3D Printing</h2>
-
 <h3>3.1 Creality Ender-3 V3 SE</h3>
 <img src="https://github.com/user-attachments/assets/a648f67d-0a23-4b79-9621-f9e6dcf435c2" width="474" height="474" alt="Creality Ender-3 V3 SE">
 
@@ -25,6 +23,7 @@
   <li>Direct-drive extruder</li>
   <li>Suitable for prototypes and education</li>
   <li>Uses materials such as PLA and PETG</li>
+  <li><b>Cost:</b> Approx. ₹18,399 – ₹18,999</li>
 </ul>
 
 <h3>3.2 Anycubic Kobra 2 Neo</h3>
@@ -36,6 +35,7 @@
   <li>Print speed up to 250 mm/s</li>
   <li>Build volume: 220 × 220 × 250 mm</li>
   <li>Suitable for prototypes, models and education</li>
+  <li><b>Cost:</b> Approx. ₹14,999 – ₹15,999</li>
 </ul>
 
 <h3>3.3 Bambu Lab A1</h3>
@@ -47,6 +47,7 @@
   <li>Easy to operate</li>
   <li>Multi-colour printing is possible with AMS Lite</li>
   <li>Suitable for rapid prototyping and small-scale production</li>
+  <li><b>Cost:</b> Approx. ₹29,999 (Standalone) / ₹47,049 (Combo with AMS Lite)</li>
 </ul>
 
 <h3>3.4 Resin 3D Printer</h3>
@@ -58,6 +59,7 @@
   <li>Provides smooth surface finish</li>
   <li>Used for miniatures, jewelry and dental models</li>
   <li>Requires washing and curing after printing</li>
+  <li><b>Cost:</b> Varies widely by brand and volume (typically ranges from ₹20,000 to ₹45,000+ for entry-to-mid desktop tier)</li>
 </ul>
 
 <h3>3.5 Original Prusa MINI+</h3>
@@ -68,6 +70,7 @@
   <li><b>Auto Bed Leveling:</b> Precise mesh bed leveling using advanced sensors.</li>
   <li><b>Flexible Sheets:</b> Removable magnetic spring steel sheets for easy part removal.</li>
   <li><b>Great Support:</b> Backed by a strong global community and excellent documentation.</li>
+  <li><b>Cost:</b> Approx. ₹56,899 (Kit) to ₹68,999 (Semi-assembled)</li>
 </ul>
 
 <h3>3.6 Creality K1</h3>
@@ -79,6 +82,7 @@
   <li><b>Enclosure Design:</b> Fully enclosed chamber ideal for printing high-temperature engineering filaments like ABS and ASA</li>
   <li><b>Motion & Extrusion:</b> Agile CoreXY structure combined with a robust direct-drive extruder</li>
   <li><b>Smart Features:</b> Hands-free auto bed leveling and smart sensor assistance</li>
+  <li><b>Cost:</b> Approx. ₹45,999 – ₹61,999</li>
 </ul>
 
 <h3>3.7 Elego Neptune 4 </h3>
@@ -91,6 +95,7 @@
         <li>The heated print bed helps improve the adhesion of the printed object.</li>
         <li>It is suitable for prototyping, models and functional parts.</li>
         <li>The printer can produce accurate and customized 3D objects.</li>
+        <li><b>Cost:</b> Approx. ₹24,000</li>
     </ul>
 
 <h3>3.8 anycubic photon mono 4</h3>
@@ -101,6 +106,7 @@
   <li><b>Fast Curing:</b> Quick layer exposure speeds for efficient printing.</li>
   <li><b>Smooth Finish:</b> Delivers flawless, high-detail surface quality.</li>
   <li><b>Applications:</b> Perfect for miniatures, dental models, and intricate jewelry.</li>
+  <li><b>Cost:</b> Approx. ₹18,999 – ₹21,000</li>
 </ul>
 
 <h2>4. Webpages Related to 3D Printers</h2>
