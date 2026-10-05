@@ -920,6 +920,7 @@ proposed miniature 3D printer.
 
 
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -938,7 +939,7 @@ proposed miniature 3D printer.
         }
 
         .container {
-            max-width: 1200px;
+            max-width: 1250px;
             margin: auto;
             background: white;
             padding: 35px;
@@ -952,6 +953,7 @@ proposed miniature 3D printer.
             margin-bottom: 35px;
             text-transform: uppercase;
             letter-spacing: 1px;
+            line-height: 1.4;
         }
 
         .table-container {
@@ -965,7 +967,7 @@ proposed miniature 3D printer.
             border: 1px solid #d5d9de;
             border-radius: 10px;
             overflow: hidden;
-            min-width: 850px;
+            min-width: 1000px;
         }
 
         th {
@@ -980,7 +982,7 @@ proposed miniature 3D printer.
         td {
             padding: 18px;
             border-top: 1px solid #e1e4e8;
-            vertical-align: middle;
+            vertical-align: top;
             line-height: 1.6;
         }
 
@@ -993,7 +995,7 @@ proposed miniature 3D printer.
         }
 
         td:first-child {
-            width: 60px;
+            width: 55px;
             text-align: center;
             font-weight: bold;
         }
@@ -1005,7 +1007,7 @@ proposed miniature 3D printer.
 
         .solution-image {
             width: 220px;
-            height: 160px;
+            height: 170px;
             object-fit: contain;
             border-radius: 8px;
             border: 1px solid #d5d9de;
@@ -1013,13 +1015,13 @@ proposed miniature 3D printer.
         }
 
         .solution-name {
-            width: 200px;
+            width: 190px;
             font-weight: bold;
-            font-size: 17px;
+            font-size: 18px;
         }
 
         .description {
-            width: 45%;
+            width: 55%;
         }
 
         .description ul {
@@ -1028,7 +1030,22 @@ proposed miniature 3D printer.
         }
 
         .description li {
-            margin-bottom: 7px;
+            margin-bottom: 8px;
+        }
+
+        .source {
+            margin-top: 15px;
+            font-size: 13px;
+        }
+
+        .source a {
+            color: #0969da;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .source a:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 700px) {
@@ -1072,16 +1089,22 @@ proposed miniature 3D printer.
                 <th>Brief Description</th>
             </tr>
 
-            <!-- SOLUTION 1 -->
+
+            <!-- ================= QIDI Q2 COMBO ================= -->
 
             <tr>
+
                 <td>1</td>
 
                 <td class="image-cell">
+
+                    <!-- ADD YOUR QIDI Q2 COMBO IMAGE HERE -->
+
                     <img
                         src="qidi-q2-combo.jpg"
                         alt="QIDI Q2 Combo"
                         class="solution-image">
+
                 </td>
 
                 <td class="solution-name">
@@ -1089,40 +1112,161 @@ proposed miniature 3D printer.
                 </td>
 
                 <td class="description">
+
                     <ul>
-                        <li>FDM 3D printer with high-speed printing.</li>
-                        <li>Direct-drive extrusion system.</li>
-                        <li>Automatic bed levelling.</li>
-                        <li>Enclosed design for improved temperature control.</li>
-                        <li>Supports multiple printing materials.</li>
+
+                        <li>Type: Enclosed FDM 3D printer.</li>
+
+                        <li>Build volume: 270 × 270 × 256 mm.</li>
+
+                        <li>Motion system: CoreXY with 1.5GT belts.</li>
+
+                        <li>X-axis uses a high-hardness linear guide rail.</li>
+
+                        <li>Z-axis uses dual independent lead-screw motors.</li>
+
+                        <li>Maximum tool-head speed: up to 600 mm/s.</li>
+
+                        <li>Maximum acceleration: up to 20,000 mm/s².</li>
+
+                        <li>Maximum nozzle temperature: 370°C.</li>
+
+                        <li>Maximum heated-bed temperature: 120°C.</li>
+
+                        <li>Direct-drive extruder with hardened-steel gears.</li>
+
+                        <li>Standard nozzle diameter: 0.4 mm.</li>
+
+                        <li>Automatic bed levelling using a load-cell sensor integrated into the hotend.</li>
+
+                        <li>Active chamber heating up to approximately 65°C.</li>
+
+                        <li>Double-sided textured PEI printing surface.</li>
+
+                        <li>Filament run-out detection and tangle detection when used with QIDI Box.</li>
+
+                        <li>AI camera for monitoring and print-failure detection.</li>
+
+                        <li>3-in-1 air filtration system using pre-filter, HEPA and activated carbon filtration.</li>
+
+                        <li>Power-loss recovery and input-shaping features.</li>
+
+                        <li>4.3-inch touchscreen display.</li>
+
+                        <li>Supports Wi-Fi, Ethernet and USB connectivity.</li>
+
+                        <li>Supports materials such as PLA, ABS, ASA, PETG, TPU, PA, PC and reinforced polymers.</li>
+
+                        <li>Compatible with QIDI Box for multi-colour and multi-material printing.</li>
+
+                        <li>QIDI Box can automatically switch between filament spools and provides filament drying.</li>
+
+                        <li>Suitable for high-temperature and engineering-material printing because of its enclosed heated chamber and high-temperature hotend.</li>
+
                     </ul>
+
+                    <div class="source">
+                        Source:
+                        <a href="https://qidi3d.com/products/qidi-q2" target="_blank">
+                            QIDI Official Specifications
+                        </a>
+                    </div>
+
                 </td>
+
             </tr>
 
-            <!-- SOLUTION 2 -->
+
+            <!-- ================= ORIGINAL PRUSA MK4S ================= -->
 
             <tr>
+
                 <td>2</td>
 
                 <td class="image-cell">
+
+                    <!-- ADD YOUR PRUSA MK4S IMAGE HERE -->
+
                     <img
-                        src="solution-2.jpg"
-                        alt="Solution 2"
+                        src="prusa-mk4s.jpg"
+                        alt="Original Prusa MK4S"
                         class="solution-image">
+
                 </td>
 
                 <td class="solution-name">
-                    Solution 2
+                    Original Prusa MK4S
                 </td>
 
                 <td class="description">
+
                     <ul>
-                        <li>FDM 3D printer.</li>
-                        <li>Brief description of the printer.</li>
-                        <li>Important features.</li>
-                        <li>Main advantages.</li>
+
+                        <li>Type: FDM 3D printer.</li>
+
+                        <li>Build volume: 250 × 210 × 220 mm.</li>
+
+                        <li>Layer height: 0.05–0.30 mm.</li>
+
+                        <li>Direct-drive Nextruder extrusion system.</li>
+
+                        <li>Nextruder uses a planetary gear system with a 10:1 gearbox ratio.</li>
+
+                        <li>High-flow 0.4 mm Prusa Nozzle.</li>
+
+                        <li>Maximum nozzle temperature: 290°C.</li>
+
+                        <li>Maximum heatbed temperature: 120°C.</li>
+
+                        <li>Automatic mesh bed levelling using a load-cell sensor.</li>
+
+                        <li>Magnetic heated bed with removable PEI spring-steel sheets.</li>
+
+                        <li>High-performance 360° cooling system.</li>
+
+                        <li>Custom 32-bit xBuddy electronics based on an STM32 microcontroller.</li>
+
+                        <li>Trinamic 2130 stepper drivers.</li>
+
+                        <li>Precise 0.9° X and Y stepper motors.</li>
+
+                        <li>Filament sensor for detecting filament conditions.</li>
+
+                        <li>Load-cell sensor for automatic first-layer calibration.</li>
+
+                        <li>Power-panic system for recovery after power interruption.</li>
+
+                        <li>Four high-precision thermistors for temperature monitoring.</li>
+
+                        <li>Fan RPM monitoring for improved system safety.</li>
+
+                        <li>3.5-inch graphic colour LCD screen.</li>
+
+                        <li>USB connectivity and network connectivity through Prusa Connect.</li>
+
+                        <li>Supports materials including PLA, PETG, Flex, PVA, PC, PP, CPE and PVB.</li>
+
+                        <li>ABS, ASA, HIPS and PA can be printed with the appropriate Original Prusa enclosure and filtration setup.</li>
+
+                        <li>Supports multi-material printing with the optional MMU3 upgrade.</li>
+
+                        <li>MMU3 can enable printing with up to five materials.</li>
+
+                        <li>Input Shaper and other firmware optimisations support faster printing.</li>
+
+                        <li>Known for reliable operation, print quality, maintainability and an open-source ecosystem.</li>
+
                     </ul>
+
+                    <div class="source">
+                        Source:
+                        <a href="https://www.prusa3d.com/product/original-prusa-mk4s-3d-printer/" target="_blank">
+                            Original Prusa MK4S Official Specifications
+                        </a>
+                    </div>
+
                 </td>
+
             </tr>
 
         </table>
