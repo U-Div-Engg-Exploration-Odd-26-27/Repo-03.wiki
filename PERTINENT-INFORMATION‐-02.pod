@@ -1101,7 +1101,7 @@ proposed miniature 3D printer.
                     <!-- ADD YOUR QIDI Q2 COMBO IMAGE HERE -->
 
                     <img
-                        src="qidi-q2-combo.jpg"
+                        src="QIDOQ2COMBO.jpg"
                         alt="QIDI Q2 Combo"
                         class="solution-image">
 
@@ -1188,7 +1188,7 @@ proposed miniature 3D printer.
                     <!-- ADD YOUR PRUSA MK4S IMAGE HERE -->
 
                     <img
-                        src="prusa-mk4s.jpg"
+                        src="PrusaMK4S.jpg"
                         alt="Original Prusa MK4S"
                         class="solution-image">
 
