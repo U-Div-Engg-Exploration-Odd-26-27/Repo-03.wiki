@@ -439,7 +439,7 @@ img {
     <td>Heat block, heat break, heatsink, 0.4 mm nozzle</td>
     <td>The heater raises the temperature of the heat block, melting the filament so it can be deposited through the nozzle.</td>
     <td>
-<img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/b56d8164-ba5d-40be-a23d-a692ffd95002" />
+<img width="554" height="150" alt="image" src="https://github.com/user-attachments/assets/b56d8164-ba5d-40be-a23d-a692ffd95002" />
 </td>
 </tr>
 
@@ -472,7 +472,7 @@ img {
     <td>Mounting supports</td>
     <td>Receives commands and coordinates the motors, heaters, sensors and other printer functions.</td>
     <td>
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/f9180cfb-f44d-4ad1-8db7-1448c468bbe4" />
+<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/f9180cfb-f44d-4ad1-8db7-1448c468bbe4" />
 </td>
 </tr>
 
@@ -483,7 +483,7 @@ img {
     <td>—</td>
     <td>Thermistors change resistance with temperature, allowing the controller to monitor and regulate hotend and bed temperature.</td>
     <td>
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5a4d7ff9-95ad-48ef-9b1e-56de5f55eae8" />
+<img width="1280" height="150" alt="image" src="https://github.com/user-attachments/assets/5a4d7ff9-95ad-48ef-9b1e-56de5f55eae8" />
 </td>
 </tr>
 
@@ -494,7 +494,7 @@ img {
     <td>Sensor mounting brackets</td>
     <td>Detects axis limits and filament availability, helping establish the printer's position and prevent incorrect operation.</td>
     <td>
-<img width="1280" height="906" alt="image" src="https://github.com/user-attachments/assets/ec625ca2-f926-4d2f-8b08-97b009703093" />
+<img width="1280" height="150" alt="image" src="https://github.com/user-attachments/assets/ec625ca2-f926-4d2f-8b08-97b009703093" />
 </td>
 </tr>
 
@@ -505,7 +505,7 @@ img {
     <td>Power-supply mounting brackets</td>
     <td>Converts and distributes electrical power to the controller, motors, heaters and fans.</td>
     <td>
-<img width="1500" height="1500" alt="image" src="https://github.com/user-attachments/assets/436d540d-eaf3-47eb-94b4-187c7dc800a3" />
+<img width="1500" height="150" alt="image" src="https://github.com/user-attachments/assets/436d540d-eaf3-47eb-94b4-187c7dc800a3" />
 </td>
 </tr>
 
@@ -516,7 +516,7 @@ img {
     <td>GT2 belts, pulleys, lead screws, shaft couplers, bearings</td>
     <td>Transfers motor torque into controlled linear movement of the printer axes.</td>
     <td>
-<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/adae9d55-c953-4efe-850f-351e46e28c64" />
+<img width="1200" height="150" alt="image" src="https://github.com/user-attachments/assets/adae9d55-c953-4efe-850f-351e46e28c64" />
 </td>
 </tr>
 
@@ -527,7 +527,7 @@ img {
     <td>PTFE/Bowden tube, filament holder/spool mount</td>
     <td>Guides the filament from the spool toward the extruder while reducing friction and unwanted movement.</td>
     <td>
-<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/8ef41fdb-4b7b-402d-8386-9ec1df39c3a9" />
+<img width="1280" height="150" alt="image" src="https://github.com/user-attachments/assets/8ef41fdb-4b7b-402d-8386-9ec1df39c3a9" />
 </td>
 </tr>
 
@@ -538,7 +538,7 @@ img {
     <td>Cable sleeves and cable-management mounts</td>
     <td>Provides electrical connections between the controller and individual printer components while keeping wiring organised and protected.</td>
     <td>
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/8821c63b-342e-4e2e-b679-438b20abf69e" />
+<img width="800" height="150" alt="image" src="https://github.com/user-attachments/assets/8821c63b-342e-4e2e-b679-438b20abf69e" />
 </td>
 </tr>
 
@@ -549,7 +549,7 @@ img {
     <td>Display mounting bracket</td>
     <td>Allows the user to select files, control printer settings and monitor the printing process.</td>
     <td>
-<img width="600" height="511" alt="image" src="https://github.com/user-attachments/assets/05fe8804-7c85-4d46-a8f5-bf3ead45949d" />
+<img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/05fe8804-7c85-4d46-a8f5-bf3ead45949d" />
 </td>
 </tr>
 
@@ -560,7 +560,7 @@ img {
     <td>Nuts, bolts, washers, screws, brackets, motor mounts, bearing holders</td>
     <td>Joins and secures the different mechanical components while maintaining structural stability.</td>
     <td>
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/be50412f-4bea-4e34-a336-bd6678f7c936" />
+<img width="1000" height="150" alt="image" src="https://github.com/user-attachments/assets/be50412f-4bea-4e34-a336-bd6678f7c936" />
 </td>
 </tr>
 
@@ -571,7 +571,7 @@ img {
     <td>—</td>
     <td>Converts the 3D model into machine instructions and controls the printer's movement, temperature and other functions.</td>
     <td>
-<img width="1600" height="1065" alt="image" src="https://github.com/user-attachments/assets/720b6e73-590d-40eb-9759-b5a03992073b" />
+<img width="1600" height="150" alt="image" src="https://github.com/user-attachments/assets/720b6e73-590d-40eb-9759-b5a03992073b" />
 </td>
 </tr>
 
