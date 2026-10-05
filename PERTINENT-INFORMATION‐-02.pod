@@ -359,6 +359,12 @@ proposed miniature 3D printer.
 
 
 
+<style>
+img {
+    max-width: 100%;
+    height:auto;
+}
+</style>
 <h1>QUESTION 5: INFORMATION COLLECTED BY VARIOUS RESOURCES</h1>
 
 <table>
