@@ -359,6 +359,7 @@ proposed miniature 3D printer.
 
 
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -377,7 +378,7 @@ proposed miniature 3D printer.
         }
 
         .container {
-            max-width: 1200px;
+            max-width: 1400px;
             margin: auto;
             background: white;
             padding: 35px;
@@ -404,6 +405,7 @@ proposed miniature 3D printer.
             border: 1px solid #d5d9de;
             border-radius: 10px;
             overflow: hidden;
+            min-width: 1100px;
         }
 
         th {
@@ -411,7 +413,7 @@ proposed miniature 3D printer.
             color: white;
             padding: 16px;
             text-align: left;
-            font-size: 15px;
+            font-size: 14px;
             text-transform: uppercase;
         }
 
@@ -431,14 +433,37 @@ proposed miniature 3D printer.
         }
 
         td:first-child {
-            width: 70px;
+            width: 50px;
             text-align: center;
             font-weight: bold;
         }
 
         td:nth-child(2) {
-            width: 25%;
+            width: 18%;
             font-weight: bold;
+        }
+
+        td:nth-child(3),
+        td:nth-child(4) {
+            width: 15%;
+        }
+
+        td:nth-child(5) {
+            width: 30%;
+        }
+
+        td:nth-child(6) {
+            width: 15%;
+        }
+
+        a {
+            color: #0969da;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 700px) {
@@ -475,80 +500,408 @@ proposed miniature 3D printer.
         <table>
 
             <tr>
-                <th>Sl. No.</th>
-                <th>Resource</th>
-                <th>Information Collected</th>
+                <th>No.</th>
+                <th>Component / Part Used</th>
+                <th>Electrical</th>
+                <th>Mechanical</th>
+                <th>Mechanism / Working Principle Identified</th>
+                <th>Link of the Component</th>
             </tr>
 
             <tr>
                 <td>1</td>
-                <td>Internet / Websites</td>
+                <td>Frame &amp; Structure</td>
+                <td>—</td>
                 <td>
-                    Information about 3D printer components, working principles,
-                    mechanisms, specifications and different printer designs.
+                    Aluminium extrusion/wooden frame,
+                    corner brackets, T-nuts, bolts, screws,
+                    mounting plates
+                </td>
+                <td>
+                    Provides structural support and maintains
+                    alignment and rigidity of the printer.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Frame" target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
             <tr>
                 <td>2</td>
-                <td>Research Papers</td>
+                <td>X-Axis Motion</td>
                 <td>
-                    Information about FDM technology, additive manufacturing,
-                    printer mechanisms, material deposition and design considerations.
+                    NEMA 17 stepper motor
+                </td>
+                <td>
+                    GT2 belt, GT2 pulley, X-axis carriage,
+                    smooth rods/linear rails, linear bearings
+                </td>
+                <td>
+                    Stepper motor rotation is transferred through
+                    the belt and pulley to produce controlled
+                    linear movement along the X-axis.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/NEMA_17_Stepper_motor"
+                       target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
             <tr>
                 <td>3</td>
-                <td>3D Printer Manuals</td>
+                <td>Y-Axis Motion</td>
                 <td>
-                    Information about component arrangement, assembly,
-                    operation, maintenance and safety requirements.
+                    NEMA 17 stepper motor
+                </td>
+                <td>
+                    GT2 belt, GT2 pulley, Y-axis carriage/bed mount,
+                    smooth rods/linear rails, linear bearings
+                </td>
+                <td>
+                    Rotational motion of the stepper motor is converted
+                    into precise linear movement of the print bed along
+                    the Y-axis.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/NEMA_17_Stepper_motor"
+                       target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
             <tr>
                 <td>4</td>
-                <td>Manufacturer Websites</td>
+                <td>Z-Axis Motion</td>
                 <td>
-                    Technical specifications, component details, dimensions,
-                    operating parameters and features of existing 3D printers.
+                    NEMA 17 stepper motor
+                </td>
+                <td>
+                    Lead/threaded screw, anti-backlash nut,
+                    shaft coupler, guide rods, linear bearings
+                </td>
+                <td>
+                    Rotation of the stepper motor turns the lead screw,
+                    converting rotary motion into controlled vertical
+                    movement of the print head/bed.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Prusa_i3"
+                       target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
             <tr>
                 <td>5</td>
-                <td>Educational Videos</td>
+                <td>Extruder / Filament Feeding</td>
                 <td>
-                    Visual understanding of printer assembly, movement of axes,
-                    filament feeding, extrusion and printing processes.
+                    NEMA 17 motor
+                </td>
+                <td>
+                    Extruder body, drive gear, idler gear,
+                    spring tensioner, filament inlet
+                </td>
+                <td>
+                    Motor rotates the drive gear, which grips and
+                    pushes the filament toward the hotend.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Extruder"
+                       target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
             <tr>
                 <td>6</td>
-                <td>Existing 3D Printer Designs</td>
+                <td>Hotend Assembly</td>
                 <td>
-                    Information about frame structures, axis arrangements,
-                    component placement and product architecture.
+                    Heater cartridge, 100K NTC thermistor
+                </td>
+                <td>
+                    Heat block, heat break, heatsink, 0.4 mm nozzle
+                </td>
+                <td>
+                    The heater raises the temperature of the heat block,
+                    melting the filament so it can be deposited through
+                    the nozzle.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Hotend"
+                       target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
             <tr>
                 <td>7</td>
-                <td>Component Datasheets</td>
+                <td>Cooling System</td>
                 <td>
-                    Electrical ratings, dimensions, operating conditions,
-                    specifications and compatibility of electronic components.
+                    Hotend cooling fan,
+                    part-cooling fan
+                </td>
+                <td>
+                    Heatsink, fan duct
+                </td>
+                <td>
+                    Fans remove excess heat from the hotend and cool
+                    deposited material to improve print quality.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Fan"
+                       target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
             <tr>
                 <td>8</td>
-                <td>Online Marketplaces</td>
+                <td>Print Bed</td>
                 <td>
-                    Approximate component prices, availability, product variants
-                    and commonly used components for DIY 3D printers.
+                    Heated-bed heater,
+                    bed thermistor
+                </td>
+                <td>
+                    Aluminium/glass build plate,
+                    PEI/glass surface, springs,
+                    levelling screws
+                </td>
+                <td>
+                    The heated surface maintains the required temperature
+                    and provides adhesion for the first layer.
+                </td>
+                <td>
+                    <a href="https://marlinfw.org/docs/setting/temperature.html"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>Control Electronics</td>
+                <td>
+                    Mainboard, microcontroller,
+                    A4988/TMC drivers, LCD/TFT,
+                    encoder/buttons
+                </td>
+                <td>
+                    Mounting supports
+                </td>
+                <td>
+                    Receives commands and coordinates the motors,
+                    heaters, sensors and other printer functions.
+                </td>
+                <td>
+                    <a href="https://marlinfw.org/"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>Temperature Sensing</td>
+                <td>
+                    Hotend thermistor,
+                    heated-bed thermistor
+                </td>
+                <td>—</td>
+                <td>
+                    Thermistors change resistance with temperature,
+                    allowing the controller to monitor and regulate
+                    hotend and bed temperature.
+                </td>
+                <td>
+                    <a href="https://marlinfw.org/docs/setting/temperature.html"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>11</td>
+                <td>Position / Safety Sensors</td>
+                <td>
+                    X/Y/Z endstop switches,
+                    filament-runout sensor
+                </td>
+                <td>
+                    Sensor mounting brackets
+                </td>
+                <td>
+                    Detects axis limits and filament availability,
+                    helping establish the printer's position and
+                    prevent incorrect operation.
+                </td>
+                <td>
+                    <a href="https://marlinfw.org/docs/hardware/endstops.html"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>12</td>
+                <td>Power System</td>
+                <td>
+                    AC input connector, fuse,
+                    switch, DC power supply/SMPS,
+                    power terminals
+                </td>
+                <td>
+                    Power-supply mounting brackets
+                </td>
+                <td>
+                    Converts and distributes electrical power to
+                    the controller, motors, heaters and fans.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Power_supply"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>13</td>
+                <td>Motion Transmission</td>
+                <td>Stepper motor</td>
+                <td>
+                    GT2 belts, pulleys, lead screws,
+                    shaft couplers, bearings
+                </td>
+                <td>
+                    Transfers motor torque into controlled linear
+                    movement of the printer axes.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Prusa_i3"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>14</td>
+                <td>Filament Guidance</td>
+                <td>—</td>
+                <td>
+                    PTFE/Bowden tube,
+                    filament holder/spool mount
+                </td>
+                <td>
+                    Guides the filament from the spool toward the
+                    extruder while reducing friction and unwanted movement.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Bowden_extruder"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>15</td>
+                <td>Wiring &amp; Electrical Accessories</td>
+                <td>
+                    Motor wires, heater wires,
+                    thermistor wires, fan wires,
+                    connectors and terminals
+                </td>
+                <td>
+                    Cable sleeves and cable-management mounts
+                </td>
+                <td>
+                    Provides electrical connections between the
+                    controller and individual printer components while
+                    keeping wiring organised and protected.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/RAMPS_1.4"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>16</td>
+                <td>User Interface &amp; Storage</td>
+                <td>
+                    LCD/TFT display,
+                    control knob/buttons,
+                    microSD card/module
+                </td>
+                <td>
+                    Display mounting bracket
+                </td>
+                <td>
+                    Allows the user to select files, control printer
+                    settings and monitor the printing process.
+                </td>
+                <td>
+                    <a href="https://marlinfw.org/"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>17</td>
+                <td>Fasteners &amp; Mounting</td>
+                <td>—</td>
+                <td>
+                    Nuts, bolts, washers, screws,
+                    brackets, motor mounts, bearing holders
+                </td>
+                <td>
+                    Joins and secures the different mechanical
+                    components while maintaining structural stability.
+                </td>
+                <td>
+                    <a href="https://reprap.org/wiki/Prusa_i3"
+                       target="_blank">
+                        View Source
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>18</td>
+                <td>Software / Control</td>
+                <td>
+                    Marlin firmware, slicer software,
+                    G-code
+                </td>
+                <td>—</td>
+                <td>
+                    Converts the 3D model into machine instructions
+                    and controls the printer's movement, temperature
+                    and other functions.
+                </td>
+                <td>
+                    <a href="https://marlinfw.org/"
+                       target="_blank">
+                        View Source
+                    </a>
                 </td>
             </tr>
 
