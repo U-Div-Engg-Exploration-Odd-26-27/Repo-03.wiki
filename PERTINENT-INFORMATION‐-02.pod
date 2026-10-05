@@ -352,3 +352,211 @@ proposed miniature 3D printer.
 
 </body>
 </html>
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Question 5 - Information Collected</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f8;
+            color: #222;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 35px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border: 1px solid #d5d9de;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #20252b;
+            color: white;
+            padding: 16px;
+            text-align: left;
+            font-size: 15px;
+            text-transform: uppercase;
+        }
+
+        td {
+            padding: 15px;
+            border-top: 1px solid #e1e4e8;
+            vertical-align: top;
+            line-height: 1.5;
+        }
+
+        tr:nth-child(even) td {
+            background: #f7f8fa;
+        }
+
+        tr:hover td {
+            background: #eef2f5;
+        }
+
+        td:first-child {
+            width: 70px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        td:nth-child(2) {
+            width: 25%;
+            font-weight: bold;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            th, td {
+                padding: 10px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        QUESTION 5: INFORMATION COLLECTED BY VARIOUS RESOURCES
+    </h1>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>Sl. No.</th>
+                <th>Resource</th>
+                <th>Information Collected</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Internet / Websites</td>
+                <td>
+                    Information about 3D printer components, working principles,
+                    mechanisms, specifications and different printer designs.
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Research Papers</td>
+                <td>
+                    Information about FDM technology, additive manufacturing,
+                    printer mechanisms, material deposition and design considerations.
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>3D Printer Manuals</td>
+                <td>
+                    Information about component arrangement, assembly,
+                    operation, maintenance and safety requirements.
+                </td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Manufacturer Websites</td>
+                <td>
+                    Technical specifications, component details, dimensions,
+                    operating parameters and features of existing 3D printers.
+                </td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Educational Videos</td>
+                <td>
+                    Visual understanding of printer assembly, movement of axes,
+                    filament feeding, extrusion and printing processes.
+                </td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Existing 3D Printer Designs</td>
+                <td>
+                    Information about frame structures, axis arrangements,
+                    component placement and product architecture.
+                </td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>Component Datasheets</td>
+                <td>
+                    Electrical ratings, dimensions, operating conditions,
+                    specifications and compatibility of electronic components.
+                </td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>Online Marketplaces</td>
+                <td>
+                    Approximate component prices, availability, product variants
+                    and commonly used components for DIY 3D printers.
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>
