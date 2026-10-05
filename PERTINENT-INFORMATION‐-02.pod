@@ -1865,3 +1865,99 @@ proposed miniature 3D printer.
 
 </body>
 </html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conclusion</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            background-color: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            color: #20252b;
+        }
+
+        .conclusion {
+            padding: 25px;
+            background-color: #f7f9fa;
+            border-left: 5px solid #20252b;
+            border-radius: 10px;
+            font-size: 17px;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .conclusion {
+                font-size: 16px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>CONCLUSION</h1>
+
+    <div class="conclusion">
+
+        The study of existing FDM 3D printers, available components, mechanisms,
+        market solutions, and laboratory practices helped in understanding the
+        requirements for developing a mini 3D printer. Various electronic and
+        mechanical components such as stepper motors, belts, lead screws, hotend,
+        heated bed, sensors, controller board, power supply, and structural
+        components were identified. Existing solutions such as QIDI and Prusa
+        printers provided useful ideas regarding motion control, extrusion,
+        temperature management, safety, and print quality. Observations from local
+        markets, online sources, and laboratory environments also helped identify
+        practical and economical alternatives. The estimated cost of the proposed
+        basic printer is approximately <strong>₹14,300</strong>, making it possible
+        to develop a compact and functional solution using readily available
+        components. Overall, the study provides a suitable foundation for designing
+        and developing the proposed mini FDM 3D printer.
+
+    </div>
+
+</div>
+
+</body>
+</html>
