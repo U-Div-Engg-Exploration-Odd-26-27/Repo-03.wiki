@@ -1536,7 +1536,7 @@ proposed miniature 3D printer.
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Question 7 - Observations</title>
+    <title>Question 8 - Cost Estimation</title>
 
     <style>
         body {
@@ -1550,7 +1550,7 @@ proposed miniature 3D printer.
         .container {
             max-width: 1200px;
             margin: auto;
-            background: white;
+            background-color: white;
             padding: 35px;
             border-radius: 15px;
             box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
@@ -1586,10 +1586,9 @@ proposed miniature 3D printer.
         }
 
         td {
-            padding: 18px;
+            padding: 14px 16px;
             border-top: 1px solid #d9dee3;
             vertical-align: middle;
-            line-height: 1.6;
         }
 
         tr:nth-child(even) td {
@@ -1606,37 +1605,34 @@ proposed miniature 3D printer.
             width: 8%;
         }
 
-        .description {
-            width: 55%;
-        }
-
-        .picture {
-            width: 37%;
+        td:nth-child(3) {
             text-align: center;
+            width: 20%;
         }
 
-        .picture img {
-            width: 100%;
-            max-width: 300px;
-            height: 190px;
-            object-fit: contain;
-            border-radius: 10px;
-            border: 1px solid #d9dee3;
-            background-color: white;
+        td:nth-child(4) {
+            text-align: right;
+            width: 20%;
+            font-weight: 600;
         }
 
-        .picture-placeholder {
-            width: 100%;
-            max-width: 300px;
-            height: 190px;
-            margin: auto;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border: 2px dashed #b8c0c8;
-            border-radius: 10px;
-            color: #777;
-            background-color: #fafafa;
+        .total-row td {
+            background-color: #e9edf1 !important;
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        .total-row td:last-child {
+            text-align: right;
+        }
+
+        .note {
+            margin-top: 20px;
+            padding: 15px 18px;
+            background-color: #f7f9fa;
+            border-left: 4px solid #20252b;
+            border-radius: 6px;
+            line-height: 1.6;
         }
 
         @media (max-width: 700px) {
@@ -1663,109 +1659,206 @@ proposed miniature 3D printer.
 
 <div class="container">
 
-    <h1>QUESTION 7: MARKET AND LABORATORY OBSERVATIONS</h1>
+    <h1>QUESTION 8: COST ESTIMATION FOR THE EXISTING SOLUTION</h1>
 
     <div class="table-wrapper">
 
         <table>
 
             <tr>
-                <th>Sl. No.</th>
-                <th>Description / Observation</th>
-                <th>Picture</th>
+                <th>No.</th>
+                <th>Component</th>
+                <th>Approx. Quantity</th>
+                <th>Estimated Cost</th>
             </tr>
 
             <tr>
                 <td>1</td>
-                <td class="description">
-                    <strong>Availability of 3D Printer Components in Local Market:</strong><br>
-                    Electronic and hardware markets provide components such as stepper motors,
-                    wires, connectors, switches, power supplies and other parts required for
-                    building a 3D printer. This shows that several components can be sourced
-                    locally, which can reduce cost and procurement time.
-                </td>
-
-                <td class="picture">
-                    <!-- Add your picture here -->
-                    <div class="picture-placeholder">
-                        Add Local Market Picture
-                    </div>
-                </td>
+                <td>NEMA 17 stepper motors</td>
+                <td>4</td>
+                <td>₹2,800</td>
             </tr>
 
             <tr>
                 <td>2</td>
-                <td class="description">
-                    <strong>Availability of 3D Printing Services:</strong><br>
-                    Local 3D-printing services provide useful information about practical FDM
-                    printing. Observing these printers gives ideas about printer size, print
-                    quality, filament usage and possible applications of the proposed project.
-                </td>
-
-                <td class="picture">
-                    <!-- Add your picture here -->
-                    <div class="picture-placeholder">
-                        Add 3D Printing Picture
-                    </div>
-                </td>
+                <td>A4988 stepper drivers</td>
+                <td>4</td>
+                <td>₹560</td>
             </tr>
 
             <tr>
                 <td>3</td>
-                <td class="description">
-                    <strong>Online Availability of Components:</strong><br>
-                    Online markets provide a wide range of components such as NEMA 17 motors,
-                    GT2 belts, pulleys, lead screws, hotends, thermistors and control boards.
-                    Comparing different products online helps in selecting suitable and
-                    economical components for the project.
-                </td>
-
-                <td class="picture">
-                    <!-- Add your picture here -->
-                    <div class="picture-placeholder">
-                        Add Online Market Picture
-                    </div>
-                </td>
+                <td>GT2 belt + pulleys</td>
+                <td>1 set</td>
+                <td>₹300</td>
             </tr>
 
             <tr>
                 <td>4</td>
-                <td class="description">
-                    <strong>Use of Modular Motion Systems:</strong><br>
-                    Existing FDM printers commonly use belts and pulleys for X and Y movement
-                    and lead screws for Z movement. This provides a useful design idea for
-                    our mini 3D printer because these mechanisms provide controlled and
-                    repeatable motion.
-                </td>
-
-                <td class="picture">
-                    <!-- Add your picture here -->
-                    <div class="picture-placeholder">
-                        Add Motion Mechanism Picture
-                    </div>
-                </td>
+                <td>Z-axis lead screws + couplers</td>
+                <td>2</td>
+                <td>₹1,600</td>
             </tr>
 
             <tr>
                 <td>5</td>
-                <td class="description">
-                    <strong>College Laboratory / Maker-Lab Practices:</strong><br>
-                    Observing college laboratories and maker spaces gives useful ideas about
-                    proper wiring, rigid structures, cooling systems, sensors and controlled
-                    movement. These observations can help improve the safety, reliability,
-                    maintenance and ease of assembly of our proposed 3D printer.
-                </td>
+                <td>Smooth rods + linear bearings</td>
+                <td>1 set</td>
+                <td>₹1,100</td>
+            </tr>
 
-                <td class="picture">
-                    <!-- Add your picture here -->
-                    <div class="picture-placeholder">
-                        Add College Lab Picture
-                    </div>
-                </td>
+            <tr>
+                <td>6</td>
+                <td>X/Y/Z carriages</td>
+                <td>1 set</td>
+                <td>₹400</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>Extruder assembly</td>
+                <td>1</td>
+                <td>₹400</td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>Hotend + 0.4 mm nozzle</td>
+                <td>1</td>
+                <td>₹300</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>Ceramic heater cartridge</td>
+                <td>1</td>
+                <td>₹75</td>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>100K NTC thermistor</td>
+                <td>2</td>
+                <td>₹110</td>
+            </tr>
+
+            <tr>
+                <td>11</td>
+                <td>Heated print bed</td>
+                <td>1</td>
+                <td>₹700</td>
+            </tr>
+
+            <tr>
+                <td>12</td>
+                <td>Bed levelling screws/knobs/springs</td>
+                <td>1 set</td>
+                <td>₹250</td>
+            </tr>
+
+            <tr>
+                <td>13</td>
+                <td>Main controller board</td>
+                <td>1</td>
+                <td>₹1,600</td>
+            </tr>
+
+            <tr>
+                <td>14</td>
+                <td>LCD/TFT display</td>
+                <td>1</td>
+                <td>₹950</td>
+            </tr>
+
+            <tr>
+                <td>15</td>
+                <td>12 V power supply</td>
+                <td>1</td>
+                <td>₹800</td>
+            </tr>
+
+            <tr>
+                <td>16</td>
+                <td>Endstop switches</td>
+                <td>3</td>
+                <td>₹150</td>
+            </tr>
+
+            <tr>
+                <td>17</td>
+                <td>Filament-runout sensor</td>
+                <td>1</td>
+                <td>₹300</td>
+            </tr>
+
+            <tr>
+                <td>18</td>
+                <td>Cooling fans + duct</td>
+                <td>2</td>
+                <td>₹150</td>
+            </tr>
+
+            <tr>
+                <td>19</td>
+                <td>PTFE/Bowden tube</td>
+                <td>1</td>
+                <td>₹100</td>
+            </tr>
+
+            <tr>
+                <td>20</td>
+                <td>Filament spool holder</td>
+                <td>1</td>
+                <td>₹50</td>
+            </tr>
+
+            <tr>
+                <td>21</td>
+                <td>Frame</td>
+                <td>1</td>
+                <td>₹1,000</td>
+            </tr>
+
+            <tr>
+                <td>22</td>
+                <td>Mounting brackets + fasteners</td>
+                <td>1 set</td>
+                <td>₹400</td>
+            </tr>
+
+            <tr>
+                <td>23</td>
+                <td>Wiring/connectors/terminals</td>
+                <td>1 set</td>
+                <td>₹300</td>
+            </tr>
+
+            <tr>
+                <td>24</td>
+                <td>Marlin firmware</td>
+                <td>—</td>
+                <td>₹0</td>
+            </tr>
+
+            <tr>
+                <td>25</td>
+                <td>Miscellaneous allowance</td>
+                <td>—</td>
+                <td>₹500</td>
+            </tr>
+
+            <tr class="total-row">
+                <td colspan="3">Estimated Total</td>
+                <td>≈ ₹14,300</td>
             </tr>
 
         </table>
 
+    </div>
+
+    <div class="note">
+        <strong>Note:</strong> Prices may vary considerably depending on the
+        supplier, component quality, availability and location.
     </div>
 
 </div>
