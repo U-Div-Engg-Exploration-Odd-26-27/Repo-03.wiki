@@ -10,7 +10,7 @@ use different materials and mechanisms depending on the intended application.
 </p>
 
 <!-- Question 1 -->
-<h2>1. WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED?</h2>
+<h2>1. WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED?</h1>
 
 <p>
 To gather pertinent information related to the 3D printer project, information
@@ -40,7 +40,7 @@ solutions related to the project.
 
 
 
-<h2>2. WHAT ARE EXISTING SOLUTIONS TO THE PROBLEM?</h2>
+<h2>2. WHAT ARE EXISTING SOLUTIONS TO THE PROBLEM?</h1>
 
 <p>
 Several existing solutions are available for producing three-dimensional
@@ -92,7 +92,7 @@ the proposed
 
 
 
-<h2>3.HAVE YOU SEEN ANY DIY MODELS RELATED TO THE PROJECT?</h2>
+<h2>3.HAVE YOU SEEN ANY DIY MODELS RELATED TO THE PROJECT?</h1>
 
 <p>
 Several DIY and open-source 3D printer projects were studied to understand
