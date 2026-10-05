@@ -1277,3 +1277,251 @@ proposed miniature 3D printer.
 
 </body>
 </html>
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 7 - Observations</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            color: #20252b;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #d9dee3;
+        }
+
+        th {
+            background-color: #20252b;
+            color: white;
+            padding: 16px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        td {
+            padding: 18px;
+            border-top: 1px solid #d9dee3;
+            vertical-align: middle;
+            line-height: 1.6;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f7f9fa;
+        }
+
+        tr:hover td {
+            background-color: #eef2f5;
+        }
+
+        td:first-child {
+            text-align: center;
+            font-weight: bold;
+            width: 8%;
+        }
+
+        .description {
+            width: 55%;
+        }
+
+        .picture {
+            width: 37%;
+            text-align: center;
+        }
+
+        .picture img {
+            width: 100%;
+            max-width: 300px;
+            height: 190px;
+            object-fit: contain;
+            border-radius: 10px;
+            border: 1px solid #d9dee3;
+            background-color: white;
+        }
+
+        .picture-placeholder {
+            width: 100%;
+            max-width: 300px;
+            height: 190px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed #b8c0c8;
+            border-radius: 10px;
+            color: #777;
+            background-color: #fafafa;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            th, td {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>QUESTION 7: MARKET AND LABORATORY OBSERVATIONS</h1>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Sl. No.</th>
+                <th>Description / Observation</th>
+                <th>Picture</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td class="description">
+                    <strong>Availability of 3D Printer Components in Local Market:</strong><br>
+                    Electronic and hardware markets provide components such as stepper motors,
+                    wires, connectors, switches, power supplies and other parts required for
+                    building a 3D printer. This shows that several components can be sourced
+                    locally, which can reduce cost and procurement time.
+                </td>
+
+                <td class="picture">
+                    <!-- Add your picture here -->
+                    <div class="picture-placeholder">
+                        Add Local Market Picture
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td class="description">
+                    <strong>Availability of 3D Printing Services:</strong><br>
+                    Local 3D-printing services provide useful information about practical FDM
+                    printing. Observing these printers gives ideas about printer size, print
+                    quality, filament usage and possible applications of the proposed project.
+                </td>
+
+                <td class="picture">
+                    <!-- Add your picture here -->
+                    <div class="picture-placeholder">
+                        Add 3D Printing Picture
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td class="description">
+                    <strong>Online Availability of Components:</strong><br>
+                    Online markets provide a wide range of components such as NEMA 17 motors,
+                    GT2 belts, pulleys, lead screws, hotends, thermistors and control boards.
+                    Comparing different products online helps in selecting suitable and
+                    economical components for the project.
+                </td>
+
+                <td class="picture">
+                    <!-- Add your picture here -->
+                    <div class="picture-placeholder">
+                        Add Online Market Picture
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td class="description">
+                    <strong>Use of Modular Motion Systems:</strong><br>
+                    Existing FDM printers commonly use belts and pulleys for X and Y movement
+                    and lead screws for Z movement. This provides a useful design idea for
+                    our mini 3D printer because these mechanisms provide controlled and
+                    repeatable motion.
+                </td>
+
+                <td class="picture">
+                    <!-- Add your picture here -->
+                    <div class="picture-placeholder">
+                        Add Motion Mechanism Picture
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td class="description">
+                    <strong>College Laboratory / Maker-Lab Practices:</strong><br>
+                    Observing college laboratories and maker spaces gives useful ideas about
+                    proper wiring, rigid structures, cooling systems, sensors and controlled
+                    movement. These observations can help improve the safety, reliability,
+                    maintenance and ease of assembly of our proposed 3D printer.
+                </td>
+
+                <td class="picture">
+                    <!-- Add your picture here -->
+                    <div class="picture-placeholder">
+                        Add College Lab Picture
+                    </div>
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>
