@@ -128,3 +128,227 @@ proposed miniature 3D printer.
 
 
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question 4 - Components and Sub-components</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        h1 {
+            font-size: 32px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        ol {
+            margin: 0;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>
+        QUESTION 4: WHAT ALL COMPONENTS AND SUB-COMPONENTS DO YOU FEEL ARE NEEDED FOR YOUR PROJECT?
+    </h1>
+
+    <table>
+
+        <tr>
+            <th>SL. NO.</th>
+            <th>MAIN COMPONENT / SUBSYSTEM</th>
+            <th>COMPONENTS / SUB-COMPONENTS</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Frame &amp; Structure</td>
+            <td>
+                Aluminium extrusion/wooden frame, corner brackets,
+                T-nuts, bolts, screws, mounting plates
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>X-Axis Motion</td>
+            <td>
+                NEMA 17 stepper motor, GT2 timing belt,
+                GT2 pulley, X-axis carriage, smooth rods/linear rails,
+                linear bearings
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Y-Axis Motion</td>
+            <td>
+                NEMA 17 stepper motor, GT2 timing belt,
+                GT2 pulley, Y-axis carriage/bed mount,
+                smooth rods/linear rails, linear bearings
+            </td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Z-Axis Motion</td>
+            <td>
+                NEMA 17 stepper motor(s), threaded/lead screw,
+                anti-backlash nut, flexible shaft coupler,
+                smooth guide rods, linear bearings
+            </td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Extruder / Filament Feeding</td>
+            <td>
+                NEMA 17 motor, extruder body, drive/knurled gear,
+                idler gear, spring tensioner, filament inlet
+            </td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Hotend Assembly</td>
+            <td>
+                Heater cartridge, 100K NTC thermistor,
+                heat block, heat break, heatsink, 0.4 mm nozzle
+            </td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Cooling System</td>
+            <td>
+                Hotend cooling fan, heatsink,
+                part-cooling fan, fan duct
+            </td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Print Bed</td>
+            <td>
+                Aluminium/glass build plate, heated-bed heater,
+                PEI/glass surface, bed springs/spacers,
+                levelling knobs/screws
+            </td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>Control Electronics</td>
+            <td>
+                Mainboard/controller, microcontroller,
+                A4988/TMC stepper drivers, LCD/TFT display,
+                rotary encoder/buttons
+            </td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Temperature Sensing</td>
+            <td>
+                Hotend thermistor, heated-bed thermistor
+            </td>
+        </tr>
+
+        <tr>
+            <td>11</td>
+            <td>Position / Safety Sensors</td>
+            <td>
+                X/Y/Z endstop switches or optical endstops,
+                filament-runout sensor
+            </td>
+        </tr>
+
+        <tr>
+            <td>12</td>
+            <td>Power System</td>
+            <td>
+                AC input connector, fuse, switch,
+                DC power supply/SMPS, power terminals
+            </td>
+        </tr>
+
+        <tr>
+            <td>13</td>
+            <td>Motion Transmission</td>
+            <td>
+                GT2 belts, pulleys, lead screws,
+                shaft couplers, bearings
+            </td>
+        </tr>
+
+        <tr>
+            <td>14</td>
+            <td>Filament Guidance</td>
+            <td>
+                PTFE/Bowden tube, filament holder/spool mount
+            </td>
+        </tr>
+
+        <tr>
+            <td>15</td>
+            <td>Wiring &amp; Electrical Accessories</td>
+            <td>
+                Motor wires, heater wires, thermistor wires,
+                fan wires, connectors, cable sleeves/management
+            </td>
+        </tr>
+
+        <tr>
+            <td>16</td>
+            <td>User Interface &amp; Storage</td>
+            <td>
+                LCD/TFT display, control knob/buttons,
+                microSD card/module
+            </td>
+        </tr>
+
+        <tr>
+            <td>17</td>
+            <td>Fasteners &amp; Mounting</td>
+            <td>
+                Nuts, bolts, washers, screws, brackets,
+                motor mounts, bearing holders
+            </td>
+        </tr>
+
+        <tr>
+            <td>18</td>
+            <td>Software / Control</td>
+            <td>
+                Marlin firmware, slicer software,
+                G-code files
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
