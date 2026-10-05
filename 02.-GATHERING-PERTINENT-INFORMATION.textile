@@ -42,7 +42,7 @@
 <img width="710" height="596" alt="image" src="https://github.com/user-attachments/assets/95f8bc59-e5f7-4ba2-8b3a-fbd35cc7464b" />
 
 <ul>
-  <li>High-speed FDM printer</li>
+  <li>High-speed FDM (Fused deposition modeling) printer</li>
   <li>Automatic calibration</li>
   <li>Easy to operate</li>
   <li>Multi-colour printing is possible with AMS Lite</li>
