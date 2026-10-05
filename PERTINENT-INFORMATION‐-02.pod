@@ -10,7 +10,7 @@ use different materials and mechanisms depending on the intended application.
 </p>
 
 <!-- Question 1 -->
-<h2>1. What kind of information sources are to be searched?</h2>
+<h2>1. WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED?</h2>
 
 <p>
 To gather pertinent information related to the 3D printer project, information
@@ -40,7 +40,7 @@ solutions related to the project.
 
 
 
-<h2>2. What are the existing solutions to the problem?</h2>
+<h2>2. WHAT ARE EXISTING SOLUTIONS TO THE PROBLEM?</h2>
 
 <p>
 Several existing solutions are available for producing three-dimensional
@@ -92,7 +92,7 @@ the proposed
 
 
 
-<h2>3. Have you seen any DIY projects related to the problem?</h2>
+<h2>3.HAVE YOU SEEN ANY DIY MODELS RELATED TO THE PROJECT?</h2>
 
 <p>
 Several DIY and open-source 3D printer projects were studied to understand
@@ -131,7 +131,7 @@ proposed miniature 3D printer.
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Question 4 - Components and Sub-components</title>
+    <title> 4 - Components and Sub-components</title>
 
     <style>
         body {
@@ -366,7 +366,7 @@ proposed miniature 3D printer.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Question 5 - Information Collected</title>
+    <title> 5 - Information Collected</title>
 
     <style>
         body {
@@ -927,7 +927,7 @@ proposed miniature 3D printer.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Question 6 - Direct Solutions</title>
+    <title> 6 - Direct Solutions</title>
 
     <style>
         body {
@@ -1289,7 +1289,7 @@ proposed miniature 3D printer.
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Question 7 - Observations</title>
+    <title>7 - Observations</title>
 
     <style>
         body {
@@ -1416,7 +1416,7 @@ proposed miniature 3D printer.
 
 <div class="container">
 
-    <h1>QUESTION 7: MARKET AND LABORATORY OBSERVATIONS</h1>
+    <h1> 7: MARKET AND LABORATORY OBSERVATIONS</h1>
 
     <div class="table-wrapper">
 
@@ -1536,7 +1536,7 @@ proposed miniature 3D printer.
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Question 8 - Cost Estimation</title>
+    <title>8 - Cost Estimation</title>
 
     <style>
         body {
