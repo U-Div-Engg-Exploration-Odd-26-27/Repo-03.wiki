@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bambu Lab A1 - 3D Printer Engineering Design Report</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            background: white;
+            padding: 35px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1f4e79;
+            border-bottom: 3px solid #1f4e79;
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            color: #1f4e79;
+            margin-top: 35px;
+            border-left: 5px solid #1f4e79;
+            padding-left: 10px;
+        }
+
+        h3 {
+            color: #333;
+            margin-top: 25px;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #777;
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #d9eaf7;
+            color: #000;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f7f7f7;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .box {
+            background-color: #eef6fb;
+            border-left: 5px solid #1f4e79;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .working {
+            text-align: center;
+            font-weight: bold;
+            background-color: #f1f1f1;
+            padding: 18px;
+            border: 1px solid #aaa;
+            margin: 20px 0;
+        }
+
+        .sources a {
+            color: #0645ad;
+            text-decoration: none;
+        }
+
+        .sources a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding: 15px;
+            text-align: center;
+            background-color: #1f4e79;
+            color: white;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .container {
+                width: 100%;
+                box-shadow: none;
+                margin: 0;
+            }
+
+            a {
+                color: black;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Bambu Lab A1 FDM 3D Printer</h1>
+
+    <p>
+        <strong>Engineering Design Project Report</strong>
+    </p>
+
+    <div class="box">
+        <strong>Project:</strong> 3D Printer Machine – Bambu Lab A1<br>
+        <strong>Technology:</strong> Fused Deposition Modeling (FDM)<br>
+        <strong>Application:</strong> Rapid prototyping, educational models, functional parts and product development
+    </div>
+
+
+    <!-- SECTION 1 -->
+    <h2>1. Existing Solutions to the Problem</h2>
+
+    <p>
+        The need is to produce 3D objects accurately, quickly, with minimum manual
+        calibration and easy operation.
+    </p>
+
+    <ol>
+        <li>
+            <strong>Bambu Lab A1:</strong>
+            Cartesian/bed-slinger FDM printer with automatic bed levelling,
+            automatic flow calibration, vibration compensation, direct-drive
+            extrusion and Wi-Fi connectivity. It has a 256 × 256 × 256 mm
+            build volume.
+        </li>
+
+        <li>
+            <strong>Bambu Lab A1 Combo + AMS Lite:</strong>
+            Adds automatic multi-colour and multi-material filament switching
+            using up to four filament spools.
+        </li>
+
+        <li>
+            <strong>Bambu Lab A1 Mini:</strong>
+            A smaller version of the A1 designed for compact and beginner
+            applications.
+        </li>
+
+        <li>
+            <strong>Prusa MK4S:</strong>
+            FDM printer with automatic mesh bed levelling, load-cell sensing,
+            direct-drive extruder and removable PEI sheet.
+        </li>
+
+        <li>
+            <strong>Creality K1:</strong>
+            CoreXY FDM printer with automatic levelling and enclosed construction.
+        </li>
+
+        <li>
+            <strong>DIY/Arduino-based 3D Printers:</strong>
+            These use stepper motors, motor drivers, heaters, thermistors and
+            microcontrollers to control X, Y and Z movement and extrusion.
+        </li>
+
+        <li>
+            <strong>RepRap-type 3D Printers:</strong>
+            Open-source machines that allow users to build, modify and repair
+            their own 3D printers.
+        </li>
+    </ol>
+
+
+    <!-- SECTION 2 -->
+    <h2>2. DIY Projects and Information Sources</h2>
+
+    <p>
+        Information can be collected from DIY projects, technical documentation,
+        manufacturer specifications, engineering forums, online reviews and
+        YouTube demonstrations.
+    </p>
+
+    <h3>15+ Webpages / Sources</h3>
+
+    <table>
+        <tr>
+            <th>Sl. No.</th>
+            <th>Source / Website</th>
+            <th>Information Obtained</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Bambu Lab A1 Technical Specifications</td>
+            <td>A1 components, specifications, sensors and electronics</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Bambu Lab Documentation</td>
+            <td>Operation and maintenance</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Tom's Hardware – A1 Review</td>
+            <td>A1 construction, auto levelling, AMS and printing</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>TechRadar – A1 Review</td>
+            <td>Motion system, sensors and calibration</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Tech Advisor – A1 Review</td>
+            <td>Printing performance and calibration</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>PopSci – A1 Review</td>
+            <td>Vibration compensation and automatic calibration</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Clever Creations – A1 Review</td>
+            <td>Calibration process and working</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>LayerWalker – A1 Review</td>
+            <td>A1 design and limitations</td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>3D Printer Nerds – A1 Review</td>
+            <td>Load cell, sensors and motion system</td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Instructables – Introduction to 3D Printing</td>
+            <td>Basic 3D-printing principles and printer types</td>
+        </tr>
+
+        <tr>
+            <td>11</td>
+            <td>Instructables – 3D Printing Basics</td>
+            <td>Basic components and printing process</td>
+        </tr>
+
+        <tr>
+            <td>12</td>
+            <td>Arduino Forum – 3D Printing</td>
+            <td>DIY printer electronics and control</td>
+        </tr>
+
+        <tr>
+            <td>13</td>
+            <td>Arduino Forum – Chocolate 3D Printer</td>
+            <td>Stepper motors, heaters and Arduino control</td>
+        </tr>
+
+        <tr>
+            <td>14</td>
+            <td>YouTube – A1 Setup and Calibration</td>
+            <td>Practical setup and calibration</td>
+        </tr>
+
+        <tr>
+            <td>15</td>
+            <td>YouTube – A1 Review</td>
+            <td>Practical operation and performance</td>
+        </tr>
+
+        <tr>
+            <td>16</td>
+            <td>Prusa MK4S Official Page</td>
+            <td>Alternative solution and components</td>
+        </tr>
+
+        <tr>
+            <td>17</td>
+            <td>GitHub – BambuLab A1</td>
+            <td>A1 technical information and projects</td>
+        </tr>
+
+        <tr>
+            <td>18</td>
+            <td>Bambu Studio GitHub</td>
+            <td>A1 machine profiles and printing parameters</td>
+        </tr>
+    </table>
+
+
+    <!-- SECTION 3 -->
+    <h2>3. Components and Sub-components</h2>
+
+    <p>
+        The Bambu Lab A1 contains both electronic and mechanical components.
+        These components work together to move the print head, control temperature,
+        feed filament and produce the final 3D object.
+    </p>
+
+
+    <h3>Table 1 – Information Collected by Various Sources</h3>
+
+    <table>
+        <tr>
+            <th>Sl. No.</th>
+            <th>Components / Parts Used</th>
+            <th>Type</th>
+            <th>Mechanism / Working Principle Identified</th>
+            <th>Source</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Stepper Motors</td>
+            <td>Electronics</td>
+            <td>Convert electrical pulses into precise rotational movement for X, Y and Z axes.</td>
+            <td>Bambu Lab / A1 Reviews</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Stepper Motor Drivers</td>
+            <td>Electronics</td>
+            <td>Control motor direction and number of steps.</td>
+            <td>Bambu Lab Technical Information</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Main Control Board</td>
+            <td>Electronics</td>
+            <td>Processes G-code and controls motors, heaters, fans and sensors.</td>
+            <td>Bambu Lab A1 Specifications</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Load-cell / Pressure Sensing System</td>
+            <td>Electronics</td>
+            <td>Detects contact/force at the nozzle for automatic bed calibration.</td>
+            <td>A1 Reviews</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Thermistors / Temperature Sensors</td>
+            <td>Electronics</td>
+            <td>Measure hot-end and bed temperature and provide feedback to the controller.</td>
+            <td>A1 Technical Information</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Heating Element</td>
+            <td>Electronics</td>
+            <td>Converts electrical energy into heat to melt filament.</td>
+            <td>FDM Principle</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Part-Cooling Fan</td>
+            <td>Electronics</td>
+            <td>Cools deposited material so each layer solidifies correctly.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Hot-End Fan</td>
+            <td>Electronics</td>
+            <td>Prevents excessive heat from reaching the cold section of the extruder.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>Filament Run-Out Sensor</td>
+            <td>Electronics</td>
+            <td>Detects absence of filament and can pause the printing process.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Touchscreen</td>
+            <td>Electronics</td>
+            <td>Provides user interface for printer control and settings.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>11</td>
+            <td>Wi-Fi Module</td>
+            <td>Electronics</td>
+            <td>Allows communication between printer, computer and mobile application.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>12</td>
+            <td>Camera</td>
+            <td>Electronics</td>
+            <td>Monitors printing and supports time-lapse recording.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>13</td>
+            <td>Aluminium / Steel Frame</td>
+            <td>Mechanical</td>
+            <td>Provides structural support and rigidity.</td>
+            <td>A1 Specifications</td>
+        </tr>
+
+        <tr>
+            <td>14</td>
+            <td>X-Axis Rail</td>
+            <td>Mechanical</td>
+            <td>Guides the print head horizontally.</td>
+            <td>A1 Construction</td>
+        </tr>
+
+        <tr>
+            <td>15</td>
+            <td>Y-Axis Linear Motion System</td>
+            <td>Mechanical</td>
+            <td>Moves the heated print bed forward and backward.</td>
+            <td>A1 Bed-Slinger Mechanism</td>
+        </tr>
+
+        <tr>
+            <td>16</td>
+            <td>Z-Axis Mechanism</td>
+            <td>Mechanical</td>
+            <td>Moves the gantry/toolhead vertically.</td>
+            <td>A1 Construction</td>
+        </tr>
+
+        <tr>
+            <td>17</td>
+            <td>Linear Bearings / Rails</td>
+            <td>Mechanical</td>
+            <td>Reduce friction and guide moving components accurately.</td>
+            <td>A1 Reviews</td>
+        </tr>
+
+        <tr>
+            <td>18</td>
+            <td>Direct-Drive Extruder</td>
+            <td>Mechanical</td>
+            <td>Feeds filament directly into the hot end using geared drive.</td>
+            <td>A1 Specifications</td>
+        </tr>
+
+        <tr>
+            <td>19</td>
+            <td>Hardened-Steel Extruder Gears</td>
+            <td>Mechanical</td>
+            <td>Grip and push filament toward the hot end.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>20</td>
+            <td>Hot End</td>
+            <td>Mechanical</td>
+            <td>Heats and melts thermoplastic filament.</td>
+            <td>A1 Specifications</td>
+        </tr>
+
+        <tr>
+            <td>21</td>
+            <td>Nozzle</td>
+            <td>Mechanical</td>
+            <td>Deposits molten plastic through a small opening to form layers.</td>
+            <td>FDM Principle</td>
+        </tr>
+
+        <tr>
+            <td>22</td>
+            <td>Heated PEI Build Plate</td>
+            <td>Mechanical</td>
+            <td>Supports the model and improves first-layer adhesion.</td>
+            <td>Bambu Lab Specifications</td>
+        </tr>
+
+        <tr>
+            <td>23</td>
+            <td>Timing Belts</td>
+            <td>Mechanical</td>
+            <td>Transfer motor rotation into accurate linear movement.</td>
+            <td>A1 Motion System</td>
+        </tr>
+
+        <tr>
+            <td>24</td>
+            <td>Lead Screw / Z-Axis Drive</td>
+            <td>Mechanical</td>
+            <td>Converts motor rotation into vertical movement.</td>
+            <td>3D Printer Mechanism</td>
+        </tr>
+
+        <tr>
+            <td>25</td>
+            <td>Filament Spool Holder</td>
+            <td>Mechanical</td>
+            <td>Holds and rotates the filament spool during printing.</td>
+            <td>A1 Construction</td>
+        </tr>
+
+        <tr>
+            <td>26</td>
+            <td>AMS Lite (Combo)</td>
+            <td>Mechanical + Electronics</td>
+            <td>Automatically selects and feeds different filament spools.</td>
+            <td>A1 Combo</td>
+        </tr>
+
+        <tr>
+            <td>27</td>
+            <td>Filament Cutter</td>
+            <td>Mechanical</td>
+            <td>Cuts filament during filament-change operations.</td>
+            <td>A1 Specifications</td>
+        </tr>
+
+        <tr>
+            <td>28</td>
+            <td>Filament Wiper</td>
+            <td>Mechanical</td>
+            <td>Removes unwanted material from the nozzle.</td>
+            <td>A1 Construction</td>
+        </tr>
+    </table>
+
+
+    <!-- SECTION 4 -->
+    <h2>4. Working Principle of Bambu Lab A1</h2>
+
+    <p>
+        The Bambu Lab A1 uses <strong>Fused Deposition Modeling (FDM)</strong>.
+        In this process, thermoplastic filament is heated until it melts and is
+        deposited through a nozzle layer by layer to form a three-dimensional object.
+    </p>
+
+    <div class="working">
+        3D CAD Model → Slicer → G-code → Controller → Stepper Motors + Heater
+        → Filament Melted → Nozzle Deposits Material → Layer-by-Layer Object
+    </div>
+
+    <h3>Working Sequence</h3>
+
+    <ol>
+        <li>A 3D model is created using CAD software.</li>
+        <li>The model is converted into G-code using slicing software.</li>
+        <li>The controller reads the G-code.</li>
+        <li>Stepper motors move the print head and print bed.</li>
+        <li>The extruder pushes 1.75 mm filament into the hot end.</li>
+        <li>The hot end melts the filament.</li>
+        <li>The nozzle deposits molten material layer by layer.</li>
+        <li>The cooling fan solidifies the deposited material.</li>
+        <li>The Z-axis moves progressively to create successive layers.</li>
+        <li>Automatic calibration helps maintain correct bed level, flow and vibration compensation.</li>
+    </ol>
+
+    <div class="box">
+        <strong>Important specifications:</strong><br>
+        Build Volume: 256 × 256 × 256 mm<br>
+        Maximum Hot-End Temperature: 300°C<br>
+        Maximum Toolhead Speed: 500 mm/s<br>
+        Printing Technology: FDM
+    </div>
+
+
+    <!-- SECTION 5 -->
+    <h2>5. Direct Solutions Available for the Need Statement</h2>
+
+    <table>
+        <tr>
+            <th>Solution</th>
+            <th>Description</th>
+            <th>Advantages</th>
+            <th>Limitations</th>
+        </tr>
+
+        <tr>
+            <td><strong>Bambu Lab A1</strong></td>
+            <td>Open-frame Cartesian FDM printer with automatic calibration.</td>
+            <td>Easy operation, good speed and accurate printing.</td>
+            <td>Not ideal for high-temperature materials.</td>
+        </tr>
+
+        <tr>
+            <td><strong>Bambu Lab A1 Combo</strong></td>
+            <td>A1 with AMS Lite.</td>
+            <td>Up to four-colour / multi-material printing.</td>
+            <td>More purge waste and larger footprint.</td>
+        </tr>
+
+        <tr>
+            <td><strong>Bambu Lab A1 Mini</strong></td>
+            <td>Compact A1-type printer.</td>
+            <td>Smaller and suitable for beginners.</td>
+            <td>Smaller build volume.</td>
+        </tr>
+
+        <tr>
+            <td><strong>Prusa MK4S</strong></td>
+            <td>Open-frame FDM printer with load-cell and automatic levelling.</td>
+            <td>Reliable, repairable and broad material capability.</td>
+            <td>Smaller build volume than A1.</td>
+        </tr>
+
+        <tr>
+            <td><strong>Creality K1</strong></td>
+            <td>Enclosed CoreXY FDM printer.</td>
+            <td>Fast motion system and enclosure.</td>
+            <td>Different operating mechanism.</td>
+        </tr>
+
+        <tr>
+            <td><strong>DIY / RepRap Printer</strong></td>
+            <td>User-built printer using motors, heaters and controller.</td>
+            <td>Low-cost, customizable and educational.</td>
+            <td>Requires considerable assembly and calibration.</td>
+        </tr>
+    </table>
+
+
+    <!-- SECTION 6 -->
+    <h2>6. Local Market, Online Market and College Laboratory Observations</h2>
+
+    <h3>Local / Online Market Observations</h3>
+
+    <ul>
+        <li>FDM 3D printers are available in different sizes and price ranges.</li>
+        <li>PLA, PETG and TPU filaments are commonly available.</li>
+        <li>Replacement nozzles, PEI sheets, belts and other maintenance parts are available online.</li>
+        <li>Printers with automatic bed levelling reduce manual adjustment.</li>
+        <li>Multi-colour systems such as AMS Lite provide easier colour changing.</li>
+        <li>Open-frame printers are easier to access and maintain.</li>
+        <li>Enclosed printers are more suitable for temperature-sensitive materials.</li>
+    </ul>
+
+
+    <h3>College Laboratory Observations</h3>
+
+    <ul>
+        <li>Printer frame and gantry provide rigidity.</l
