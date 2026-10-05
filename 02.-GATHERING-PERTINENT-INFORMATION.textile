@@ -201,7 +201,7 @@
     <td>Stores and supplies filament</td>
   </tr>
 </table>
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
