@@ -1187,7 +1187,9 @@ proposed miniature 3D printer.
 
                 <td class="image-cell">
 
-                    <!-- ADD YOUR PRUSA MK4S IMAGE HERE -->
+           
+<img width="525" height="583" alt="PrusaMK4S" src="https://github.com/user-attachments/assets/b92c4516-401d-42a7-b85d-d57be6d909b3" />
+
 
                     <img
                         src="PrusaMK4S.jpg"
