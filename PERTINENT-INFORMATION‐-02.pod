@@ -1099,8 +1099,6 @@ proposed miniature 3D printer.
                 <td class="image-cell">
 
            <img width="225" height="225" alt="QIDIQ2COMBO" src="https://github.com/user-attachments/assets/481c468e-f328-4576-a71b-bedc8f3cc2f1" />
-<!-- Introduction -->
-<h2>Introduction</h2>
 
                     <img
                         src="QIDOQ2COMBO.jpg"
