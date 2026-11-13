@@ -1,6 +1,5 @@
 # 3D printer electronics: Bill of materials
 
-`ESP32 + 2 drivers from college` · `12V` · `5 × NEMA 17` · `E3D V6 clone`
 
 ## 1. Motion and Extrusion Components
 
