@@ -1,61 +1,31 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>3D Printer Electronics BOM</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
-<style>
-:root {
-  --bg: #f4f5f7;
-  --card: #ffffff;
-  --ink: #15202b;
-  --muted: #5d6b7a;
-  --line: #d9dee5;
-  --head: #e8ecf1;
-  --copper: #a8541c;
-  --hl: #fbeadb;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-num: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0f1419; --card: #161d25; --ink: #e8edf2; --muted: #93a1b0;
-    --line: #2a3541; --head: #1d2733; --copper: #e39a5f; --hl: #2a2119;
-    color-scheme: dark;
-  }
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: var(--font-body);
-  font-size: 15px;
-  line-height: 1.55;
-  padding: 32px 16px 48px;
-}
-main { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
-header { display: flex; flex-direction: column; gap: 10px; }
-h1 { font-size: clamp(1.6rem, 4.2vw, 2.1rem); line-height: 1.15; margin: 0; letter-spacing: -0.015em; text-wrap: balance; }
-h2 { font-size: 1.1rem; margin: 0; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; }
-.chips li {
-  background: var(--card); border: 1px solid var(--line); border-radius: 999px;
-  padding: 3px 12px; font-size: 0.84rem; color: var(--muted); white-space: nowrap;
-}
-section { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
-table { border-collapse: collapse; width: 100%; min-width: 760px; table-layout: fixed; }
-th, td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
-thead th { background: var(--head); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); vertical-align: bottom; }
-tbody tr:last-child td { border-bottom: 0; }
-td.n { color: var(--muted); font-family: var(--font-num); }
-td.part { font-weight: 600; }
-td.qty, th.qty { text-align: center; white-space: nowrap; }
-td.qty { font-family: var(--font-num); }
-td.qty small { display: block; font-family: var(--font-body); font-weight: 400; color: var(--muted); font-size: 0.76rem; }
-td.notes { color: var(--muted); }
-td.num, th.num { text-align: right; white-space: nowrap; font-family: var(--font-num); font-variant-numeric: tabular-nums; }
-thead th.num { font-family: var(--font-body); }
-tr.hl td { background:
+# 3D printer electronics: Bill of materials
+
+`ESP32 + 2 drivers from college` · `12V` · `5 × NEMA 17` · `E3D V6 clone`
+
+## 1. Motion and Extrusion Components
+
+| # | Part | Qty | Notes | Unit price | Line total |
+|---|------|:---:|-------|-----------:|-----------:|
+| 1 | NEMA 17 stepper motor (1.5–1.7A, 42mm) | 5 | X, Y, Extruder, and two Z motors (dual Z axis) | ₹700 | ₹3,500 |
+| 2 | A4988 stepper driver with heatsink | 3 (+1 spare) | The college kit supplies 2 motor driver modules, so you only buy 3 more for 5 motors | ₹120 | ₹480 |
+| 3 | Mechanical endstop switch (with cable) | 3 | X, Y, Z homing | ₹40 | ₹120 |
+| | **Subtotal** | | | | **₹4,100** |
+
+## 2. Temperature Components
+
+| # | Part | Qty | Notes | Unit price | Line total |
+|---|------|:---:|-------|-----------:|-----------:|
+| 4 | E3D V6 clone hotend kit (12V, 40W heater cartridge) | 1 | Check that it includes heater, thermistor, heatsink, 0.4mm nozzle, and fan | ₹1,100 | ₹1,100 |
+| 5 | Heated bed, 12V (MK2B or MK3 aluminum, 220×220mm) | 1 | Draws about 10A | ₹900 | ₹900 |
+| 6 | Thermistor, 100K NTC 3950 | 2 (+1 spare) | One for the hotend, one for the bed | ₹70 | ₹210 |
+| 7 | IRLZ44N MOSFET | 1 | Hotend switch (about 3.3A is fine) | ₹40 | ₹40 |
+| | **Subtotal** | | | | **₹2,250** |
+
+## 3. Materials
+
+| # | Part | Qty | Notes | Unit price | Line total |
+|---|------|:---:|-------|-----------:|-----------:|
+| 8 | PLA filament (1.75mm) | 1 | 1 kg spool for test prints | ₹700 | ₹700 |
+| | **Subtotal** | | | | **₹700** |
+
+### Estimated total (items 1–8, including spares): **₹7,050**
