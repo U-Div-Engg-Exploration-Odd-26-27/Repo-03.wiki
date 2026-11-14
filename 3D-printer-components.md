@@ -58,12 +58,7 @@ Roll No.: 2112
 
 *Front clamping mechanism with screw arrangement.*
 
-<img
-  src="https://github.com/user-attachments/assets/e72cf9e0-f1c7-4805-8760-b1fc21aff2bb"
-  alt="Front Clamp with Screw"
-  width="593"
-  style="max-width:100%; height:auto; display:block;"
->
+<img width="547" height="389" alt="image" src="https://github.com/user-attachments/assets/7e263a8c-8f9c-4068-b1f1-1d28cf0913bd" />
 
 ### 07 | ASSEMBLY
 
