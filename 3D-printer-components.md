@@ -26,6 +26,6 @@
 
 <img src="https://github.com/user-attachments/assets/e72cf9e0-f1c7-4805-8760-b1fc21aff2bb" width="593"/>
 
-### 7. Complete Assembly
+### 7. Assembly
 
 <img src="https://github.com/user-attachments/assets/14e4b13d-9e05-4f2c-968f-417ce575575d" width="795"/>
