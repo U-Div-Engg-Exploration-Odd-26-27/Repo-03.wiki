@@ -1,6 +1,6 @@
 # 3D PRINTER COMPONENTS
 
-## I. Components Designed and Assembled by Rajath (Roll No. 2112)
+## I. Components Designed and Assembled by RAJATH (Roll No. 2112)
 
 ### 1. Stepper Motor
 
