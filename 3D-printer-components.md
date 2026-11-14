@@ -87,7 +87,7 @@ Roll No.: 2112
 **Image:**
 
 <!-- 
-<img width="1116" height="767" alt="Screenshot 2026-11-14 223908" src="https://github.com/user-attachments/assets/34cd27e1-a67c-4545-a84c-c0d9affca7a3" />
+![alt](url)
 -->
 
 **Dimensions:**
@@ -259,5 +259,5 @@ Roll No.: 2112
 
 ---
 
-# END OF COMPONENT DETAILS
+
 
