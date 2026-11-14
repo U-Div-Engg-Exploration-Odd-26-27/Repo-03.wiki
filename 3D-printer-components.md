@@ -26,7 +26,7 @@ Roll No.: 2112
 
 *Component designed to hold and support the motor shaft.*
 
-\<img src="[https://github.com/user-attachments/assets/afcc9a6e-b020-4632-a407-ffd99b2bfec6](https://github.com/user-attachments/assets/afcc9a6e-b020-4632-a407-ffd99b2bfec6)" width="251"/>
+<img src="https://github.com/user-attachments/assets/afcc9a6e-b020-4632-a407-ffd99b2bfec6" width="251" alt="Motor Shaft Holder">
 
 ---
 
@@ -34,7 +34,7 @@ Roll No.: 2112
 
 *Structure designed to support the 3D printer's print bed.*
 
-\<img src="[https://github.com/user-attachments/assets/bc1f83fc-3c4c-4582-b4be-09d970dfce13](https://github.com/user-attachments/assets/bc1f83fc-3c4c-4582-b4be-09d970dfce13)" width="445"/>
+<img src="https://github.com/user-attachments/assets/bc1f83fc-3c4c-4582-b4be-09d970dfce13" width="445" alt="Print Bed Holder">
 
 ---
 
@@ -42,7 +42,8 @@ Roll No.: 2112
 
 *Assembly showing the integration of the stepper motor with the clamp.*
 
-\<img src="[https://github.com/user-attachments/assets/b8a4731a-b369-49fc-9c65-8ac7399d788d](https://github.com/user-attachments/assets/b8a4731a-b369-49fc-9c65-8ac7399d788d)" width="590"/>
+<img src="https://github.com/user-attachments/assets/b8a4731a-b369-49fc-9c65-8ac7399d788d" width="590" alt="Stepper Motor and Clamp Assembly">
+
 
 ---
 
@@ -50,20 +51,19 @@ Roll No.: 2112
 
 *Rear clamping component designed for structural support.*
 
-\<img src="[https://github.com/user-attachments/assets/a5791f7c-e841-46e3-9cec-b70105dde09a](https://github.com/user-attachments/assets/a5791f7c-e841-46e3-9cec-b70105dde09a)" width="587"/>
-
+<img src="https://github.com/user-attachments/assets/a5791f7c-e841-46e3-9cec-b70105dde09a" width="587" alt="Back Clamp">
 ---
 
 ### 06 | FRONT CLAMP WITH SCREW
 
 *Front clamping mechanism with screw arrangement.*
 
-\<img src="[https://github.com/user-attachments/assets/e72cf9e0-f1c7-4805-8760-b1fc21aff2bb](https://github.com/user-attachments/assets/e72cf9e0-f1c7-4805-8760-b1fc21aff2bb)" width="593"/>
+<img src="https://github.com/user-attachments/assets/e72cf9e0-f1c7-4805-8760-1bfc21aff2bb" width="593" alt="Front Clamp with Screw">
 
 ### 07 | ASSEMBLY
 
 *Final assembled design incorporating the developed components.*
 
-\<img src="[https://github.com/user-attachments/assets/14e4b13d-9e05-4f2c-968f-417ce575575d](https://github.com/user-attachments/assets/14e4b13d-9e05-4f2c-968f-417ce575575d)" width="795"/>
+<img src="https://github.com/user-attachments/assets/14e4b13d-9e05-4f2c-968f-417ce575575d" width="795" alt="Complete Assembly">
 
 *Designed and assembled by Rajath | Roll No. 2112*
