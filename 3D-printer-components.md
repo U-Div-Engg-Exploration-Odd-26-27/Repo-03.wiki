@@ -17,7 +17,8 @@ Roll No.: 2112
 
 *Motor used to provide precise rotational movement.*
 
-\<img src="[https://github.com/user-attachments/assets/d9ace792-d09f-4ca2-8967-3da00124eee9](https://github.com/user-attachments/assets/d9ace792-d09f-4ca2-8967-3da00124eee9)" width="467"/>
+<img src="https://github.com/user-attachments/assets/d9ace792-d09f-4ca2-8967-3da00124eee9" width="467" alt="Stepper Motor">
+
 
 ---
 
