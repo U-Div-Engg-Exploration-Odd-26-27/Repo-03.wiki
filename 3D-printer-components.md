@@ -81,9 +81,7 @@
 
 **Image:**
 
-<!-- 
 ![alt](url)
--->
 
 **Dimensions:**
 
@@ -99,9 +97,7 @@
 
 **Image:**
 
-<!-- 
 <img width="1037" height="552" alt="Screenshot 2026-11-14 223930" src="https://github.com/user-attachments/assets/484ba8b9-ff72-4258-8980-55c4096c58a0" />
- -->
 
 **Dimensions:**
 
@@ -117,9 +113,7 @@
 
 **Image:**
 
-<!-- 
 <img width="796" height="662" alt="Screenshot 2026-11-14 223952" src="https://github.com/user-attachments/assets/ed9bde8a-a52b-4cfd-8da6-45400cb54b96" />
- -->
 
 **Dimensions:**
 
@@ -135,9 +129,7 @@
 
 **Image:**
 
-<!-- 
 <img width="577" height="417" alt="Screenshot 2026-11-14 224038" src="https://github.com/user-attachments/assets/8f96071e-b295-4790-805a-dc7b1682d8d1" />
--->
 
 **Dimensions:**
 
@@ -153,9 +145,7 @@
 
 **Image:**
 
-<!-- 
 <img width="1040" height="657" alt="Screenshot 2026-11-14 224114" src="https://github.com/user-attachments/assets/8342fe75-0219-4b0d-a869-25eb26a2752d" />
--->
 
 **Dimensions:**
 
@@ -170,9 +160,7 @@
 
 **Image:**
 
-<!-- 
 <img width="511" height="287" alt="Screenshot 2026-11-14 224134" src="https://github.com/user-attachments/assets/c6580412-ef04-4535-bc88-445cb687597b" />
- -->
 
 **Dimensions:**
 
@@ -188,9 +176,7 @@
 
 **Image:**
 
-<!-- 
 <img width="436" height="258" alt="Screenshot 2026-11-14 224251" src="https://github.com/user-attachments/assets/00d490fe-1a7d-458e-93fc-742153c1a5fc" />
- -->
 
 **Dimensions:**
 
@@ -206,9 +192,7 @@
 
 **Image:**
 
-<!-- 
 <img width="331" height="292" alt="Screenshot 2026-11-14 224300" src="https://github.com/user-attachments/assets/f49c45da-c011-492a-b7d9-2eae6dc9b1be" />
- -->
 
 **Dimensions:**
 
@@ -223,10 +207,8 @@
 **Use:** Helps adjust or support the vertical position of the printing bed, depending on the bed adjustment mechanism used.
 
 **Image:**
-
-<!-- 
+ 
 <img width="247" height="158" alt="Screenshot 2026-11-14 224346" src="https://github.com/user-attachments/assets/33cd890f-4ef6-4326-ab2f-a6f77080c6cb" />
- -->
 
 **Dimensions:**
 
@@ -241,10 +223,9 @@
 **Use:** Supports the printing bed and provides a stable mounting structure, helping maintain proper bed alignment during printing.
 
 **Image:**
-
-<!-- 
+ 
 <img width="280" height="208" alt="Screenshot 2026-11-14 224325" src="https://github.com/user-attachments/assets/47d79734-13e3-47cc-a9f3-256b48bee2bf" />
--->
+
 
 **Dimensions:**
 
@@ -306,14 +287,11 @@
 
 ## 01.| Extruder Holder
 *A provision for the model to hold extruder and the hot end*
-
-
-
 ## Filament Holder
+
 1. U-Bracket:
  A structure support component designed to hold and secure the 3d printer assembly using mounting holes for stable and rigid fitting 
 <img width="1157" height="1360" alt="image" src="https://github.com/user-attachments/assets/6704e0a9-8524-4b80-872c-162ff89b003c" />
-
 
 2. Filament spool:
 a storage component used to hold and supply PLA filament smoothly to the 3D printer's extruder during the printing process
