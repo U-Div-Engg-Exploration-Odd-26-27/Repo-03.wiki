@@ -20,7 +20,6 @@ Roll No.: 2112
 
 <img src="https://github.com/user-attachments/assets/d9ace792-d09f-4ca2-8967-3da00124eee9" width="467" alt="Stepper Motor">
 
-
 ---
 
 ### 02 | MOTOR SHAFT HOLDER
@@ -258,8 +257,61 @@ Roll No.: 2112
 - Height:
 
 ---
+
 ## Name : Preetam M Bujappanavar
+
 ## Roll no. : 2169
+
+---
+
+## I. COMPONENT DESIGN AND ASSEMBLY
+
+### 01 | EXTRUDER HOLDER
+
+<img width="410" height="248" alt="Screenshot 2026-11-15 224327" src="https://github.com/user-attachments/assets/7fa3d783-1ac6-43db-b857-db0ca4e3d9cf" />
+
+
+---
+
+### 02 | FAN
+
+<img width="256" height="225" alt="Screenshot 2026-11-15 225427" src="https://github.com/user-attachments/assets/af948acf-6c27-4e7f-ab22-5b2179828f16" />
+
+---
+
+### 03 | SLIDER
+
+<img width="287" height="299" alt="Screenshot 2026-11-15 225612" src="https://github.com/user-attachments/assets/8c189541-4158-4d3f-8776-0e6b6da09c23" />
+
+---
+
+### 04 | SLIDER WITH MOTOR
+
+<img width="260" height="205" alt="Screenshot 2026-11-15 225852" src="https://github.com/user-attachments/assets/a9246c08-5232-439b-b506-f41848d09447" />
+
+---
+
+### 05 | BEARINGS
+
+<img width="208" height="149" alt="Screenshot 2026-11-15 225350" src="https://github.com/user-attachments/assets/d888f403-26f4-413d-88b0-783e9fe851d8" />
+
+---
+
+### 06 | CONVYOR BELT FOR EXTRUDER
+
+<img width="320" height="131" alt="Screenshot 2026-11-15 230143" src="https://github.com/user-attachments/assets/aa1c92c1-29e5-45a3-8782-ffe8476107cf" />
+
+---
+### 07 | ASSEMBLY OF EXTRUDER HOLDER
+
+<img width="359" height="175" alt="Screenshot 2026-11-15 231246" src="https://github.com/user-attachments/assets/9989027a-1de2-4fe1-ae69-de63da382de4" />
+
+---
+
+## 01.| Extruder Holder
+*A provision for the model to hold extruder and the hot end*
+
+
 
 ## Filament Holder
 1. U-Bracket:
