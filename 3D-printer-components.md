@@ -258,7 +258,25 @@ Roll No.: 2112
 - Height:
 
 ---
-## Name : Preetam M Bujappanavar
-## Roll no. : 2169
+##Name : Preetam M Bujappanavar
+##Roll no. : 2169
+
+## Filament Holder
+1. U-Bracket:
+ A structure support component designed to hold and secure the 3d printer assembly using mounting holes for stable and rigid fitting 
+<img width="1157" height="1360" alt="image" src="https://github.com/user-attachments/assets/6704e0a9-8524-4b80-872c-162ff89b003c" />
 
 
+2. Filament spool:
+a storage component used to hold and supply PLA filament smoothly to the 3D printer's extruder during the printing process
+<img width="310" height="257" alt="image" src="https://github.com/user-attachments/assets/d4d4cb96-9631-439c-b178-85c0acc0bb67" />
+
+3.circular mounting plate with shaft                                                                                                                     A circular plate with a central cylindrical shaft, designed to provide support and mounting for rotating or mechanical components in the 3D printer assembly.
+<img width="332" height="347" alt="image" src="https://github.com/user-attachments/assets/94af9861-739b-40ad-9056-ec5b1346d7db" />
+
+4.3D Printer Filament Spool Holder :
+ A U-shaped support frame with a rotating shaft that holds the filament spool and allows smooth rotation during 3D printing.
+<img width="592" height="641" alt="image" src="https://github.com/user-attachments/assets/459311d9-4a6f-4e6a-8333-244fe6a391a2" />
+
+##Name =Basavaraj s gutti
+Roll no=2143
