@@ -295,10 +295,18 @@ Roll no=2143
 
 ### 1.    TOP  HOLDER
 
-#A mechanical support components used to hold and secure the upper frame of the 3d printer machine.it provides stability and helps keep the vertical rods firmly in position.
+*A mechanical support components used to hold and secure the upper frame of the 3d printer machine.it provides stability and helps keep the vertical rods firmly in position.
 
 
 <img width="375" height="402" alt="Screenshot 2026-11-16 155444" src="https://github.com/user-attachments/assets/75de271c-c142-4ac2-8a8d-c56e25aef01e" />
 
 ---
 
+### 2.  MOUNTING BLOCK
+
+*A Compact mounting block used to hold and support components with a slot for easy fitting.
+
+
+<img width="703" height="525" alt="Screenshot 2026-11-16 205829" src="https://github.com/user-attachments/assets/d524c6d7-4165-4af3-924e-4e8b366fd58c" />
+
+---
