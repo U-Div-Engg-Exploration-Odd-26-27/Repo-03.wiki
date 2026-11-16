@@ -285,9 +285,20 @@ a storage component used to hold and supply PLA filament smoothly to the 3D prin
 ##Name =Basavaraj s gutti
 Roll no=2143
 
+---
+## MANJULA 
+---
+## Roll No.:2105
+---
+
+## I. Components designs and assembly
+
+### 1.    TOP  HOLDER
+
+#A mechanical support components used to hold and secure the upper frame of the 3d printer machine.it provides stability and helps keep the vertical rods firmly in position.
 
 
-<img width="721" height="588" alt="Screenshot 2026-11-16 083531" src="https://github.com/user-attachments/assets/23144c54-908b-4957-8ddd-c66fc4527ad3" />
+<img width="375" height="402" alt="Screenshot 2026-11-16 155444" src="https://github.com/user-attachments/assets/75de271c-c142-4ac2-8a8d-c56e25aef01e" />
 
+---
 
-##manjula
