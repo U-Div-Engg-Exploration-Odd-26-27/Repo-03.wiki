@@ -290,6 +290,4 @@ Roll no=2143
 <img width="721" height="588" alt="Screenshot 2026-11-16 083531" src="https://github.com/user-attachments/assets/23144c54-908b-4957-8ddd-c66fc4527ad3" />
 
 
-done by manjula 
-
-roll 2105
+##manjula
