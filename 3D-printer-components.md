@@ -310,3 +310,20 @@ Roll no=2143
 <img width="703" height="525" alt="Screenshot 2026-11-16 205829" src="https://github.com/user-attachments/assets/d524c6d7-4165-4af3-924e-4e8b366fd58c" />
 
 ---
+
+### 3.BEARING
+
+*  It is supports the rotating shaft and reduces friction. It ensures smooth rotation of extruder belt.
+
+<img width="312" height="230" alt="Screenshot 2026-11-16 210706" src="https://github.com/user-attachments/assets/164c042a-faab-4fae-807c-53bca6aada68" />
+
+---
+
+### 4.ASSEMBLY OF BEARINGS AND MOUNTING BLOCK.
+
+*  It supports and the rotating shaft securely. Together,ensure smooth movement and also provide stability during the printing process.
+
+<img width="865" height="578" alt="image" src="https://github.com/user-attachments/assets/d4f00a46-4684-4f8a-b48a-073bc93b723e" />
+
+---
+ 
