@@ -326,4 +326,23 @@ Roll no=2143
 <img width="865" height="578" alt="image" src="https://github.com/user-attachments/assets/d4f00a46-4684-4f8a-b48a-073bc93b723e" />
 
 ---
+
+###5. SLIDER OF LEFT SIDE
+
+* It is used to support the extruder assembly and guide rods.It helps maintain proper alignment and smooth movement.
+
+<img width="847" height="455" alt="Screenshot 2026-11-16 215239" src="https://github.com/user-attachments/assets/6357a127-5d12-49be-92fb-691c5729ed03" />
+
+---
+
+###6. ASSEMBLY OF STEPPER MOTOR AND SLIDER OF LEFT SIDE.
+
+* The stepper motor receives electrical signals from the controller and rotates the threaded rod which moves the slider up and down.
+
+<img width="617" height="487" alt="Screenshot 2026-11-16 221307" src="https://github.com/user-attachments/assets/4d718250-92ac-4333-ace4-b55b5f137e7b" />
+
+***
+
+
+
  
