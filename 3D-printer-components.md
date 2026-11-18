@@ -81,11 +81,6 @@
 
 ![alt](url)
 
-**Dimensions:**
-
-- Length:
-- Width:
-- Height:
 
 ---
 
@@ -95,11 +90,6 @@
 
 <img width="1037" height="552" alt="Screenshot 2026-11-14 223930" src="https://github.com/user-attachments/assets/484ba8b9-ff72-4258-8980-55c4096c58a0" />
 
-**Dimensions:**
-
-- Length:
-- Width:
-- Height:
 
 ---
 
@@ -109,12 +99,6 @@
 
 <img width="796" height="662" alt="Screenshot 2026-11-14 223952" src="https://github.com/user-attachments/assets/ed9bde8a-a52b-4cfd-8da6-45400cb54b96" />
 
-**Dimensions:**
-
-- Length:
-- Width:
-- Height:
-
 ---
 
 ## 4. Shaft Holder for Motor
@@ -123,11 +107,6 @@
 
 <img width="577" height="417" alt="Screenshot 2026-11-14 224038" src="https://github.com/user-attachments/assets/8f96071e-b295-4790-805a-dc7b1682d8d1" />
 
-**Dimensions:**
-
-- Length:
-- Width:
-- Height:
 
 ---
 
@@ -137,10 +116,6 @@
 
 <img width="1040" height="657" alt="Screenshot 2026-11-14 224114" src="https://github.com/user-attachments/assets/8342fe75-0219-4b0d-a869-25eb26a2752d" />
 
-**Dimensions:**
-
-- Length:
-- Diameter:
 
 ---
 
@@ -150,23 +125,12 @@
 
 <img width="511" height="287" alt="Screenshot 2026-11-14 224134" src="https://github.com/user-attachments/assets/c6580412-ef04-4535-bc88-445cb687597b" />
 
-**Dimensions:**
-
-- Length:
-- Outer Diameter:
-- Inner Diameter:
-
 ---
 
 ## 7. Gears
 
 <img width="436" height="258" alt="Screenshot 2026-11-14 224251" src="https://github.com/user-attachments/assets/00d490fe-1a7d-458e-93fc-742153c1a5fc" />
 
-**Dimensions:**
-
-- Outer Diameter:
-- Number of Teeth:
-- Thickness:
 
 ---
 
@@ -176,12 +140,6 @@
 
 <img width="331" height="292" alt="Screenshot 2026-11-14 224300" src="https://github.com/user-attachments/assets/f49c45da-c011-492a-b7d9-2eae6dc9b1be" />
 
-**Dimensions:**
-
-- Length:
-- Outer Diameter:
-- Wire Diameter:
-
 ---
 
 ## 10. Screw for Printing Bed
@@ -190,11 +148,6 @@
  
 <img width="247" height="158" alt="Screenshot 2026-11-14 224346" src="https://github.com/user-attachments/assets/33cd890f-4ef6-4326-ab2f-a6f77080c6cb" />
 
-**Dimensions:**
-
-- Length:
-- Diameter:
-- Thread Pitch:
 
 ---
 
@@ -205,11 +158,6 @@
 <img width="280" height="208" alt="Screenshot 2026-11-14 224325" src="https://github.com/user-attachments/assets/47d79734-13e3-47cc-a9f3-256b48bee2bf" />
 
 
-**Dimensions:**
-
-- Length:
-- Width:
-- Height:
 
 ---
 
