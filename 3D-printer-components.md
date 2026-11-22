@@ -250,47 +250,15 @@ Roll no=2143
 
 ---
 
-### 2.  MOUNTING BLOCK
+### 2.  SCREW 
+*The user holds the handle and applies force to the head to produce an impact on the object.
 
-*A Compact mounting block used to hold and support components with a slot for easy fitting.
 
 
-<img width="703" height="525" alt="Screenshot 2026-11-16 205829" src="https://github.com/user-attachments/assets/d524c6d7-4165-4af3-924e-4e8b366fd58c" />
+<img width="388" height="348" alt="Screenshot 2026-11-22 205837" src="https://github.com/user-attachments/assets/b5539db0-d6fa-4cff-950e-78dacc329f8d" />
 
----
-
-### 3.BEARING
-
-*  It is supports the rotating shaft and reduces friction. It ensures smooth rotation of extruder belt.
-
-<img width="312" height="230" alt="Screenshot 2026-11-16 210706" src="https://github.com/user-attachments/assets/164c042a-faab-4fae-807c-53bca6aada68" />
 
 ---
-
-### 4.ASSEMBLY OF BEARINGS AND MOUNTING BLOCK.
-
-*  It supports and the rotating shaft securely. Together,ensure smooth movement and also provide stability during the printing process.
-
-<img width="865" height="578" alt="image" src="https://github.com/user-attachments/assets/d4f00a46-4684-4f8a-b48a-073bc93b723e" />
-
----
-
-###5. SLIDER OF LEFT SIDE
-
-* It is used to support the extruder assembly and guide rods.It helps maintain proper alignment and smooth movement.
-
-<img width="847" height="455" alt="Screenshot 2026-11-16 215239" src="https://github.com/user-attachments/assets/6357a127-5d12-49be-92fb-691c5729ed03" />
-
----
-
-###6. ASSEMBLY OF STEPPER MOTOR AND SLIDER OF LEFT SIDE.
-
-* The stepper motor receives electrical signals from the controller and rotates the threaded rod which moves the slider up and down.
-
-<img width="617" height="487" alt="Screenshot 2026-11-16 221307" src="https://github.com/user-attachments/assets/4d718250-92ac-4333-ace4-b55b5f137e7b" />
-
-***
-
 
 
  
