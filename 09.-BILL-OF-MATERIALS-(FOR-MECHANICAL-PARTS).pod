@@ -1,0 +1,222 @@
+?variant="standard" id="73521"}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Printer - Bill of Materials</title>
+
+    <style>
+        body {
+            background-color: #0d1117;
+            color: #f0f6fc;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 32px;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-top: 40px;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 17px;
+        }
+
+        th, td {
+            border: 1px solid #444c56;
+            padding: 14px;
+            text-align: center;
+        }
+
+        th {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        td:nth-child(2) {
+            text-align: left;
+        }
+
+        tr:nth-child(even) {
+            background-color: #161b22;
+        }
+
+        tr:hover {
+            background-color: #21262d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>3D Printer: Bill of Materials</h1>
+
+    <!-- 3D Printed Parts -->
+
+    <h2>1. 3D Printed Parts</h2>
+
+    <table>
+        <tr>
+            <th>#</th>
+            <th>Part</th>
+            <th>Qty</th>
+            <th>Notes</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Slider</td>
+            <td>1</td>
+            <td>Slider assembly</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Slider with Motor</td>
+            <td>1</td>
+            <td>Motor-mounted slider</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Motor Clamp</td>
+            <td>3</td>
+            <td>Motor mounting support</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Top Holder</td>
+            <td>2</td>
+            <td>Top frame support</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Extruder Holder</td>
+            <td>1</td>
+            <td>Extruder mounting support</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Filament Holder</td>
+            <td>1</td>
+            <td>Filament spool support</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Motor Holder</td>
+            <td>1</td>
+            <td>Motor mounting support</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Bottom Clamp</td>
+            <td>1</td>
+            <td>Bottom frame support</td>
+        </tr>
+
+    </table>
+
+
+    <!-- Mechanical Parts -->
+
+    <h2>2. Mechanical Parts</h2>
+
+    <table>
+        <tr>
+            <th>#</th>
+            <th>Part</th>
+            <th>Qty</th>
+            <th>Notes</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Shaft Coupler</td>
+            <td>2</td>
+            <td>Motor-to-lead-screw connection</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Lead Screw</td>
+            <td>2</td>
+            <td>Z-axis movement</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Smooth Rod</td>
+            <td>4</td>
+            <td>Linear motion guidance</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Bearings</td>
+            <td>12</td>
+            <td>Rotational support</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Heated Bed</td>
+            <td>1</td>
+            <td>Build platform</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Heat Bed Holder</td>
+            <td>1</td>
+            <td>Heated bed mounting support</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Frame</td>
+            <td>1</td>
+            <td>Main printer structure</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Linear Bearings (LM8UU)</td>
+            <td>As Required</td>
+            <td>Linear movement on smooth rods</td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>GT2 Timing Belt</td>
+            <td>2</td>
+            <td>Motion transmission</td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>PTFE Tube</td>
+            <td>1</td>
+            <td>Filament guiding tube</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
