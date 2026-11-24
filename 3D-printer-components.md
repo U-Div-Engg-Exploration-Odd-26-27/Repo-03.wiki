@@ -260,5 +260,10 @@ Roll no=2143
 
 ---
 
+### 3.ASSEMBLY OF SLIDER RIGHT SIDE AND BEARING 
+
+
+
+<img width="719" height="1404" alt="11025" src="https://github.com/user-attachments/assets/2aa5d08f-d8b7-463c-b8a6-96fb490a6395" />
 
  
